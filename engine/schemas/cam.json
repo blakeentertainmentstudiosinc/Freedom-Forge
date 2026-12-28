@@ -1,0 +1,850 @@
+{
+  "RootObject": [
+    {
+      "name": "data",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2000468,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<class flatbuffers::Vector<struct flatbuffers::Offset<struct Moves25::CAMMOVE>,unsigned int> const *,unsigned int>",
+      "type": "[CAMMOVE]"
+    }
+  ],
+  "CAMMOVE": [
+    {
+      "name": "name",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2000488,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct flatbuffers::String const *,unsigned int>",
+      "type": "string"
+    },
+    {
+      "name": "id",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2000508,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk1",
+      "vtable_offset": 8,
+      "field_index": 2,
+      "accessor_rva": 2000532,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "anim_node_hash",
+      "vtable_offset": 10,
+      "field_index": 3,
+      "accessor_rva": 2000556,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned __int64,unsigned __int64>",
+      "optional": true,
+      "type": "ulong"
+    },
+    {
+      "name": "unk3",
+      "vtable_offset": 12,
+      "field_index": 4,
+      "accessor_rva": 2000580,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk4",
+      "vtable_offset": 14,
+      "field_index": 5,
+      "accessor_rva": 2000604,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned __int64,unsigned __int64>",
+      "optional": true,
+      "type": "ulong"
+    },
+    {
+      "name": "unk5",
+      "vtable_offset": 16,
+      "field_index": 6,
+      "accessor_rva": 2000628,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk6",
+      "vtable_offset": 18,
+      "field_index": 7,
+      "accessor_rva": 2000652,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk7",
+      "vtable_offset": 20,
+      "field_index": 8,
+      "accessor_rva": 2000676,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk8",
+      "vtable_offset": 22,
+      "field_index": 9,
+      "accessor_rva": 2000700,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "categories_flag",
+      "vtable_offset": 24,
+      "field_index": 10,
+      "accessor_rva": 2000724,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<class flatbuffers::Vector<unsigned int,unsigned int> const *,unsigned int>",
+      "type": "[uint]"
+    },
+    {
+      "name": "unk9",
+      "vtable_offset": 26,
+      "field_index": 11,
+      "accessor_rva": 2000748,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk10",
+      "vtable_offset": 28,
+      "field_index": 12,
+      "accessor_rva": 2000772,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk11",
+      "vtable_offset": 30,
+      "field_index": 13,
+      "accessor_rva": 2000796,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "some_param",
+      "vtable_offset": 32,
+      "field_index": 14,
+      "accessor_rva": 2000820,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<class flatbuffers::Vector<unsigned char,unsigned int> const *,unsigned int>",
+      "type": "[ubyte]"
+    },
+    {
+      "name": "unk12",
+      "vtable_offset": 34,
+      "field_index": 15,
+      "accessor_rva": 2000844,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<class flatbuffers::Vector<unsigned int,unsigned int> const *,unsigned int>",
+      "type": "[uint]"
+    },
+    {
+      "name": "unk13",
+      "vtable_offset": 36,
+      "field_index": 16,
+      "accessor_rva": 2000868,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<class flatbuffers::Vector<unsigned int,unsigned int> const *,unsigned int>",
+      "type": "[uint]"
+    },
+    {
+      "name": "unk14",
+      "vtable_offset": 38,
+      "field_index": 17,
+      "accessor_rva": 2000892,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<class flatbuffers::Vector<struct flatbuffers::Offset<struct Moves25::Tbl4>,unsigned int> const *,unsigned int>",
+      "type": "[Tbl4]"
+    },
+    {
+      "name": "unk15",
+      "vtable_offset": 40,
+      "field_index": 18,
+      "accessor_rva": 2000916,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<class flatbuffers::Vector<unsigned int,unsigned int> const *,unsigned int>",
+      "type": "[uint]"
+    },
+    {
+      "name": "unk16",
+      "vtable_offset": 42,
+      "field_index": 19,
+      "accessor_rva": 2000940,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<float,float>",
+      "optional": true,
+      "type": "float"
+    },
+    {
+      "name": "unk17",
+      "vtable_offset": 44,
+      "field_index": 20,
+      "accessor_rva": 2000964,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<float,float>",
+      "optional": true,
+      "type": "float"
+    },
+    {
+      "name": "unk18",
+      "vtable_offset": 46,
+      "field_index": 21,
+      "accessor_rva": 2000988,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk19",
+      "vtable_offset": 48,
+      "field_index": 22,
+      "accessor_rva": 2001012,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk20",
+      "vtable_offset": 50,
+      "field_index": 23,
+      "accessor_rva": 2001036,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk21",
+      "vtable_offset": 52,
+      "field_index": 24,
+      "accessor_rva": 2001060,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk22",
+      "vtable_offset": 54,
+      "field_index": 25,
+      "accessor_rva": 2001084,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk23",
+      "vtable_offset": 56,
+      "field_index": 26,
+      "accessor_rva": 2001108,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk24",
+      "vtable_offset": 58,
+      "field_index": 27,
+      "accessor_rva": 2001132,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk25",
+      "vtable_offset": 60,
+      "field_index": 28,
+      "accessor_rva": 2001156,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk26",
+      "vtable_offset": 62,
+      "field_index": 29,
+      "accessor_rva": 2001180,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk27",
+      "vtable_offset": 64,
+      "field_index": 30,
+      "accessor_rva": 2001204,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk28",
+      "vtable_offset": 66,
+      "field_index": 31,
+      "accessor_rva": 2001228,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk29",
+      "vtable_offset": 68,
+      "field_index": 32,
+      "accessor_rva": 2001252,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::Tbl1 const *,unsigned int>",
+      "type": "Tbl1"
+    },
+    {
+      "name": "unk30",
+      "vtable_offset": 70,
+      "field_index": 33,
+      "accessor_rva": 2001276,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk31",
+      "vtable_offset": 72,
+      "field_index": 34,
+      "accessor_rva": 2001300,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk32",
+      "vtable_offset": 74,
+      "field_index": 35,
+      "accessor_rva": 2001324,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::Tbl2 const *,unsigned int>",
+      "type": "Tbl2"
+    },
+    {
+      "name": "unk33",
+      "vtable_offset": 76,
+      "field_index": 36,
+      "accessor_rva": 2001348,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::Tbl5 const *,unsigned int>",
+      "type": "Tbl5"
+    },
+    {
+      "name": "unk34",
+      "vtable_offset": 78,
+      "field_index": 37,
+      "accessor_rva": 2001372,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk35",
+      "vtable_offset": 80,
+      "field_index": 38,
+      "accessor_rva": 2001396,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk36",
+      "vtable_offset": 82,
+      "field_index": 39,
+      "accessor_rva": 2001420,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk37",
+      "vtable_offset": 84,
+      "field_index": 40,
+      "accessor_rva": 2001444,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk38",
+      "vtable_offset": 86,
+      "field_index": 41,
+      "accessor_rva": 2001468,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk39",
+      "vtable_offset": 88,
+      "field_index": 42,
+      "accessor_rva": 2001492,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk40",
+      "vtable_offset": 90,
+      "field_index": 43,
+      "accessor_rva": 2001516,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned __int64,unsigned __int64>",
+      "optional": true,
+      "type": "ulong"
+    },
+    {
+      "name": "unk41",
+      "vtable_offset": 92,
+      "field_index": 44,
+      "accessor_rva": 2001540,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk42",
+      "vtable_offset": 94,
+      "field_index": 45,
+      "accessor_rva": 2001564,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned __int64,unsigned __int64>",
+      "optional": true,
+      "type": "ulong"
+    },
+    {
+      "name": "unk43",
+      "vtable_offset": 96,
+      "field_index": 46,
+      "accessor_rva": 2001588,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned __int64,unsigned __int64>",
+      "optional": true,
+      "type": "ulong"
+    },
+    {
+      "name": "unk44",
+      "vtable_offset": 98,
+      "field_index": 47,
+      "accessor_rva": 2001612,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk45",
+      "vtable_offset": 100,
+      "field_index": 48,
+      "accessor_rva": 2001636,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk46",
+      "vtable_offset": 102,
+      "field_index": 49,
+      "accessor_rva": 2001660,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk47",
+      "vtable_offset": 104,
+      "field_index": 50,
+      "accessor_rva": 2001684,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<float,float>",
+      "optional": true,
+      "type": "float"
+    },
+    {
+      "name": "unk48",
+      "vtable_offset": 106,
+      "field_index": 51,
+      "accessor_rva": 2001708,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<float,float>",
+      "optional": true,
+      "type": "float"
+    },
+    {
+      "name": "unk49",
+      "vtable_offset": 108,
+      "field_index": 52,
+      "accessor_rva": 2001732,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<float,float>",
+      "optional": true,
+      "type": "float"
+    },
+    {
+      "name": "unk50",
+      "vtable_offset": 110,
+      "field_index": 53,
+      "accessor_rva": 2001756,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<float,float>",
+      "optional": true,
+      "type": "float"
+    },
+    {
+      "name": "unk51",
+      "vtable_offset": 112,
+      "field_index": 54,
+      "accessor_rva": 2001780,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::Tbl3 const *,unsigned int>",
+      "type": "Tbl3"
+    },
+    {
+      "name": "unk52",
+      "vtable_offset": 114,
+      "field_index": 55,
+      "accessor_rva": 2001804,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::Tbl3 const *,unsigned int>",
+      "type": "Tbl3"
+    }
+  ],
+  "Tbl1": [
+    {
+      "name": "unk1",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2001828,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk2",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2001852,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::INtbl1 const *,unsigned int>",
+      "type": "INtbl1"
+    },
+    {
+      "name": "unk3",
+      "vtable_offset": 8,
+      "field_index": 2,
+      "accessor_rva": 2001872,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::INtbl1 const *,unsigned int>",
+      "type": "INtbl1"
+    },
+    {
+      "name": "unk4",
+      "vtable_offset": 10,
+      "field_index": 3,
+      "accessor_rva": 2001892,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk5",
+      "vtable_offset": 12,
+      "field_index": 4,
+      "accessor_rva": 2001916,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    }
+  ],
+  "Tbl2": [
+    {
+      "name": "unk1",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2002036,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk2",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2002060,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned __int64,unsigned __int64>",
+      "optional": true,
+      "type": "ulong"
+    },
+    {
+      "name": "unk3",
+      "vtable_offset": 8,
+      "field_index": 2,
+      "accessor_rva": 2002084,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk4",
+      "vtable_offset": 10,
+      "field_index": 3,
+      "accessor_rva": 2002108,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk5",
+      "vtable_offset": 12,
+      "field_index": 4,
+      "accessor_rva": 2002132,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    }
+  ],
+  "Tbl5": [
+    {
+      "name": "unk1",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2002156,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk2",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2002180,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned __int64,unsigned __int64>",
+      "optional": true,
+      "type": "ulong"
+    },
+    {
+      "name": "unk3",
+      "vtable_offset": 8,
+      "field_index": 2,
+      "accessor_rva": 2002204,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk4",
+      "vtable_offset": 10,
+      "field_index": 3,
+      "accessor_rva": 2002228,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk5",
+      "vtable_offset": 12,
+      "field_index": 4,
+      "accessor_rva": 2002252,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk6",
+      "vtable_offset": 14,
+      "field_index": 5,
+      "accessor_rva": 2002276,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    }
+  ],
+  "Tbl3": [
+    {
+      "name": "unk1",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2002300,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk2",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2002324,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk3",
+      "vtable_offset": 8,
+      "field_index": 2,
+      "accessor_rva": 2002348,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk4",
+      "vtable_offset": 10,
+      "field_index": 3,
+      "accessor_rva": 2002372,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned int,unsigned int>",
+      "optional": true,
+      "type": "uint"
+    },
+    {
+      "name": "unk5",
+      "vtable_offset": 12,
+      "field_index": 4,
+      "accessor_rva": 2002396,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk6",
+      "vtable_offset": 14,
+      "field_index": 5,
+      "accessor_rva": 2002420,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk7",
+      "vtable_offset": 16,
+      "field_index": 6,
+      "accessor_rva": 2002444,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk8",
+      "vtable_offset": 18,
+      "field_index": 7,
+      "accessor_rva": 2002468,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk9",
+      "vtable_offset": 20,
+      "field_index": 8,
+      "accessor_rva": 2002492,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk10",
+      "vtable_offset": 22,
+      "field_index": 9,
+      "accessor_rva": 2002516,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk11",
+      "vtable_offset": 24,
+      "field_index": 10,
+      "accessor_rva": 2002540,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk12",
+      "vtable_offset": 26,
+      "field_index": 11,
+      "accessor_rva": 2002564,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk13",
+      "vtable_offset": 28,
+      "field_index": 12,
+      "accessor_rva": 2002588,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    }
+  ],
+  "Tbl4": [
+    {
+      "name": "unk1",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2002612,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned short,unsigned short>",
+      "optional": true,
+      "type": "ushort"
+    },
+    {
+      "name": "unk2",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2002636,
+      "call": ".<Module>.flatbuffers.Table.GetPointer<struct Moves25::INtbl4 const *,unsigned int>",
+      "type": "INtbl4"
+    }
+  ],
+  "INtbl1": [
+    {
+      "name": "unk1",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2001940,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk2",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2001964,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk3",
+      "vtable_offset": 8,
+      "field_index": 2,
+      "accessor_rva": 2001988,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk4",
+      "vtable_offset": 10,
+      "field_index": 3,
+      "accessor_rva": 2002012,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    }
+  ],
+  "INtbl4": [
+    {
+      "name": "unk1",
+      "vtable_offset": 4,
+      "field_index": 0,
+      "accessor_rva": 2002656,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    },
+    {
+      "name": "unk2",
+      "vtable_offset": 6,
+      "field_index": 1,
+      "accessor_rva": 2002680,
+      "call": ".<Module>.flatbuffers.Table.GetOptional<unsigned char,unsigned char>",
+      "optional": true,
+      "type": "ubyte"
+    }
+  ]
+}
