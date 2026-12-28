@@ -1,0 +1,1560 @@
+{
+  "site": "https://propseteditor.com/",
+  "files": [
+    {
+      "url": "https://propseteditor.com/",
+      "path": "index.html",
+      "bytes": 25926,
+      "sha256": "beba11623a5be2ee5a0f3123cc76ca8a1308cf57acc3fcac1cbb4583d86078c6"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.9.15/build/index.module.js",
+      "path": "vendor/three-mesh-bvh@0.9.15/build/index.module.js",
+      "bytes": 290630,
+      "sha256": "4a1f29ae93208d5f97a1652182c2d3133ce9cf51a6ffffc04f4d20255bf21afe"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "path": "vendor/three@0.170.0/build/three.module.js",
+      "bytes": 1314681,
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/mp4-muxer@5.1.3/build/mp4-muxer.mjs",
+      "path": "vendor/mp4-muxer@5.1.3/build/mp4-muxer.mjs",
+      "bytes": 67989,
+      "sha256": "e239cb3fa122c48bc9cefda504c301a52edafbc27c1506f19f8c33480084bdf7"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@dimforge/rapier3d-compat@0.19.3/rapier.mjs",
+      "path": "vendor/@dimforge/rapier3d-compat@0.19.3/rapier.mjs",
+      "bytes": 2238719,
+      "sha256": "bce2c762b440101ebf8cbff038a71fe1884488becd0a53b9a7c0a7e3daf13a2b"
+    },
+    {
+      "url": "https://propseteditor.com/js/main.js",
+      "path": "js/main.js",
+      "bytes": 1313,
+      "sha256": "4fba7eb97aec30c7588c32e971d3904e37075bc934a485a8a3366e4bcb4a2bfa"
+    },
+    {
+      "url": "https://propseteditor.com/css/app.css",
+      "path": "css/app.css",
+      "bytes": 31309,
+      "sha256": "bccfd1a881c1dd4b149b8f7f1a3dfa82635b84aa92db947bc20c9e7c5e944b01"
+    },
+    {
+      "url": "https://propseteditor.com/js/catalog.js",
+      "path": "js/catalog.js",
+      "bytes": 6313,
+      "sha256": "ece83e460583a6a58d9a50316b067cd9927b795ea2c0f4f69e5cbea8e597747a"
+    },
+    {
+      "url": "https://propseteditor.com/js/toast.js",
+      "path": "js/toast.js",
+      "bytes": 775,
+      "sha256": "44f29d11ec92f02ad947345de4bd096c67c00019dc2b8b1871a3678834219696"
+    },
+    {
+      "url": "https://propseteditor.com/js/store.js",
+      "path": "js/store.js",
+      "bytes": 5632,
+      "sha256": "efb560b99192c58b21aae5f2b7f0dcf9249da43ee2b96f32628c8bda05a7fe6c"
+    },
+    {
+      "url": "https://propseteditor.com/js/ui.js",
+      "path": "js/ui.js",
+      "bytes": 48190,
+      "sha256": "623626341887cde9ac0f69970d9dd69cf0e73f82dbff3d83cbe6eb20726983b3"
+    },
+    {
+      "url": "https://propseteditor.com/js/viewport.js",
+      "path": "js/viewport.js",
+      "bytes": 27034,
+      "sha256": "6f404ade9b3bb2bd68f3dc1bee2a5bd24fb0572ac2a0bf1c18886ce5dc309bc2"
+    },
+    {
+      "url": "https://propseteditor.com/js/state.js",
+      "path": "js/state.js",
+      "bytes": 2700,
+      "sha256": "0893d85a9f4fed252caeade7b3d8f1ed3b96545adbb7fbf39d7434f939d30d9e"
+    },
+    {
+      "url": "https://propseteditor.com/js/tools.js",
+      "path": "js/tools.js",
+      "bytes": 43983,
+      "sha256": "d6dc33d50bc39cbb0d4df95068108ddb35f3d29e5a7a3c4e157b56c5a87257cf"
+    },
+    {
+      "url": "https://propseteditor.com/js/matches-ui.js",
+      "path": "js/matches-ui.js",
+      "bytes": 9066,
+      "sha256": "8062abffb2d738fa9db9c61301f1af352b3c071200752ec61125d01fea101c2b"
+    },
+    {
+      "url": "https://propseteditor.com/js/wheel.js",
+      "path": "js/wheel.js",
+      "bytes": 6143,
+      "sha256": "4b47cf95840247c6dc4fe5c73c3f66a3137dcb2e328ba361db7efcc8d7d07c06"
+    },
+    {
+      "url": "https://propseteditor.com/js/profile.js",
+      "path": "js/profile.js",
+      "bytes": 3297,
+      "sha256": "350cc442fb5fec1fa554c2b811fc74ff5b413b44fe5a039b8e40c63bdc33858c"
+    },
+    {
+      "url": "https://propseteditor.com/js/rotation.js",
+      "path": "js/rotation.js",
+      "bytes": 5700,
+      "sha256": "b9fb325949e877ae8816d3f10b348adf71a317c1bee71a571646b9eeb8573e05"
+    },
+    {
+      "url": "https://propseteditor.com/js/settings.js",
+      "path": "js/settings.js",
+      "bytes": 8064,
+      "sha256": "2b5b308cdead2c0069894f8d2ab699f684516eadcd144b9b4ca66b3175ae9d39"
+    },
+    {
+      "url": "https://propseteditor.com/js/sets-ui.js",
+      "path": "js/sets-ui.js",
+      "bytes": 11867,
+      "sha256": "75a01ef469b96eb89b779823983e00ee53a606284a881874a981773ba5cbcb72"
+    },
+    {
+      "url": "https://propseteditor.com/data/catalog.json",
+      "path": "data/catalog.json",
+      "bytes": 15657,
+      "sha256": "109383c3511cbab4a565f95ced8f7ab16572d43bdee7672852266797716fff8d"
+    },
+    {
+      "url": "https://propseteditor.com/js/showcase.js",
+      "path": "js/showcase.js",
+      "bytes": 11139,
+      "sha256": "8cfb0de6c809904f00a106bce6851a002c278ac07f46cee35bfd07330426268b"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "path": "vendor/three@0.170.0/examples/jsm/controls/OrbitControls.js",
+      "bytes": 32134,
+      "sha256": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e"
+    },
+    {
+      "url": "https://propseteditor.com/js/geometry.js",
+      "path": "js/geometry.js",
+      "bytes": 5092,
+      "sha256": "bb7d9970f72310c3760fd976111900fc352692bbed45b6ff0d750108e078e693"
+    },
+    {
+      "url": "https://propseteditor.com/js/snapping.js",
+      "path": "js/snapping.js",
+      "bytes": 7746,
+      "sha256": "6a45418c67e2bc794dd9e42285b597f948e5957369d90c2e27e88ef09374f662"
+    },
+    {
+      "url": "https://propseteditor.com/js/sets.js",
+      "path": "js/sets.js",
+      "bytes": 9337,
+      "sha256": "a7bdfad9481f94713af4931c7ba900c8bce48eb56e6efaf6dd8ef4090a3fd802"
+    },
+    {
+      "url": "https://propseteditor.com/js/propset.js",
+      "path": "js/propset.js",
+      "bytes": 8209,
+      "sha256": "8ad682bb6cdd33f33d9a554df89c28cf6f8bfbd1371b795beddae14dd7334133"
+    },
+    {
+      "url": "https://propseteditor.com/js/walk.js",
+      "path": "js/walk.js",
+      "bytes": 19604,
+      "sha256": "d530c6dbfd0de87bb4f4f140d8268dceaea4490a3f378349e2e45f7711d36f59"
+    },
+    {
+      "url": "https://propseteditor.com/js/settings-ui.js",
+      "path": "js/settings-ui.js",
+      "bytes": 8967,
+      "sha256": "13c19d6ca1213a4f408246ed7b698669c6489300b69daa4475bb86872cfe05e2"
+    },
+    {
+      "url": "https://propseteditor.com/js/profiles-ui.js",
+      "path": "js/profiles-ui.js",
+      "bytes": 6319,
+      "sha256": "27485ece7c8876c466187573fd926b57531a44a8254b7c3e0dd84df3c87dc436"
+    },
+    {
+      "url": "https://propseteditor.com/js/features.js",
+      "path": "js/features.js",
+      "bytes": 3436,
+      "sha256": "7ff3f15cb0a84ff5a05d08e40d30ec0c2b2e4b6802a4a48704683c600965911e"
+    },
+    {
+      "url": "https://propseteditor.com/js/gamefolder.js",
+      "path": "js/gamefolder.js",
+      "bytes": 5915,
+      "sha256": "dd313fcce1a2350f33d367e61728d8becd1d75a3266058746dc96e78f6761051"
+    },
+    {
+      "url": "https://propseteditor.com/js/matches.js",
+      "path": "js/matches.js",
+      "bytes": 15134,
+      "sha256": "d3bf9340dcaba9d551b8639206ea7adc23ddb03a3b81e93d4fc0cf29f91cf2dc"
+    },
+    {
+      "url": "https://propseteditor.com/js/gizmo.js",
+      "path": "js/gizmo.js",
+      "bytes": 18188,
+      "sha256": "b9dc537dcbe0b7f94af8c798f1e505ab607086c389173415d227f8d74ef28288"
+    },
+    {
+      "url": "https://propseteditor.com/js/overlaps.js",
+      "path": "js/overlaps.js",
+      "bytes": 5594,
+      "sha256": "dcd9a0f113c884bc1850bbcd82c5cb18271322c29c51426c990d8ed8cd2fbd38"
+    },
+    {
+      "url": "https://propseteditor.com/js/physics.js",
+      "path": "js/physics.js",
+      "bytes": 17260,
+      "sha256": "80ed5a9ea60a4bcadfc7ac18e996d624b28fe4cb72e2bf7b8d13cc7a387709af"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec.webp",
+      "path": "assets/textures/env_ec.webp",
+      "bytes": 2788,
+      "sha256": "74c3cbc0451edb24835b9e9af8847234049529056fe50024e7efe4f9b2574785"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/bw_bat.webp",
+      "path": "assets/icons/bw_bat.webp",
+      "bytes": 6738,
+      "sha256": "448baa88adcfd330a27730dccd04cfe6c78b8ae2fbda9a871bfdf8fe61e466a6"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/bottle.webp",
+      "path": "assets/icons/bottle.webp",
+      "bytes": 4110,
+      "sha256": "075cd32f6652deaaf7f43ff44152101678795d60dea46607c673c5fac559d353"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/ladder_setup.webp",
+      "path": "assets/icons/ladder_setup.webp",
+      "bytes": 13450,
+      "sha256": "0234c9a1b10563cfe2a212f4e3edd68d99857c6bb7cf2065ba6f6f5941aa8a97"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_amb_4.webp",
+      "path": "assets/textures/env_amb_4.webp",
+      "bytes": 2566,
+      "sha256": "c7eb47311113b8fab6f8e27622a1477574fd88804dbd589d00d1d3d17f2b680e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/table.webp",
+      "path": "assets/textures/table.webp",
+      "bytes": 141902,
+      "sha256": "f30d402ff388e618952356343517eb198757c10da61ba1a9fa5502167b84ccc6"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/cinderblock.webp",
+      "path": "assets/textures/cinderblock.webp",
+      "bytes": 223912,
+      "sha256": "a3b07d1e72f5eba1be19f00822d8cf3389829e01fd3270b136381e870d99224a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/bludgeon_hammer.bin",
+      "path": "assets/models/bludgeon_hammer.bin",
+      "bytes": 51692,
+      "sha256": "7fd9aef36e5b5b3dbf86b2a7df6688322f6e917c062f23ff693313d8a3ab9440"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/sledgehammer.webp",
+      "path": "assets/icons/sledgehammer.webp",
+      "bytes": 5336,
+      "sha256": "6780fc5db1a1b36f4e45c7f41ae176f6c54e3f0c62d9ff240ea142592fbe9dc9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/sledgehammer.bin",
+      "path": "assets/models/sledgehammer.bin",
+      "bytes": 7192,
+      "sha256": "cc8a8f3d23a70d0a9582f97a9e2eae8f6ec800c8134029c4a3f7e36de99f5df9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/shovel.webp",
+      "path": "assets/icons/shovel.webp",
+      "bytes": 5680,
+      "sha256": "1c71e2e23c9bb2139e823edc3517afbb4519a0fb9ee25a9a7308b36465611b45"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_wg_1.webp",
+      "path": "assets/textures/env_wg_1.webp",
+      "bytes": 350,
+      "sha256": "647ef6a9ba465d384f2ba74f1fb12f0c3a7b02417a82927099e4a682a344d259"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_7.webp",
+      "path": "assets/textures/env_ec_7.webp",
+      "bytes": 7134,
+      "sha256": "7cb5c0745f59540854ab171e05fc21f90709b9e79d5033d924cb3414b58e2fb0"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/guitar.bin",
+      "path": "assets/models/guitar.bin",
+      "bytes": 83512,
+      "sha256": "d4caaec107b4066d30bc3cbdda4f59b2c622e55c398e2428c7731cb7729d7be5"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/bw_bat.bin",
+      "path": "assets/models/bw_bat.bin",
+      "bytes": 171852,
+      "sha256": "f68437c509bf5eafb7472d73a24097f43a29941e7532c5736fbe5f4470667233"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/belt_pedestol.webp",
+      "path": "assets/textures/belt_pedestol.webp",
+      "bytes": 25576,
+      "sha256": "bfc7b8b223127c52fecc6fd77686f70afebe76cc58db21c313a5a4660dc3ac18"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/trashcan_lid.webp",
+      "path": "assets/icons/trashcan_lid.webp",
+      "bytes": 5656,
+      "sha256": "11a066fbfe711b6021467de7a4a0a335a3c1b49bf7cc4f69fc81e2b70b6f7921"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/stun_grenade.bin",
+      "path": "assets/models/stun_grenade.bin",
+      "bytes": 13524,
+      "sha256": "bbd10da63669200e3a9b74566491437b6ff8eadf5c8b0d2ead6a72178346c984"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Gameplay_Dumpster.jsfb",
+      "path": "data/propsets/PropsSet_Gameplay_Dumpster.jsfb",
+      "bytes": 144,
+      "sha256": "d1845dee5efdab77f3f99dcbe97ed6d3f524c8f1b26313a6592a184a5798e9cd"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/cardboard_box.webp",
+      "path": "assets/textures/cardboard_box.webp",
+      "bytes": 11440,
+      "sha256": "681a5304c7fe5d1785a03d5f19ec724030e6b00213b4255505e9ed3401f95f47"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/cinderblock.bin",
+      "path": "assets/models/cinderblock.bin",
+      "bytes": 8008,
+      "sha256": "037762e60ced22f1b00424073a13552ba5dc96e8f5eabf95da05afe4d4293efe"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_amb_1.webp",
+      "path": "assets/textures/env_amb_1.webp",
+      "bytes": 42894,
+      "sha256": "f721ef085cdb9bf55e28d788a257c3e87801cb14c72f01f77ef3d7ad3599705e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/ladder_orange.webp",
+      "path": "assets/textures/ladder_orange.webp",
+      "bytes": 51416,
+      "sha256": "0ccec8ea1e4dd089b967543de197413fe0e23229fe6f6a9428950271f787891a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/casket.webp",
+      "path": "assets/textures/casket.webp",
+      "bytes": 137846,
+      "sha256": "3d18f0cd1e6eca24264fc82ac1ffcb8e8fd8bdb4177830b6c0ad15c49c965ca0"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_9.webp",
+      "path": "assets/textures/env_ec_9.webp",
+      "bytes": 98,
+      "sha256": "650c899ac77e0f90910d0bee7351944f0e405b77ec19f9e739569103ab38a446"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_5.webp",
+      "path": "assets/textures/env_ec_5.webp",
+      "bytes": 144,
+      "sha256": "3f08e6ab7b3094d91d77ddf0dfbf6b8d124dca3ab061089f657aec10f2c0d570"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/chainsaw_1.webp",
+      "path": "assets/textures/chainsaw_1.webp",
+      "bytes": 16160,
+      "sha256": "d0cae2e46e014f7b1e8010a35968d01c95cc32d4f426d338f0c2bf2832d55f69"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_amb_3.webp",
+      "path": "assets/textures/env_amb_3.webp",
+      "bytes": 46848,
+      "sha256": "8faca0ea73f0821913088921d1a630e6e1ed5d3861ec4c9034bb11207691893a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/silly_hammer.webp",
+      "path": "assets/textures/silly_hammer.webp",
+      "bytes": 10738,
+      "sha256": "ab57b23ed72b4f22ee6b6de228b8d0e96079cb5872f5324d33469b1cc95cbcf9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/janice.webp",
+      "path": "assets/textures/janice.webp",
+      "bytes": 57382,
+      "sha256": "314efe6792fbe930cb9229f86a6e731aac0471d3a727c058b25314e52d7570fa"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/equip_box.webp",
+      "path": "assets/textures/equip_box.webp",
+      "bytes": 21378,
+      "sha256": "6b245fb96b1b46c3f6dfda93dcb7cbdf27f0b2969258dced7aa351b4582f3d64"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_hiac_ring.bin",
+      "path": "assets/models/env_hiac_ring.bin",
+      "bytes": 1043320,
+      "sha256": "2d6416504b571bd7693d4f6b1bc0843e6d931bb4abb9a7672b96267aaf4b9252"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_hiac.webp",
+      "path": "assets/textures/env_hiac.webp",
+      "bytes": 334,
+      "sha256": "25b3cfe5358f9905a67e5b153ff22193158ca53945d4ecf61d0c8715510f3c7e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/medium_crate.webp",
+      "path": "assets/textures/medium_crate.webp",
+      "bytes": 101886,
+      "sha256": "e5d60e506316545e4e203e0aa7b5d5b31a710c63c43d0da759c2eb8cd962e947"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/silly_hammer.webp",
+      "path": "assets/icons/silly_hammer.webp",
+      "bytes": 4282,
+      "sha256": "aa18ae7bbd3b5f5c12b57140578a5a2c1fee39242a0b79176625142d727f0fd9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/rock.webp",
+      "path": "assets/icons/rock.webp",
+      "bytes": 7780,
+      "sha256": "1e9c7d8c274aa1ca6d3547e8b87aef6021786091b835bce980f1284ac3f82316"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/football.webp",
+      "path": "assets/icons/football.webp",
+      "bytes": 5280,
+      "sha256": "44c4b634d3b5597c326c6d281c3710d39d7e8229e0299060b13ddcebe0f3c325"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/chair_blue.webp",
+      "path": "assets/textures/chair_blue.webp",
+      "bytes": 43578,
+      "sha256": "a524ab2228b9e6b825094439d46ddd48eff997211a73d090c379220a08f4fc31"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/crutch.bin",
+      "path": "assets/models/crutch.bin",
+      "bytes": 35892,
+      "sha256": "369d3f44f9ccc07ce5e805e3fae8f13f0a39a131fff90a7d25757ccfa96a2566"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/silly_hammer.bin",
+      "path": "assets/models/silly_hammer.bin",
+      "bytes": 7192,
+      "sha256": "4ce06c9ff46d021f80f808f0a2de1bf36f4731d56de4a8878e2e042d9a7db099"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_wg_3.webp",
+      "path": "assets/textures/env_wg_3.webp",
+      "bytes": 5112,
+      "sha256": "e6462a31a0bfdf73e3bb71f07b564f752eb39fe737384cbbd04d9b117b57b3f5"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_cage_2.webp",
+      "path": "assets/textures/env_cage_2.webp",
+      "bytes": 5274,
+      "sha256": "0a5e5efaf39ba25e68e0e0f8fa095d6f5d7dc734ba8a55242614de6962271b7f"
+    },
+    {
+      "url": "https://propseteditor.com/js/jsfb.js",
+      "path": "js/jsfb.js",
+      "bytes": 8248,
+      "sha256": "62f646028c0eab6cca69e28f11f3711566738890e67648f83f5d4ade18f9c0c9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_stage.bin",
+      "path": "assets/models/env_stage.bin",
+      "bytes": 8176,
+      "sha256": "5207b5a6c792d12b107be0c31251931c00f053d0d8fa0c2b9a3087454bfb8f98"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_BloodlineRules.jsfb",
+      "path": "data/propsets/PropsSet_BloodlineRules.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_ExtremeRules.jsfb",
+      "path": "data/propsets/PropsSet_ExtremeRules.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/barrel.webp",
+      "path": "assets/icons/barrel.webp",
+      "bytes": 4988,
+      "sha256": "528a089d5fbf873619147cdffcdf9eb96b6e92212a33f6b6cc0811d29638ed9d"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/baking_tray.webp",
+      "path": "assets/textures/baking_tray.webp",
+      "bytes": 219746,
+      "sha256": "9b2a737127a1e39f0487cd901618ef1d11240772929914c3f25d57e9cdbeb4a0"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/chair_unfolded.webp",
+      "path": "assets/icons/chair_unfolded.webp",
+      "bytes": 12130,
+      "sha256": "ca36ee8a8ecfcdebf7adc831014b21330ab053ea174f506bbce99d4abedae63f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/stopsign.webp",
+      "path": "assets/icons/stopsign.webp",
+      "bytes": 7412,
+      "sha256": "33b06f06abb6c9e2992fdfcb9d0b0a2d7d1a261b9b1d431b95d8480c65d33e2c"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/large_door.webp",
+      "path": "assets/icons/large_door.webp",
+      "bytes": 4834,
+      "sha256": "9fd82ed5c613a0d1c06ad13db724e8ae2b2b8afe35a81e05e39a5b6f8494ab4b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/stun_grenade.webp",
+      "path": "assets/textures/stun_grenade.webp",
+      "bytes": 29452,
+      "sha256": "15389bcdf6e9bb2d26f70be7af0274bf9523178fafd72b5ba3f535b66e395d41"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/lighttube.webp",
+      "path": "assets/textures/lighttube.webp",
+      "bytes": 2424,
+      "sha256": "cceeddcd4faa981f41f8df0d267f44ca101e660da238d64b832227191b106011"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/tombstone.webp",
+      "path": "assets/textures/tombstone.webp",
+      "bytes": 83560,
+      "sha256": "10076c0be9a19c8ce0d6d0317341c4bc05f95565c01a7c6df0e4e3262b9e35fc"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/apple.webp",
+      "path": "assets/textures/apple.webp",
+      "bytes": 55610,
+      "sha256": "ed2547bfbd3606e40580334b272c2c5db1e5be2977b0ce15d36594ea7893424f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_hiac.bin",
+      "path": "assets/models/env_hiac.bin",
+      "bytes": 2637572,
+      "sha256": "664bff59029730826d79c0ce87d968600ad132671cfaa09018a2bf2d86d7eaf8"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/glass.webp",
+      "path": "assets/textures/glass.webp",
+      "bytes": 286,
+      "sha256": "c060dc8e1000d490fa22a22ea622b52b60fc360e4299d5576e46d72688807775"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/baking_tray.webp",
+      "path": "assets/icons/baking_tray.webp",
+      "bytes": 4462,
+      "sha256": "b74aade678dd0f69f3328ba815ba8aac9a85a25072e63004c67d90ee0cdc5cc3"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/steel.webp",
+      "path": "assets/textures/steel.webp",
+      "bytes": 111360,
+      "sha256": "c352a207af0e71a4655296e18ad7d19e22c30d8aa17a1220b94f2797203d1fa3"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/tombstone_1.webp",
+      "path": "assets/textures/tombstone_1.webp",
+      "bytes": 285218,
+      "sha256": "25ce9e9a0d77e7ce39c2c9f5b80010c55523fc09a000581a7692633647bf04a1"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/hockeystick.webp",
+      "path": "assets/icons/hockeystick.webp",
+      "bytes": 5284,
+      "sha256": "3a31f4ca36c94c1fffa917ceed806a383fc5b019620a2f6d6346632e795e4e5c"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/steel_nrm.webp",
+      "path": "assets/textures/steel_nrm.webp",
+      "bytes": 299418,
+      "sha256": "1ad8e5a3fd7b56d645b17b3e215f7d30e7108f365ed525e7b6d59d8ce3912573"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_ec_ring.bin",
+      "path": "assets/models/env_ec_ring.bin",
+      "bytes": 1041658,
+      "sha256": "e777e7857fe79f5e16f0687d2d36d965706afa44b436c715c283c7796d93a325"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_ec.bin",
+      "path": "assets/models/env_ec.bin",
+      "bytes": 3568176,
+      "sha256": "b9d422428a60aa01e8183cfdb8ac01a7fdc49b6cd9f13a5680e49890b17ae2a4"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_wg_5.webp",
+      "path": "assets/textures/env_wg_5.webp",
+      "bytes": 1926,
+      "sha256": "a28d11a4a1923b001212dc2a115250b6daa332ce3aca97fb78c79fb73e29a41e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/equipment_box.webp",
+      "path": "assets/icons/equipment_box.webp",
+      "bytes": 6244,
+      "sha256": "e0671f776f88819236567a95a78988a837dda9e005abffcfc7a2c453e4740985"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/apple_1.webp",
+      "path": "assets/textures/apple_1.webp",
+      "bytes": 6804,
+      "sha256": "89fc41de16e23e5c366f12bb3d09153b2572070dd595cdeaaad9bf5a0dc9be06"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/shovel.bin",
+      "path": "assets/models/shovel.bin",
+      "bytes": 22660,
+      "sha256": "93ccb79e66ffaf2ffd9f5c61b71a7dd8608b3a596d29e8ee9511fa7a8f66053f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_ramp.bin",
+      "path": "assets/models/env_ramp.bin",
+      "bytes": 5146,
+      "sha256": "ffccb675c86f99c1933f5a5136703ac1433a0813c369af52ea27418a5450d8b4"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_3.webp",
+      "path": "assets/textures/env_ec_3.webp",
+      "bytes": 2680,
+      "sha256": "5d1ea34d46ef09ce730da098022f425bca6dac77d352f7d3480bb96fa44000c0"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/beer_can.bin",
+      "path": "assets/models/beer_can.bin",
+      "bytes": 13484,
+      "sha256": "bfbc57b55a690f424a465f82915c5af3b0d49c794492a1b953e4d259b5adc272"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/belt_pedestol.webp",
+      "path": "assets/icons/belt_pedestol.webp",
+      "bytes": 5618,
+      "sha256": "aa65188b1c736a577d7aca163d69aff57bed742854bf6de7a3ea3a70e2e9fdd1"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/casket.webp",
+      "path": "assets/icons/casket.webp",
+      "bytes": 5584,
+      "sha256": "62adee9d1d6b3c1779f3805866a02c5baa624be640f8ee00533aeaf1153bb2dd"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/mecha_sword.webp",
+      "path": "assets/icons/mecha_sword.webp",
+      "bytes": 5374,
+      "sha256": "4cef924fe61daf1eaad6a38b637e31c23f87982c2cd476a7e2659d0f51f8ed23"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/two_by_four.bin",
+      "path": "assets/models/two_by_four.bin",
+      "bytes": 3368,
+      "sha256": "209ef328492da70ed24a8b8249ccc5b99a45a561d6996a9ce143947b48236833"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Gameplay_LadderMatch_0.jsfb",
+      "path": "data/propsets/PropsSet_Gameplay_LadderMatch_0.jsfb",
+      "bytes": 220,
+      "sha256": "3076473e334657ef49347e150a2af3192c7fd51d608a10081269661b13348e9c"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/ladder.webp",
+      "path": "assets/textures/ladder.webp",
+      "bytes": 32228,
+      "sha256": "56bf981076381549525a3a230cdac9b338fe8481910631d041598aec76b63f60"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_amb_2.webp",
+      "path": "assets/textures/env_amb_2.webp",
+      "bytes": 28602,
+      "sha256": "d5c984cc5561d74e5cf29760ba0cc90b242c68507460a570bc1429bf3cb0dcc9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/large_crate.webp",
+      "path": "assets/textures/large_crate.webp",
+      "bytes": 101886,
+      "sha256": "e5d60e506316545e4e203e0aa7b5d5b31a710c63c43d0da759c2eb8cd962e947"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/tb_bag.webp",
+      "path": "assets/textures/tb_bag.webp",
+      "bytes": 267294,
+      "sha256": "30b37a0a353d38954a88954fd78aca8acbdf5cca5790ad90774d969c1052c1a1"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_wg.webp",
+      "path": "assets/textures/env_wg.webp",
+      "bytes": 372,
+      "sha256": "6a17927d08ea00013f94a7d29ac8aa6b3b0ad4730e029b32cd615c32fe78baf8"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/janice.webp",
+      "path": "assets/icons/janice.webp",
+      "bytes": 6886,
+      "sha256": "fac1b4e7343c911ddee31c70efdf2b9d5a4151c3c2946e5789dfc7e571670084"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/bottle.webp",
+      "path": "assets/textures/bottle.webp",
+      "bytes": 10316,
+      "sha256": "215644cd9acca4a1ac2eb3c336d2a8d878a4d52c2d5088bf04a74f96c37e9f27"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/apple.bin",
+      "path": "assets/models/apple.bin",
+      "bytes": 15616,
+      "sha256": "288d3305295b43323f9dca4f10ca234f145ba3c2b936ff1a230b8dda7ff72043"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/bat.bin",
+      "path": "assets/models/bat.bin",
+      "bytes": 22436,
+      "sha256": "44d7554ab60d545f7e8aa1c4d2a2ea2a7615ea95b53da51b088decdb5b26f3ae"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/large_crate.bin",
+      "path": "assets/models/large_crate.bin",
+      "bytes": 27288,
+      "sha256": "eec20b529ed16af78dd6bda87d2b5800e989dcbdf3441ba14eec61ea90922674"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/cinderblock.webp",
+      "path": "assets/icons/cinderblock.webp",
+      "bytes": 3806,
+      "sha256": "d648123c911fc4b3106fdc72f34985b3b3bc0a8e7f5fee1e2b08ffe0ef98d9dc"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_cage.bin",
+      "path": "assets/models/env_cage.bin",
+      "bytes": 673218,
+      "sha256": "0d1b1f00fdd65ff33f630770a92caa296323302b076d4f65190f98767960a104"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/bludgeon_hammer.webp",
+      "path": "assets/icons/bludgeon_hammer.webp",
+      "bytes": 4910,
+      "sha256": "bacacbb3a0cd55be43bbaf14760312b9de33ace48812a5b9007bcd825c30e5e5"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/ladder_ground.webp",
+      "path": "assets/icons/ladder_ground.webp",
+      "bytes": 7978,
+      "sha256": "dd68933a75812b04f2148f678a7edd7f72d945829922d93d8ae681e892c9fa72"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/chair.webp",
+      "path": "assets/textures/chair.webp",
+      "bytes": 21802,
+      "sha256": "9546cd4541e5f71de38d099105b2105973c2bc41c9a5f0547a2a7b986771b7c4"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/crutch.webp",
+      "path": "assets/icons/crutch.webp",
+      "bytes": 3766,
+      "sha256": "39e848b3cbc7f9de89eb429f2a96824d37d61480bd10eed50be31e74af275b10"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/shopping_cart.bin",
+      "path": "assets/models/shopping_cart.bin",
+      "bytes": 185452,
+      "sha256": "386bc493d6d1e84a5e044d04154c8de994b7676a511eed3828e0250d74ea6c4e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/lid.bin",
+      "path": "assets/models/lid.bin",
+      "bytes": 13168,
+      "sha256": "5c34e93b35a87616feb399429eec9d47cb8dccd4c55d000e7c3e50ef4f158490"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/equip_box.bin",
+      "path": "assets/models/equip_box.bin",
+      "bytes": 80512,
+      "sha256": "910af2c418184693c94b95bab9f044549e3391f5b464e3a2d83512c45acfdc8a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_ringmat.bin",
+      "path": "assets/models/env_ringmat.bin",
+      "bytes": 1236328,
+      "sha256": "261f2628a5eb214d9e94ee7826cdcc17fe380ab8d1bce81fabce115e7bde41ea"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_LastManStanding.jsfb",
+      "path": "data/propsets/PropsSet_LastManStanding.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/glass.bin",
+      "path": "assets/models/glass.bin",
+      "bytes": 568,
+      "sha256": "48816cc18f89fe3591903a4e344045fdb79f8eb79ba296d8ea178380ad4fc583"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/steelstepsupper.webp",
+      "path": "assets/icons/steelstepsupper.webp",
+      "bytes": 4470,
+      "sha256": "4336084e57d23c2ba0b0a5bb18bad98b284071379164556cecc8f68b168e20e7"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/shovel.webp",
+      "path": "assets/textures/shovel.webp",
+      "bytes": 39222,
+      "sha256": "c9cef89741e0623b17703e4d243d94b7d6df815ef66146141750d6eb1dd5083b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/small_crate.bin",
+      "path": "assets/models/small_crate.bin",
+      "bytes": 27288,
+      "sha256": "265438660dd66f735179542ff72b7f468254d375bc7a5357ec074602313a9dc3"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/glass.webp",
+      "path": "assets/icons/glass.webp",
+      "bytes": 4398,
+      "sha256": "79a43ed609343d5d9217f634a842811d65082d23fdebc36d792ecf38e9ce3a58"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Wargames.jsfb",
+      "path": "data/propsets/PropsSet_Wargames.jsfb",
+      "bytes": 724,
+      "sha256": "ada8165810de467c1aec09a6d7ee41ca751b9206c57b8788b20bd4b6c9ccc019"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_amb.bin",
+      "path": "assets/models/env_amb.bin",
+      "bytes": 983522,
+      "sha256": "dd059ab22b15af3f58a1f89a4173f71003afb9fb36bfd1f7bd659bed6abbe3a1"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/box.bin",
+      "path": "assets/models/box.bin",
+      "bytes": 2776,
+      "sha256": "a31312553e45def7b12564bd10078326aef4e66d768216bdb5f88ebf800b0cf9"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Inferno.jsfb",
+      "path": "data/propsets/PropsSet_Inferno.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Ambulance.jsfb",
+      "path": "data/propsets/PropsSet_Ambulance.jsfb",
+      "bytes": 156,
+      "sha256": "d664360e679dfca8bcc58298c5a0523ba4baad30421c7f1cd69b48b858c03772"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_floor.bin",
+      "path": "assets/models/env_floor.bin",
+      "bytes": 49606,
+      "sha256": "38ca40c5698d95e240b396507b86bfe85c03704b0865a7d2032b21b0a7f5c336"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/small_crate.webp",
+      "path": "assets/textures/small_crate.webp",
+      "bytes": 101886,
+      "sha256": "e5d60e506316545e4e203e0aa7b5d5b31a710c63c43d0da759c2eb8cd962e947"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/hockey_stick.webp",
+      "path": "assets/textures/hockey_stick.webp",
+      "bytes": 95134,
+      "sha256": "c597d699582898e4f98faed16a010bd5b8c8356a58e0b0515d274260a5547be5"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_dumpster.bin",
+      "path": "assets/models/env_dumpster.bin",
+      "bytes": 249758,
+      "sha256": "77dc5bbec7c92ce45da4d2c06726868958e72768f8ccd13bff2db13541595aa7"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/chainsaw.bin",
+      "path": "assets/models/chainsaw.bin",
+      "bytes": 171500,
+      "sha256": "abc89d52335537e2e3689eb04ebe9b31559dfc065fac5a4a3385f3ce7510b86a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_hiac_1.webp",
+      "path": "assets/textures/env_hiac_1.webp",
+      "bytes": 5274,
+      "sha256": "0a5e5efaf39ba25e68e0e0f8fa095d6f5d7dc734ba8a55242614de6962271b7f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/chainsaw.webp",
+      "path": "assets/textures/chainsaw.webp",
+      "bytes": 20882,
+      "sha256": "1738589b468f899b6662ae7c78952a7c098c72079fa6f2e4cb5ce4709aa06a31"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/baking_tray.bin",
+      "path": "assets/models/baking_tray.bin",
+      "bytes": 5672,
+      "sha256": "c02b8f1f184c0f9b9758b4d1ad586b85998f066e89e7bb7b03a2a57f20446ab9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_casket.webp",
+      "path": "assets/textures/env_casket.webp",
+      "bytes": 37166,
+      "sha256": "69e9b6833d3dfe20f5d79b5cf7b1685306434b808afffb7bde4c5d8e5448f176"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_casket_1.webp",
+      "path": "assets/textures/env_casket_1.webp",
+      "bytes": 30266,
+      "sha256": "fd72371ace8bf92c344462c2767997d30e63b94aa108cc9ebfb9f8bc5d163f73"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/trash.webp",
+      "path": "assets/textures/trash.webp",
+      "bytes": 56696,
+      "sha256": "954b31670b7213fbd52af8cb410f41f10aa04981601437761a69df7bde908354"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_casket.bin",
+      "path": "assets/models/env_casket.bin",
+      "bytes": 343452,
+      "sha256": "c47f52829c9673778decc79b2839d00ab56df8de6267e23ac38b3e27dcc5426b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/bludgeon_hammer.webp",
+      "path": "assets/textures/bludgeon_hammer.webp",
+      "bytes": 126456,
+      "sha256": "c533539b51c5bd994cefafc013497d535593d087f6d49179ac924324b5e24a2c"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/bottle.bin",
+      "path": "assets/models/bottle.bin",
+      "bytes": 64824,
+      "sha256": "d81cd25289ac924d81bd4874581a842a77fae6e453cc9d0944d52d1cf941ea40"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/thumbtacks_bag.webp",
+      "path": "assets/icons/thumbtacks_bag.webp",
+      "bytes": 7930,
+      "sha256": "56119d51fce26ed2c2a979c2c667a5d7cd91a13844da1dec0003cd00aa73eff0"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_SteelCage.jsfb",
+      "path": "data/propsets/PropsSet_SteelCage.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/trash_can.bin",
+      "path": "assets/models/trash_can.bin",
+      "bytes": 12212,
+      "sha256": "6f2422282b1feec39596d4296b159971309b6f4b7b3fb099c253a1fa5010c176"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/item_box.bin",
+      "path": "assets/models/item_box.bin",
+      "bytes": 25656,
+      "sha256": "62e226c7deff1297013cbbca9a0c3ef99889cd0a1ad729d11d327e268d293793"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/shelve.bin",
+      "path": "assets/models/shelve.bin",
+      "bytes": 23568,
+      "sha256": "1adae056c5114da3eff073a119934ceaa7d8f3efffd7db4c06b9902497342792"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/medium_crate.webp",
+      "path": "assets/icons/medium_crate.webp",
+      "bytes": 6994,
+      "sha256": "209ff07ed65c9ff94884791276ef4e12cece7ff8845e87d4652d022654ea83b9"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/chair_beige.webp",
+      "path": "assets/textures/chair_beige.webp",
+      "bytes": 48664,
+      "sha256": "8cb97c6227ccbee01e6f66b2929b9d30ce234aea21d8eca59e7cace07ab396f6"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/item_box.webp",
+      "path": "assets/icons/item_box.webp",
+      "bytes": 5378,
+      "sha256": "cfe9549d800579359d4b7a5e8fb4047c49bf1cb48503e7fc0414535942c7cb86"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/kendostick.webp",
+      "path": "assets/icons/kendostick.webp",
+      "bytes": 3562,
+      "sha256": "04e1aea5865fae7928def4ed03c69b72d0f863a9dde3ded252725baf7dfa9c26"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_6.webp",
+      "path": "assets/textures/env_ec_6.webp",
+      "bytes": 540,
+      "sha256": "18e362045a0b79baaf026bf59812a8a2cd0215b74aa163ee2d13c16bb22cc80b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/large_door.webp",
+      "path": "assets/textures/large_door.webp",
+      "bytes": 24672,
+      "sha256": "6734a754f9e341e4a0fe1cedd3cbf06702810e3f8bb0c1cd44fdd26d2e9ec646"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/bw.webp",
+      "path": "assets/textures/bw.webp",
+      "bytes": 118416,
+      "sha256": "f0d9949de0aa451742fde0815bf4e325d493c92af0e08d99956a13f7d369d69b"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Gameplay_TLCMatch_0.jsfb",
+      "path": "data/propsets/PropsSet_Gameplay_TLCMatch_0.jsfb",
+      "bytes": 220,
+      "sha256": "3d4f42bb62dd54cc6f123bba5bb4e632ea67d93558241fb02522654c19766ba0"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_dumpster_1.webp",
+      "path": "assets/textures/env_dumpster_1.webp",
+      "bytes": 110422,
+      "sha256": "3c56c1377c081d47e8252a9efa61e13740b0af02313bacb61fb4467bf471956d"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_amb.webp",
+      "path": "assets/textures/env_amb.webp",
+      "bytes": 41064,
+      "sha256": "aaa0d7164ad1770bf9d224261ade1fbc4e46894d5463f51298115546ae630ef2"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/two_by_four.webp",
+      "path": "assets/icons/two_by_four.webp",
+      "bytes": 3814,
+      "sha256": "3c842f121f9217ad146f0cc899c1dd28b395ee36fc13b4eb13bcd0651864bc1b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/large_crate.webp",
+      "path": "assets/icons/large_crate.webp",
+      "bytes": 5696,
+      "sha256": "63c217feda3f1158b998b55244527d05a17b186842abc556cb91d6648698d957"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/table_setup.webp",
+      "path": "assets/icons/table_setup.webp",
+      "bytes": 8088,
+      "sha256": "24173964d72567cead52d689f7fa6867a44b96b15f52d3bd00acf0c19e85374e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/guitar.webp",
+      "path": "assets/textures/guitar.webp",
+      "bytes": 39482,
+      "sha256": "6477e743eb2ead155932d444298d468c2fdd11cae3921d27e66e36f77542268c"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/apple.webp",
+      "path": "assets/icons/apple.webp",
+      "bytes": 3376,
+      "sha256": "c10472863594f50df200c96184d3f98826b6c963c23082c8fccbd554c61335cf"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/beer_can.webp",
+      "path": "assets/icons/beer_can.webp",
+      "bytes": 3350,
+      "sha256": "7025161e92ba7ab70a0619743fd438bbf315ade04597ac4930471e643c81b6bd"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/safety.webp",
+      "path": "assets/textures/safety.webp",
+      "bytes": 130514,
+      "sha256": "50704281d1e7556e0a1b95352b51abc0d7e7debb31baecf199438a7aeadda985"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_wg_ring.bin",
+      "path": "assets/models/env_wg_ring.bin",
+      "bytes": 2974360,
+      "sha256": "a216e9019f3f24a2679a3fecfac274403f395eece9f9834874e64bfb79dc844f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_10.webp",
+      "path": "assets/textures/env_ec_10.webp",
+      "bytes": 286,
+      "sha256": "115605c4791d272a9c78fadddafc604a63ff1649f6ba4a5764acac2b102f8f1f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_wg_4.webp",
+      "path": "assets/textures/env_wg_4.webp",
+      "bytes": 13664,
+      "sha256": "c03ea4bc722c6348518aef8de836318592fdf337b6d35587ee01905f7fc66832"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_EliminationChamber.jsfb",
+      "path": "data/propsets/PropsSet_EliminationChamber.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_cage.webp",
+      "path": "assets/textures/env_cage.webp",
+      "bytes": 3482,
+      "sha256": "776f7730e34d7266f5fb01b22610a68d57392484578a77918f7810a4ce6ed87b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/lighttube.bin",
+      "path": "assets/models/lighttube.bin",
+      "bytes": 9392,
+      "sha256": "06753c70498279deae8ec5096dff8efe58ca8b5ac8e3f87a8937174e53cee500"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/shelf.webp",
+      "path": "assets/icons/shelf.webp",
+      "bytes": 13644,
+      "sha256": "0ff9a16be1cc91cd128d926952cea4d8a6189369891fbfc44084046cf3eb3e2b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/shop_cart.webp",
+      "path": "assets/textures/shop_cart.webp",
+      "bytes": 52910,
+      "sha256": "431df6dfd1b02171ee324f29c7200d09f3098309ee9d54d2547e2023439cb66e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/chair_mocap.bin",
+      "path": "assets/models/chair_mocap.bin",
+      "bytes": 64740,
+      "sha256": "67926406a77070d21bf68d36c66b06c187c363a763a89755d0c4d227911b6638"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/table_ground.webp",
+      "path": "assets/icons/table_ground.webp",
+      "bytes": 3468,
+      "sha256": "8ceae0565bb4fa09c631cd94154825ae701bae0d0d9ba6727416c171bf8ced2a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/chair_folded.webp",
+      "path": "assets/icons/chair_folded.webp",
+      "bytes": 7924,
+      "sha256": "eb44277e655486f2e3ebda95d9d3036e8a03501197d0529a8c2bf9d7eb4266f1"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/barrel.bin",
+      "path": "assets/models/barrel.bin",
+      "bytes": 31344,
+      "sha256": "3ebde8456b6e670867614ad05d796cfc1acb987298e72ffd4f656cce5ce3ef89"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/chair_mocap.webp",
+      "path": "assets/textures/chair_mocap.webp",
+      "bytes": 27406,
+      "sha256": "d09ce7437cdddf41fc3792dd58a98f8491ba4729ca66720009c922e43893157f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/janice.bin",
+      "path": "assets/models/janice.bin",
+      "bytes": 196688,
+      "sha256": "562709ad4469dfc217e96ace6eb036b8a7a78c150331c8c681671339fe029425"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/medium_crate.bin",
+      "path": "assets/models/medium_crate.bin",
+      "bytes": 27288,
+      "sha256": "8a2fa59b0f23a53c9c208ca543c0aa12ffa819a187692374c9b311d97841d107"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/upper_stair.bin",
+      "path": "assets/models/upper_stair.bin",
+      "bytes": 63012,
+      "sha256": "095823800cb94e5591948a886e37aa0c63d3b69c9096cf2d68d3885cc3522a1d"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/ground_ladder.bin",
+      "path": "assets/models/ground_ladder.bin",
+      "bytes": 157768,
+      "sha256": "450240a4cc9898a141855aa8f3d1fbf7d06165e89119c51a13438c9280ba9b2e"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/kendo.webp",
+      "path": "assets/textures/kendo.webp",
+      "bytes": 69720,
+      "sha256": "70456fc04914f7caed42441d899412ab0638b4cfa6c808c1ba1f57a9889298b4"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/guitar.webp",
+      "path": "assets/icons/guitar.webp",
+      "bytes": 5678,
+      "sha256": "ec2c7c14623280be44b9fefbe052a7e9f4e0cd5a3498eb271376992e6b124e82"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/rock.bin",
+      "path": "assets/models/rock.bin",
+      "bytes": 10156,
+      "sha256": "bf12a8de80931a2ff0d5c63c193ac9889cca396adaa02d78a3263eb4fcc602e3"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_4.webp",
+      "path": "assets/textures/env_ec_4.webp",
+      "bytes": 6812,
+      "sha256": "732c376f89b344e8985a38f1352355bc2e4e4ebd1524619ec5f5b3c5af601364"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/thumbtacks_bag.bin",
+      "path": "assets/models/thumbtacks_bag.bin",
+      "bytes": 177202,
+      "sha256": "3307af38eca15e9a93c0e67fa806d519501d042a08e2d4941a484191d4d1f69b"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/ground_chair.bin",
+      "path": "assets/models/ground_chair.bin",
+      "bytes": 42828,
+      "sha256": "d2df1727dbe34ae40b5cefd475efa79e713659d2f0f005937d8835e6f34fb8d2"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_dumpster.webp",
+      "path": "assets/textures/env_dumpster.webp",
+      "bytes": 110132,
+      "sha256": "e36b491ad740ebfb782d21b6f134ce600759dfd30377f519d1b775049e33d1b6"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_barricade.bin",
+      "path": "assets/models/env_barricade.bin",
+      "bytes": 1398580,
+      "sha256": "4959563d0583eea8e451f71305ab89daec0a7aac5a5008cd22053ebca30403ee"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/stun_grenade.webp",
+      "path": "assets/icons/stun_grenade.webp",
+      "bytes": 5660,
+      "sha256": "df067ccbfacc5b174c826858978974cfc3cbaaa3a2a3f1d064b918e0bd753f7c"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/casket.bin",
+      "path": "assets/models/casket.bin",
+      "bytes": 44532,
+      "sha256": "9525bab6d8a11ffb34733019b1a5ef9f0450a42b5c2f7c4d7d1d232acb03427a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/belt_pedestol.bin",
+      "path": "assets/models/belt_pedestol.bin",
+      "bytes": 22704,
+      "sha256": "0e2f850622fec1633919be4e1265cbbab252193e7b7fe30fa905fd50ecb75bcd"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/tombstone.webp",
+      "path": "assets/icons/tombstone.webp",
+      "bytes": 4014,
+      "sha256": "8dd2f41ac3083dfb6ce9af06ba2096df9d548f99bf469720a8f410d7bd4f06b2"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/shopping_cart.webp",
+      "path": "assets/icons/shopping_cart.webp",
+      "bytes": 21556,
+      "sha256": "97e014b1d8715b4f30a110f85745a2e93c17dc0896763be2aec4c22e559b09db"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/mecha_sword.webp",
+      "path": "assets/textures/mecha_sword.webp",
+      "bytes": 142580,
+      "sha256": "bda0cc2bec73d9aaa7966294fe87926fd86a08b58e54fdc9c940acfda10963da"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/beer_can.webp",
+      "path": "assets/textures/beer_can.webp",
+      "bytes": 110114,
+      "sha256": "5425064b1ca2d99c1f6b2f873249cafc66d7198e69515b71ff92009fc2419896"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/shelf.webp",
+      "path": "assets/textures/shelf.webp",
+      "bytes": 154826,
+      "sha256": "9dbaa5e9837738b786756763a087101f16f70c16df73a92e9d5d66e40926ad22"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Gameplay_Casket.jsfb",
+      "path": "data/propsets/PropsSet_Gameplay_Casket.jsfb",
+      "bytes": 156,
+      "sha256": "ba2aa08b1cc10f6cee04647c26946b007934853780441d1795c5a695a95e5360"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/football.webp",
+      "path": "assets/textures/football.webp",
+      "bytes": 10070,
+      "sha256": "ea23c2787130f12e6c53dc5d2755cec2f7c609c893056e11dac07692321b0be7"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/stop_sign.bin",
+      "path": "assets/models/stop_sign.bin",
+      "bytes": 2136,
+      "sha256": "0e46fe98122761708bd5d9d7c4b587df527333ab8c402c31d85b8b464be48b44"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_cage_1.webp",
+      "path": "assets/textures/env_cage_1.webp",
+      "bytes": 1514,
+      "sha256": "21ee779586caf3ce76a5845402490a00f7f4cfc1429a7991ec3a8dea576f85aa"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_HIAC.jsfb",
+      "path": "data/propsets/PropsSet_HIAC.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_8.webp",
+      "path": "assets/textures/env_ec_8.webp",
+      "bytes": 120,
+      "sha256": "04f4fffbf58f273e76217446a3a7d1a2ed8bd9d08fc610ef6ccbc3dce2d47753"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/chair_grey.webp",
+      "path": "assets/textures/chair_grey.webp",
+      "bytes": 28434,
+      "sha256": "5ec41a0e1012aa8d8f1a3f828f4ee518bddb09bc5dc5346a9a7f847086d0d8e7"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/two_by_four.webp",
+      "path": "assets/textures/two_by_four.webp",
+      "bytes": 62484,
+      "sha256": "90d150654041bd1850df9ce5464204e2ff3f9573d1566d963d7cebcc0b2408ea"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/small_crate.webp",
+      "path": "assets/icons/small_crate.webp",
+      "bytes": 4576,
+      "sha256": "71b3972ef330848b2884078b92b12996d6ee4daadf00b48f027575378c8d6f89"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/bat.webp",
+      "path": "assets/icons/bat.webp",
+      "bytes": 4012,
+      "sha256": "67c720361c272774d5421a9f3a057a84c5ebffd21e67713b6161cc75ec9c5b6f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_cage_3.webp",
+      "path": "assets/textures/env_cage_3.webp",
+      "bytes": 9346,
+      "sha256": "4b2c61758dfcfd9ea88c4cf0affe689fdb902bd6ed64e9bc2c26438a11d68281"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/chainsaw.webp",
+      "path": "assets/icons/chainsaw.webp",
+      "bytes": 6324,
+      "sha256": "71576cfddaa1e1af867a29a6540640635e7402c68c6d340267723c6166e85d48"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/barrel.webp",
+      "path": "assets/textures/barrel.webp",
+      "bytes": 110442,
+      "sha256": "64e8ec888f65b7b2d2c406cd7760917c719c62d8dbd1cdbfd6339ad059e1fdef"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/safety_cone.bin",
+      "path": "assets/models/safety_cone.bin",
+      "bytes": 19584,
+      "sha256": "5555769bd3fb1e874cf1a5fba378dfbff0ecbf8396a8b482d90729d81f158a4d"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/env_wg.bin",
+      "path": "assets/models/env_wg.bin",
+      "bytes": 737972,
+      "sha256": "005843583a91e6249bb549d960ebb9c2bcddb5f704442c3e91eac67c73176365"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/ground_table.bin",
+      "path": "assets/models/ground_table.bin",
+      "bytes": 60136,
+      "sha256": "8250ba27abd99a81c33069d75844c0135c82e2ddd86cebbb6b36328338ce2931"
+    },
+    {
+      "url": "https://propseteditor.com/js/profiles.js",
+      "path": "js/profiles.js",
+      "bytes": 4317,
+      "sha256": "7d83524cc82023e7946a4c102c9b638b19b890f5410725387d44fdf39356c982"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/sledgehammer.webp",
+      "path": "assets/textures/sledgehammer.webp",
+      "bytes": 16946,
+      "sha256": "4058bbd2839cdab3ca899bfb12454de914974940c2cb6b15c490a1dbb1de8a49"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/trashcan.webp",
+      "path": "assets/icons/trashcan.webp",
+      "bytes": 5130,
+      "sha256": "9b710efd41403299439e5cf30df5a422538536f8108a489dbef291aadf28819a"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Gameplay_TableMatch_0.jsfb",
+      "path": "data/propsets/PropsSet_Gameplay_TableMatch_0.jsfb",
+      "bytes": 220,
+      "sha256": "a8cc471a55d43d78b342466da3554f42ea3e2cd7902c6e7b225903772c4115fa"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/table.bin",
+      "path": "assets/models/table.bin",
+      "bytes": 60136,
+      "sha256": "504521de0b682523d9dc676fc3deeb8c2c47063971b1181fb5190bf6d87fa3d1"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/hockey_stick.bin",
+      "path": "assets/models/hockey_stick.bin",
+      "bytes": 20174,
+      "sha256": "f7c3fe989588ecef4bc9bcc442e7ba7e29dd6f7f6d48bf75424933e8703ece6c"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/safetycone.webp",
+      "path": "assets/icons/safetycone.webp",
+      "bytes": 4936,
+      "sha256": "a0d505bf7539b34f039cc7e599bca30c81797fa8802a8cbd52d0a07619d7a59d"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_2.webp",
+      "path": "assets/textures/env_ec_2.webp",
+      "bytes": 66398,
+      "sha256": "c092fceb692e1e3dd54b7ad681416743d7f3b271c6905dea6995976155414900"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_Underground.jsfb",
+      "path": "data/propsets/PropsSet_Underground.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/cardboard_box.webp",
+      "path": "assets/icons/cardboard_box.webp",
+      "bytes": 5482,
+      "sha256": "889eb84cdc21dbd303068eb05383abb58163eb42e043011cae9f4ac6f0137780"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_wg_2.webp",
+      "path": "assets/textures/env_wg_2.webp",
+      "bytes": 7344,
+      "sha256": "9283ae8c1532ec8c8fb2d2303029ce22af30f6bc5bb44022fe73edae1b3cbebe"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/stop.webp",
+      "path": "assets/textures/stop.webp",
+      "bytes": 22962,
+      "sha256": "2aa626627d97834569814e05314d4399a675560a1ad396815d04f2b94a459d07"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/kendo_stick.bin",
+      "path": "assets/models/kendo_stick.bin",
+      "bytes": 56560,
+      "sha256": "8af04a7f7e7509d82f6016311b535782a695159793fd75a27ce22d2d0f6efa8a"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/bat.webp",
+      "path": "assets/textures/bat.webp",
+      "bytes": 33318,
+      "sha256": "d1e31c651029b2b6e48747237ae7a2564cb2c5ee74e13386469d55268e47d473"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/ladder.bin",
+      "path": "assets/models/ladder.bin",
+      "bytes": 172146,
+      "sha256": "b04071779a10234b647148f5982669f39cf034470cf7487d082f2e819914aec2"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/ground_chair_mocap.bin",
+      "path": "assets/models/ground_chair_mocap.bin",
+      "bytes": 64740,
+      "sha256": "9cc2d3d1cc11845cd19af5e1b161c1735d2bdfd4f4a2aaa19039fd6fd41220ee"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_FallsCountAnywhere.jsfb",
+      "path": "data/propsets/PropsSet_FallsCountAnywhere.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/data/propsets/PropsSet_IQuit.jsfb",
+      "path": "data/propsets/PropsSet_IQuit.jsfb",
+      "bytes": 32,
+      "sha256": "f3d8bf6343dc65fd4adb4247b18cac35e348fd0c3f88714a05642f7e210d1e4f"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/hhh_hammer.bin",
+      "path": "assets/models/hhh_hammer.bin",
+      "bytes": 7192,
+      "sha256": "6601565b74d5be0a339da5c65000f6e8d9661db78f807935f355d29bec9e5615"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/hhh_hammer.webp",
+      "path": "assets/icons/hhh_hammer.webp",
+      "bytes": 6906,
+      "sha256": "305fa8d5e679416e65067010ad7fa2d38203aba9f8a534b1452f520fc3d6a373"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/env_ec_1.webp",
+      "path": "assets/textures/env_ec_1.webp",
+      "bytes": 2816,
+      "sha256": "383bca24bb1d9e50c7fa577a92fce942d1849822c65c271d0eb0c0115db44a94"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/item_box.webp",
+      "path": "assets/textures/item_box.webp",
+      "bytes": 41338,
+      "sha256": "4fef4d3b46f086edab846d06ffeda515479fd40d391a9bd1c61e5456d6594862"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/hhh_hammer.webp",
+      "path": "assets/textures/hhh_hammer.webp",
+      "bytes": 16946,
+      "sha256": "4058bbd2839cdab3ca899bfb12454de914974940c2cb6b15c490a1dbb1de8a49"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/tombstone.bin",
+      "path": "assets/models/tombstone.bin",
+      "bytes": 403354,
+      "sha256": "7ccb697d062132df2bd34d0504c2285c8a0878eb1c132285ba58df4bc283e248"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/chair.bin",
+      "path": "assets/models/chair.bin",
+      "bytes": 33796,
+      "sha256": "66790eb9e4d4048db96f57e34a2eb0ec8073bd0968ef03a68bcc830640164e45"
+    },
+    {
+      "url": "https://propseteditor.com/assets/icons/lighttube.webp",
+      "path": "assets/icons/lighttube.webp",
+      "bytes": 3788,
+      "sha256": "f8a63b3555958f52a428319162a8abb6adce2bd7dbaa515afebba19b8d32d612"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/football.bin",
+      "path": "assets/models/football.bin",
+      "bytes": 10976,
+      "sha256": "df4c51e5d3cb3c68f6ac1bdc7d750716a2d1bcc17d59c43009df0b74cc8189d4"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/mecha_sword.bin",
+      "path": "assets/models/mecha_sword.bin",
+      "bytes": 159928,
+      "sha256": "b60f77fb554dd4e4615f22a168310b5aea0557e444aaea01803af1a3cdaa2d95"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/crutch.webp",
+      "path": "assets/textures/crutch.webp",
+      "bytes": 12578,
+      "sha256": "baad9d2267f0b75318ce9179ccdcdae297d43c0c2aa527c48308d7480570f047"
+    },
+    {
+      "url": "https://propseteditor.com/assets/models/large_door.bin",
+      "path": "assets/models/large_door.bin",
+      "bytes": 3868,
+      "sha256": "f9fcc7a9cb0431ad872ee9cc9da1ee88cbb60a1a809bbd7f6e9d365df3012b45"
+    },
+    {
+      "url": "https://propseteditor.com/assets/textures/trash_can_lid.webp",
+      "path": "assets/textures/trash_can_lid.webp",
+      "bytes": 107444,
+      "sha256": "784cf832a016c4dfe57c9df3369572b0f0ddd01bf375069a47b77608439107f3"
+    }
+  ],
+  "failures": []
+}

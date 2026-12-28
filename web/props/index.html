@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PropSetEditor</title>
+  <meta name="description" content="Design arena prop layouts with PropSetEditor.">
+  
+  
+  
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238b45ff'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='12' fill='white' text-anchor='middle'%3EPSD%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three@0.170.0/build/three.module.js",
+      "three/addons/": "./vendor/three@0.170.0/examples/jsm/",
+      "@dimforge/rapier3d-compat": "./vendor/@dimforge/rapier3d-compat@0.19.3/rapier.mjs",
+      "three-mesh-bvh": "./vendor/three-mesh-bvh@0.9.15/build/index.module.js",
+      "mp4-muxer": "./vendor/mp4-muxer@5.1.3/build/mp4-muxer.mjs"
+    }
+  }
+  </script>
+<script src="../user-messages.js"></script><script src="../activity.js"></script></head>
+<body>
+<div id="app">
+  <aside id="sidebar" tabindex="0" aria-label="Prop designer menu">
+    <header class="brand">
+      <div>
+        <h1 data-site-name>PropSetEditor</h1>
+        <div class="prop-credit">Created by Tribute modder <strong>Robert</strong><br><a href="https://propseteditor.com/" target="_blank" rel="noopener noreferrer">propseteditor.com</a></div>
+      </div>
+      <button class="icon-btn sidebar-close" id="btn-sidebar-close" title="Close panel" aria-label="Close panel">✕</button>
+    </header>
+
+    <section class="panel prop-disclaimer">
+      <strong>Third-party prop viewer</strong>
+      <p>This viewer is Robert's work, originally hosted at <a href="https://propseteditor.com/" target="_blank" rel="noopener noreferrer">propseteditor.com</a>. Forge integrates a local copy; the original work is credited to its author.</p>
+    </section>
+    <section class="panel" id="match-panel">
+      <div class="tabs panel-tabs" role="tablist" aria-label="Layouts">
+        <button type="button" role="tab" id="tab-matches" aria-selected="true">Matches</button>
+        <button type="button" role="tab" id="tab-profiles" aria-selected="false">Prop Profiles</button>
+      </div>
+      <div id="profiles-view" hidden>
+        <div class="match-row">
+          <button type="button" class="icon-btn" id="profile-prev" title="Previous profile" aria-label="Previous profile">◀</button>
+          <select id="profile-select" aria-label="Profile" title="The uploaded .propsprofile you are editing"></select>
+          <button type="button" class="icon-btn" id="profile-next" title="Next profile" aria-label="Next profile">▶</button>
+        </div>
+        <p class="match-status" id="profile-status"></p>
+      </div>
+      <div id="matches-view">
+      <div class="match-row">
+        <button type="button" class="icon-btn" id="match-prev" title="Previous match" aria-label="Previous match">◀</button>
+        <select id="match-select" aria-label="Match" title="The match whose props you are designing (remembered in this browser)" data-title-feature="matches" data-title-on="The match whose prop set you are editing"></select>
+        <button type="button" class="icon-btn" id="match-next" title="Next match" aria-label="Next match">▶</button>
+      </div>
+      <p class="match-status" id="match-status"></p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Arena</h2>
+      <div class="seg" id="env-seg" role="radiogroup" aria-label="Environment"></div>
+      <div class="toggles">
+        <label class="toggle"><input type="checkbox" id="opt-autosnap" checked><span></span>Auto snapping</label>
+        <label class="toggle"><input type="checkbox" id="opt-stacking"><span></span>Stacking</label>
+        <label class="toggle"><input type="checkbox" id="opt-stage"><span></span>Entrance stage</label>
+        <label class="toggle"><input type="checkbox" id="opt-xray"><span></span>X-ray arena</label>
+        <label class="toggle" title="Props that go into each other turn red, and the bottom bar counts them"><input type="checkbox" id="opt-overlap" checked><span></span>Overlap warning</label>
+      </div>
+    </section>
+
+    <section class="panel grow">
+      <div class="panel-head">
+        <div class="tabs" role="tablist" aria-label="Library">
+          <button type="button" role="tab" id="tab-props" aria-selected="true" aria-controls="prop-grid">Props</button>
+          <button type="button" role="tab" id="tab-sets" aria-selected="false" aria-controls="set-grid">Sets <span class="count" id="sets-count"></span></button>
+        </div>
+        <div class="head-actions" id="props-actions">
+          <button class="text-btn" id="btn-manage" title="Show or hide props in the catalog and wheel">List</button>
+          <!-- Custom props are switched off for now (the dialog and code are still here). -->
+          <button class="text-btn" id="btn-custom" title="Add your own OBJ as a prop" hidden>+ Custom</button>
+        </div>
+        <div class="head-actions" id="sets-actions" hidden>
+          <button class="text-btn" id="btn-sets-export" title="Download all your sets as a file (backup, or to move them to another browser)">Export</button>
+          <button class="text-btn" id="btn-sets-import" title="Add a set from a share code, or sets from an exported file">Import</button>
+        </div>
+      </div>
+      <input type="search" id="prop-search" placeholder="Search props…" autocomplete="off">
+      <div id="state-bar"></div>
+      <div id="prop-grid" role="listbox" aria-label="Props"></div>
+      <div id="set-grid" role="listbox" aria-label="Prop sets" hidden></div>
+    </section>
+
+    <section class="panel">
+      <h2>Profile</h2>
+      <div class="row">
+        <button class="btn primary" id="btn-export" title="Save a .propsprofile" data-title-feature="jsfbExport" data-title-on="Save a .propsprofile, or a game prop set (.jsfb)">Export</button>
+        <button class="btn" id="btn-import" title="Add the props of a .propsprofile" data-title-feature="jsfbImport" data-title-on="Add the props of a .propsprofile, or open a game prop set (PropsSet_*.jsfb)">Import</button>
+      </div>
+      <div class="row between">
+        <span class="muted" id="placed-count">0 props placed</span>
+        <button class="text-btn danger" id="btn-clear">Clear scene</button>
+      </div>
+    </section>
+  </aside>
+
+  <main id="viewport">
+    <div id="canvas-host"></div>
+
+    <div class="showcase-bar" id="showcase-bar" hidden>
+      <button class="chip" id="sc-play" type="button">❚❚ Pause</button>
+      <div class="tool-seg" id="sc-speed" role="radiogroup" aria-label="Speed">
+        <button class="chip" role="radio" type="button" data-speed="slow">Slow</button>
+        <button class="chip" role="radio" type="button" data-speed="normal">Normal</button>
+        <button class="chip" role="radio" type="button" data-speed="fast">Fast</button>
+      </div>
+      <button class="chip sc-record" id="sc-record" type="button" title="Saves one full circle as a small video: 10 s, 720p">● Record a turn</button>
+      <button class="chip" id="sc-exit" type="button">Exit (Esc)</button>
+      <span class="sc-hint">Drag to change the angle · scroll to zoom · Space pauses</span>
+    </div>
+
+    <div class="view-toolbar">
+      <button class="icon-btn mobile-only" id="btn-sidebar" title="Props panel">☰</button>
+      <button class="chip" id="btn-view-top" title="Top view (T)">Top</button>
+      <button class="chip" id="btn-view-persp" title="Perspective view">3D</button>
+      <button class="chip" id="btn-frame" title="Frame selection (F) / everything (Home)">Frame</button>
+      <button class="chip" id="btn-walk" title="Walk navigation (Shift+`), like Blender's: the mouse looks around, W A S D move. Click keeps the view, Esc goes back">Walk</button>
+      <span class="sep"></span>
+      <div class="tool-seg" role="radiogroup" aria-label="Handles">
+        <button class="chip" role="radio" id="btn-gizmo-move" title="Move handles (W)">✥ Move</button>
+        <button class="chip" role="radio" id="btn-gizmo-rotate" title="Rotate handles (E)">⟳ Rotate</button>
+      </div>
+      <button class="chip" id="btn-space" title="Handle axes: world or the prop's own (local)">World</button>
+      <span class="sep"></span>
+      <button class="chip" id="btn-physics" aria-pressed="false" title="Physics (P): placed props drop from above the cursor and settle where they land">⤓ Physics</button>
+      <span class="sep"></span>
+      <button class="chip" id="btn-undo" title="Undo (Ctrl+Z)">↶</button>
+      <button class="chip" id="btn-redo" title="Redo (Ctrl+Shift+Z)">↷</button>
+      <span class="sep"></span>
+      <button class="chip icon" id="btn-shot" title="Screenshot: copies a picture of the view (no handles or highlights) to paste anywhere, or download it" aria-label="Screenshot">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+      </button>
+      <button class="chip" id="btn-showcase" title="Showcase: hides the panels and slowly circles the camera around your props. Record a turn to save it as a video">🎬 Showcase</button>
+      <button class="chip icon" id="btn-settings" title="Settings: walk keys and mouse speed" aria-label="Settings">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="chip" id="btn-help" title="Controls">?</button>
+    </div>
+
+    <div id="selection-card" class="card" hidden></div>
+
+    <div id="hud" hidden></div>
+    <div id="walk-cross" hidden>
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <path d="M12 2v7M12 15v7M2 12h7M15 12h7" stroke="#000" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+        <path d="M12 2v7M12 15v7M2 12h7M15 12h7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div id="statusbar">
+      <span id="status-coords">X — Y — Z —</span>
+      <button type="button" class="status-warn" id="status-overlap" title="Props going into each other (they show red). Click to select them" hidden></button>
+      <span id="status-env"></span>
+    </div>
+
+    <div id="marquee" hidden></div>
+    <div id="gizmo-readout" class="readout" hidden></div>
+    <div id="wheel" hidden></div>
+    <div id="drop-hint" hidden><div>Drop a <b>.propsprofile</b><span data-feature="jsfbImport" hidden> or a game <b>.jsfb</b></span> to import</div></div>
+
+    <div id="loading">
+      <div class="loader-box">
+        <div class="brand-mark big">PSD</div>
+        <div class="bar"><i id="loading-bar"></i></div>
+        <p id="loading-text">Loading arena…</p>
+      </div>
+    </div>
+  </main>
+</div>
+
+<dialog id="dlg-export" class="dlg">
+  <form method="dialog">
+    <h3>Export</h3>
+    <!-- Switched off for now (js/features.js): exporting a game prop set. -->
+    <div class="seg two" id="exp-format" role="radiogroup" aria-label="File type" data-feature="jsfbExport" hidden>
+      <button type="button" role="radio" data-format="profile" title="The Blender add-on's format">Profile <small>.propsprofile</small></button>
+      <button type="button" role="radio" data-format="jsfb" title="The game's own file for one match type (PropsSet_*.jsfb)">Game prop set <small>.jsfb</small></button>
+    </div>
+    <label class="field"><span>File name</span>
+      <div class="suffix-input"><input id="exp-name" value="untitled" spellcheck="false" autocomplete="off"><em id="exp-ext">.propsprofile</em></div>
+    </label>
+    <datalist id="exp-names"></datalist>
+    <div class="bake-path" id="exp-bake" hidden>
+      <div class="bake-head"><b>Where it goes</b></div>
+      <code id="exp-bake-path"></code>
+      <p>Put the file in that folder, replacing the one with the same name, then bake your BakeMe folder. The game only picks it up from there.</p>
+    </div>
+    <label class="toggle"><input type="checkbox" id="exp-selected"><span></span>Selected props only</label>
+    <label class="toggle" title="Imported entries whose prop ID / state this app doesn't know. The Blender add-on drops these."><input type="checkbox" id="exp-unknown" checked><span></span><span id="exp-unknown-label">Keep unrecognized entries</span></label>
+    <label class="field" id="exp-preview-field"><span id="exp-summary">Preview</span>
+      <textarea id="exp-preview" readonly spellcheck="false"></textarea>
+    </label>
+    <div class="exp-jsfb" id="exp-jsfb" hidden></div>
+    <p class="exp-folder muted small" id="exp-folder-line" hidden></p>
+    <div class="dlg-actions">
+      <button class="btn" value="cancel">Close</button>
+      <button class="btn" type="button" id="exp-append" title="Add these props to the end of an existing .propsprofile">Append to file…</button>
+      <button class="btn" type="button" id="exp-copy">Copy</button>
+      <button class="btn primary" type="button" id="exp-download">Download</button>
+      <button class="btn" type="button" id="exp-folder" hidden title="Write the file straight into the game's folder (Ctrl+S)">Save to game folder</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-custom" class="dlg">
+  <form method="dialog" id="custom-form">
+    <h3>Add custom prop</h3>
+    <p class="muted">Your OBJ stays in this browser. Use the same scale and orientation as the built-in models.</p>
+    <label class="field"><span>Model (.obj)</span><input type="file" id="cus-obj" accept=".obj" required></label>
+    <label class="field"><span>Label</span><input id="cus-label" required placeholder="e.g. Steel Chair Gold"></label>
+    <div class="row">
+      <label class="field"><span>Prop ID</span><input id="cus-pid" type="number" min="0" required></label>
+      <label class="field"><span>State</span><select id="cus-state"></select></label>
+    </div>
+    <label class="field"><span>Icon (optional PNG/WebP)</span><input type="file" id="cus-icon" accept="image/*"></label>
+    <p class="form-error" id="cus-error"></p>
+    <div class="dlg-actions">
+      <button class="btn" value="cancel" formnovalidate>Cancel</button>
+      <button class="btn primary" type="submit" id="cus-save">Add prop</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-set" class="dlg">
+  <form method="dialog" id="set-form">
+    <h3>Save as set</h3>
+    <p class="muted">Save these props exactly as they are, as a group you can place again anywhere.</p>
+    <div class="set-preview"><img id="set-thumb" alt=""></div>
+    <label class="field"><span>Name</span><input id="set-name" required maxlength="60" autocomplete="off"></label>
+    <p class="muted small" id="set-summary"></p>
+    <div class="dlg-actions">
+      <button class="btn" value="cancel" formnovalidate>Cancel</button>
+      <button class="btn primary" type="submit">Save set</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-set-code" class="dlg">
+  <form method="dialog" id="code-form">
+    <h3>Import sets</h3>
+    <p class="muted">Paste a set's share code. Pressing Ctrl+V anywhere on the site opens this too.</p>
+    <label class="field"><span>Share code</span>
+      <textarea id="code-input" class="code-input" rows="3" spellcheck="false" autocomplete="off" placeholder="PSD-SET1:…"></textarea>
+    </label>
+    <div id="code-preview" hidden>
+      <div class="set-preview"><img id="code-thumb" alt=""></div>
+      <p class="code-sum"><b id="code-name"></b><br><span class="muted small" id="code-count"></span></p>
+    </div>
+    <p class="muted small" id="code-note"></p>
+    <p class="form-error" id="code-error"></p>
+    <div class="dlg-actions">
+      <button class="text-btn code-file" type="button" id="code-file" title="Add the sets in a file made with Export">From a file…</button>
+      <button class="btn" value="cancel">Cancel</button>
+      <button class="btn primary" type="submit" id="code-add" disabled>Add set</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-manage" class="dlg">
+  <form method="dialog">
+    <h3>Prop list</h3>
+    <p class="muted">Hidden props stay importable but leave the catalog and wheel.</p>
+    <div id="manage-list"></div>
+    <div class="dlg-actions">
+      <button class="btn primary" value="ok">Done</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-connect" class="dlg">
+  <form method="dialog">
+    <h3>Connect PropsSet folder</h3>
+    <div id="con-step1">
+      <p>Pick the <b>Environment\PropsSet</b> folder inside a BakeMe folder you bake. The site opens the match prop sets already in it, as they are, and adds any of its <span class="con-count"></span> that are missing. From then on, switching matches opens that match's file in the folder, and your edits save into it by themselves.</p>
+      <div class="bake-path">
+        <div class="bake-head"><b>Where the folder can be</b></div>
+        <p>Chrome and Edge won't open anything inside system folders such as Program Files, Windows or AppData, which is where Steam puts the game and often the mod tools. They say the folder "contains system files", whatever it holds.</p>
+        <p>So keep a BakeMe folder of its own inside Desktop, Documents or Downloads (not those folders themselves), for example:</p>
+        <code>Documents\BakeMe_Propsets\Environment\PropsSet</code>
+        <p>Connect that PropsSet folder, then bake BakeMe_Propsets with your mod tool.</p>
+      </div>
+      <p class="muted small">Nothing in the folder changes until you confirm on the next step.</p>
+    </div>
+    <div id="con-step2" hidden>
+      <p>Folder: <b id="con-folder"></b></p>
+      <p id="con-replace"></p>
+      <p class="muted small" id="con-note"></p>
+    </div>
+    <div class="dlg-actions">
+      <button class="text-btn danger con-overwrite" type="button" id="con-overwrite" hidden title="Write the site's versions (as edited in this browser, or vanilla) over the match files here. Each original is kept once as <name>.jsfb.bak.">Replace them instead</button>
+      <button class="btn" value="cancel">Cancel</button>
+      <button class="btn primary" type="button" id="con-choose">Choose folder…</button>
+      <button class="btn primary" type="button" id="con-ok" hidden>Connect</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-settings" class="dlg wide">
+  <form method="dialog">
+    <h3>Settings</h3>
+    <h4>Walk navigation</h4>
+    <div class="set-line">
+      <label class="set-range"><span>Mouse sensitivity</span>
+        <input type="range" id="set-look" min="0.2" max="3" step="0.05">
+        <output id="set-look-val" for="set-look"></output>
+      </label>
+      <label class="toggle"><input type="checkbox" id="set-invert"><span></span>Invert mouse (push up to look down)</label>
+    </div>
+    <p class="muted small">Click a key, then press the new one. <kbd>Backspace</kbd> clears it, <kbd>Esc</kbd> cancels. Keys go by their place on the keyboard, so they stay put on any layout.</p>
+    <div id="kb-list" class="kb-list"></div>
+    <p class="kb-note" id="kb-note" aria-live="polite"></p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" id="set-reset" title="Blender's keys and mouse speed">Reset to defaults</button>
+      <button class="btn primary" value="ok">Done</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-unsaved" class="dlg">
+  <form method="dialog">
+    <h3>Unsaved changes</h3>
+    <p><b id="unsaved-name"></b> has changes that aren't saved in its file yet.</p>
+    <div class="dlg-actions">
+      <button class="btn" value="cancel">Cancel</button>
+      <button class="btn" value="discard">Don't save</button>
+      <button class="btn primary" value="save">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-welcome" class="dlg">
+  <form method="dialog">
+    <h3>Welcome to <span data-site-name>PropSetEditor</span></h3>
+    <p class="muted">Design arena prop layouts and export them as a .propsprofile.</p>
+    <dl class="welcome-list">
+      <dt>Place</dt><dd>Click a prop on the left, then click in the arena (or hold Q for the prop wheel)</dd>
+      <dt>Look around</dt><dd>Right-drag to orbit, Shift + drag to pan, wheel to zoom</dd>
+      <dt>Edit</dt><dd>Click a prop to select it; the panel on the right moves, turns and arranges it</dd>
+      <dt>Match</dt><dd>Pick a match at the top: each one remembers its own layout</dd>
+      <dt>Save</dt><dd>Export when you're done. Everything also saves in this browser by itself</dd>
+    </dl>
+    <div class="dlg-actions">
+      <button class="btn" type="button" id="welcome-controls">All controls</button>
+      <button class="btn primary" value="ok">Start designing</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-help" class="dlg wide">
+  <form method="dialog">
+    <h3>Controls</h3>
+    <div class="help-grid">
+      <div>
+        <h4>Camera</h4>
+        <dl>
+          <dt>Right-drag · Shift + drag · Wheel</dt><dd>Orbit · pan · zoom</dd>
+          <dt>T · F · Home</dt><dd>Top view · frame selection · frame all</dd>
+          <dt>Camera button</dt><dd>Screenshot, copied to paste anywhere</dd>
+          <dt>Showcase</dt><dd>Hides the panels and circles the camera around your props; Record a turn saves a video</dd>
+          <dt>Shift + ` · Walk</dt><dd>Walk around: W A S D + mouse, click keeps the view, Esc goes back</dd>
+        </dl>
+        <details class="help-more"><summary>All walk keys</summary><dl id="help-walk"><!-- the keys as set, from settings-ui.js --></dl></details>
+        <h4>Placing</h4>
+        <dl>
+          <dt>Click a prop · Hold Q</dt><dd>Start placing it · prop wheel</dd>
+          <dt>Click · Click + drag</dt><dd>Place one · place a line (Shift: 45°, wheel: spacing)</dd>
+          <dt>[ · ] · Esc</dt><dd>Turn it · stop placing</dd>
+          <dt>Colors</dt><dd>Chairs and ladders come in the game's other colors: pick one above the list before placing, or in the panel of placed ones</dd>
+          <dt>Sets tab</dt><dd>Click a set to stamp copies; its share button copies a code, Ctrl+V adds one</dd>
+        </dl>
+        <h4>Files</h4>
+        <dl>
+          <dt>Import · Export</dt><dd>Add a .propsprofile to the scene · save one</dd>
+          <dt data-feature="jsfbExport jsfbImport" hidden>Game prop set</dt><dd data-feature="jsfbExport jsfbImport" hidden>Import / Export a <b>PropsSet_*.jsfb</b>; it goes in <b>BakeMe\Environment\PropsSet</b>, then bake</dd>
+          <dt data-feature="jsfbExport" hidden>Ctrl + S</dt><dd data-feature="jsfbExport" hidden>Save the match or game file now, or open Export</dd>
+          <dt data-feature-off="jsfbExport">Ctrl + S</dt><dd data-feature-off="jsfbExport">Open Export</dd>
+        </dl>
+        <h4>Matches</h4>
+        <dl>
+          <dt>Match · ◀ ▶</dt><dd>Each match remembers its own layout, starting from the game's defaults</dd>
+          <dt>Prop Profiles tab</dt><dd>Upload a folder of .propsprofile files into the site and step through them; Save or Ctrl+S keeps changes, Download gets the file back</dd>
+          <dt data-feature="matches" hidden>Connect PropsSet folder</dt><dd data-feature="matches" hidden>Opens and saves the match files in that folder (https only, not inside Program Files)</dd>
+        </dl>
+      </div>
+      <div>
+        <h4>Editing</h4>
+        <dl>
+          <dt>Click · Shift + click · drag</dt><dd>Select · add · box select</dd>
+          <dt>W · E</dt><dd>Move · rotate handles (Ctrl snaps, Shift turns freely)</dd>
+          <dt>Drag a prop · Arrows</dt><dd>Slide it · nudge (Shift ×5, Alt fine)</dd>
+          <dt>[ · ]</dt><dd>Turn 15° (Shift 90°, Alt 1°)</dd>
+          <dt>G · R</dt><dd>Blender-style move · rotate</dd>
+          <dt>Ctrl + D · M</dt><dd>Duplicate · mirror a copy (Shift+M: front ↔ back)</dd>
+          <dt>Panel</dt><dd>Line up / space evenly several props, drag a letter to scrub a value</dd>
+          <dt>Ctrl + G</dt><dd>Save as a set</dd>
+          <dt>Delete · Ctrl + A · Esc</dt><dd>Delete · select all · deselect</dd>
+          <dt>Ctrl + Z · Ctrl + Shift + Z</dt><dd>Undo · redo</dd>
+        </dl>
+        <h4>Physics</h4>
+        <dl>
+          <dt>P</dt><dd>Placed props drop and settle (↑ ↓ height, Shift + click tumbles)</dd>
+          <dt>End</dt><dd>Let the selection fall</dd>
+        </dl>
+        <h4>Arena panel</h4>
+        <p class="muted">The arena buttons are for Free design; a match always uses its own arena. Auto snapping puts props on the ring, floor, stage or roof; Stacking on other props. Overlap warning turns props that go into each other red (the count in the bottom bar selects them).</p>
+      </div>
+    </div>
+    <div class="dlg-actions"><button class="btn primary" value="ok">Got it</button></div>
+  </form>
+</dialog>
+
+<div id="toasts" aria-live="polite"></div>
+<input type="file" id="file-import" accept=".propsprofile,.txt,.jsfb" hidden>
+<input type="file" id="file-append" accept=".propsprofile,.txt" hidden>
+<input type="file" id="file-sets" accept=".json,application/json" hidden>
+<input type="file" id="file-profiles" webkitdirectory multiple hidden>
+
+<script type="module">
+const showError=error=>{
+  document.getElementById('loading').classList.remove('done');
+  document.getElementById('loading-text').textContent='Prop designer could not start: '+error.message;
+  parent.postMessage({forge:true,type:'error',message:error.message},location.origin);
+};
+window.addEventListener('error',event=>showError(event.error||new Error(event.message)));
+window.addEventListener('unhandledrejection',event=>showError(event.reason instanceof Error?event.reason:new Error(String(event.reason))));
+import('./js/main.js').catch(showError);
+</script>
+<script src="../scroll-effects.js"></script></body>
+</html>

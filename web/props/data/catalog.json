@@ -1,0 +1,661 @@
+{
+  "_forge_fallback": true,
+  "_notice": "Original prop catalog was absent from supplied Forge ZIP. 3D model viewing is supported; native prop exports require verified game identifiers.",
+  "state_definitions": {},
+  "env_models": {
+    "ec": "env_ec.bin",
+    "barricade": "env_barricade.bin",
+    "hiac": "env_hiac.bin",
+    "ringmat": "env_ringmat.bin",
+    "cage": "env_cage.bin",
+    "ramp": "env_ramp.bin",
+    "dumpster": "env_dumpster.bin",
+    "casket": "env_casket.bin",
+    "floor": "env_floor.bin",
+    "ec_ring": "env_ec_ring.bin",
+    "hiac_ring": "env_hiac_ring.bin",
+    "wg_ring": "env_wg_ring.bin",
+    "wg": "env_wg.bin",
+    "amb": "env_amb.bin",
+    "stage": "env_stage.bin"
+  },
+  "env_textures": {},
+  "props": [
+    {
+      "key": "apple",
+      "label": [
+        "Apple"
+      ],
+      "states": {
+        "Default": "apple.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "apple.webp"
+    },
+    {
+      "key": "baking_tray",
+      "label": [
+        "Baking Tray"
+      ],
+      "states": {
+        "Default": "baking_tray.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "baking_tray.webp"
+    },
+    {
+      "key": "barrel",
+      "label": [
+        "Barrel"
+      ],
+      "states": {
+        "Default": "barrel.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "barrel.webp"
+    },
+    {
+      "key": "bat",
+      "label": [
+        "Bat"
+      ],
+      "states": {
+        "Default": "bat.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "bat.webp"
+    },
+    {
+      "key": "beer_can",
+      "label": [
+        "Beer Can"
+      ],
+      "states": {
+        "Default": "beer_can.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "beer_can.webp"
+    },
+    {
+      "key": "belt_pedestol",
+      "label": [
+        "Belt Pedestol"
+      ],
+      "states": {
+        "Default": "belt_pedestol.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "belt_pedestol.webp"
+    },
+    {
+      "key": "bludgeon_hammer",
+      "label": [
+        "Bludgeon Hammer"
+      ],
+      "states": {
+        "Default": "bludgeon_hammer.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "bludgeon_hammer.webp"
+    },
+    {
+      "key": "bottle",
+      "label": [
+        "Bottle"
+      ],
+      "states": {
+        "Default": "bottle.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "bottle.webp"
+    },
+    {
+      "key": "box",
+      "label": [
+        "Box"
+      ],
+      "states": {
+        "Default": "box.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "cardboard_box.webp"
+    },
+    {
+      "key": "bw_bat",
+      "label": [
+        "Bw Bat"
+      ],
+      "states": {
+        "Default": "bw_bat.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "bw_bat.webp"
+    },
+    {
+      "key": "casket",
+      "label": [
+        "Casket"
+      ],
+      "states": {
+        "Default": "casket.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "casket.webp"
+    },
+    {
+      "key": "chainsaw",
+      "label": [
+        "Chainsaw"
+      ],
+      "states": {
+        "Default": "chainsaw.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "chainsaw.webp"
+    },
+    {
+      "key": "chair",
+      "label": [
+        "Chair"
+      ],
+      "states": {
+        "Default": "chair.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "chair_folded.webp",
+      "alt_icon": {
+        "state": "Unfolded",
+        "icon": "chair_unfolded.webp"
+      }
+    },
+    {
+      "key": "chair_mocap",
+      "label": [
+        "Chair Mocap"
+      ],
+      "states": {
+        "Default": "chair_mocap.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "chair_folded.webp"
+    },
+    {
+      "key": "cinderblock",
+      "label": [
+        "Cinderblock"
+      ],
+      "states": {
+        "Default": "cinderblock.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "cinderblock.webp"
+    },
+    {
+      "key": "crutch",
+      "label": [
+        "Crutch"
+      ],
+      "states": {
+        "Default": "crutch.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "crutch.webp"
+    },
+    {
+      "key": "equip_box",
+      "label": [
+        "Equip Box"
+      ],
+      "states": {
+        "Default": "equip_box.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "equipment_box.webp"
+    },
+    {
+      "key": "football",
+      "label": [
+        "Football"
+      ],
+      "states": {
+        "Default": "football.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "football.webp"
+    },
+    {
+      "key": "glass",
+      "label": [
+        "Glass"
+      ],
+      "states": {
+        "Default": "glass.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "glass.webp"
+    },
+    {
+      "key": "ground_chair",
+      "label": [
+        "Ground Chair"
+      ],
+      "states": {
+        "Default": "ground_chair.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "chair_unfolded.webp"
+    },
+    {
+      "key": "ground_chair_mocap",
+      "label": [
+        "Ground Chair Mocap"
+      ],
+      "states": {
+        "Default": "ground_chair_mocap.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "chair_unfolded.webp"
+    },
+    {
+      "key": "ground_ladder",
+      "label": [
+        "Ground Ladder"
+      ],
+      "states": {
+        "Default": "ground_ladder.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "ladder_ground.webp"
+    },
+    {
+      "key": "ground_table",
+      "label": [
+        "Ground Table"
+      ],
+      "states": {
+        "Default": "ground_table.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "table_ground.webp"
+    },
+    {
+      "key": "guitar",
+      "label": [
+        "Guitar"
+      ],
+      "states": {
+        "Default": "guitar.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "guitar.webp"
+    },
+    {
+      "key": "hhh_hammer",
+      "label": [
+        "Hhh Hammer"
+      ],
+      "states": {
+        "Default": "hhh_hammer.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "hhh_hammer.webp"
+    },
+    {
+      "key": "hockey_stick",
+      "label": [
+        "Hockey Stick"
+      ],
+      "states": {
+        "Default": "hockey_stick.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "hockeystick.webp"
+    },
+    {
+      "key": "item_box",
+      "label": [
+        "Item Box"
+      ],
+      "states": {
+        "Default": "item_box.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "item_box.webp"
+    },
+    {
+      "key": "janice",
+      "label": [
+        "Janice"
+      ],
+      "states": {
+        "Default": "janice.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "janice.webp"
+    },
+    {
+      "key": "kendo_stick",
+      "label": [
+        "Kendo Stick"
+      ],
+      "states": {
+        "Default": "kendo_stick.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "kendostick.webp"
+    },
+    {
+      "key": "ladder",
+      "label": [
+        "Ladder"
+      ],
+      "states": {
+        "Default": "ladder.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "ladder_setup.webp",
+      "alt_icon": {
+        "state": "Ground",
+        "icon": "ladder_ground.webp"
+      }
+    },
+    {
+      "key": "large_crate",
+      "label": [
+        "Large Crate"
+      ],
+      "states": {
+        "Default": "large_crate.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "large_crate.webp"
+    },
+    {
+      "key": "large_door",
+      "label": [
+        "Large Door"
+      ],
+      "states": {
+        "Default": "large_door.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "large_door.webp"
+    },
+    {
+      "key": "lid",
+      "label": [
+        "Lid"
+      ],
+      "states": {
+        "Default": "lid.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "trashcan_lid.webp"
+    },
+    {
+      "key": "lighttube",
+      "label": [
+        "Lighttube"
+      ],
+      "states": {
+        "Default": "lighttube.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "lighttube.webp"
+    },
+    {
+      "key": "mecha_sword",
+      "label": [
+        "Mecha Sword"
+      ],
+      "states": {
+        "Default": "mecha_sword.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "mecha_sword.webp"
+    },
+    {
+      "key": "medium_crate",
+      "label": [
+        "Medium Crate"
+      ],
+      "states": {
+        "Default": "medium_crate.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "medium_crate.webp"
+    },
+    {
+      "key": "rock",
+      "label": [
+        "Rock"
+      ],
+      "states": {
+        "Default": "rock.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "rock.webp"
+    },
+    {
+      "key": "safety_cone",
+      "label": [
+        "Safety Cone"
+      ],
+      "states": {
+        "Default": "safety_cone.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "safetycone.webp"
+    },
+    {
+      "key": "shelve",
+      "label": [
+        "Shelve"
+      ],
+      "states": {
+        "Default": "shelve.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "shelf.webp"
+    },
+    {
+      "key": "shopping_cart",
+      "label": [
+        "Shopping Cart"
+      ],
+      "states": {
+        "Default": "shopping_cart.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "shopping_cart.webp"
+    },
+    {
+      "key": "shovel",
+      "label": [
+        "Shovel"
+      ],
+      "states": {
+        "Default": "shovel.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "shovel.webp"
+    },
+    {
+      "key": "silly_hammer",
+      "label": [
+        "Silly Hammer"
+      ],
+      "states": {
+        "Default": "silly_hammer.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "silly_hammer.webp"
+    },
+    {
+      "key": "sledgehammer",
+      "label": [
+        "Sledgehammer"
+      ],
+      "states": {
+        "Default": "sledgehammer.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "sledgehammer.webp"
+    },
+    {
+      "key": "small_crate",
+      "label": [
+        "Small Crate"
+      ],
+      "states": {
+        "Default": "small_crate.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "small_crate.webp"
+    },
+    {
+      "key": "stop_sign",
+      "label": [
+        "Stop Sign"
+      ],
+      "states": {
+        "Default": "stop_sign.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "stopsign.webp"
+    },
+    {
+      "key": "stun_grenade",
+      "label": [
+        "Stun Grenade"
+      ],
+      "states": {
+        "Default": "stun_grenade.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "stun_grenade.webp"
+    },
+    {
+      "key": "table",
+      "label": [
+        "Table"
+      ],
+      "states": {
+        "Default": "table.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "table_setup.webp",
+      "alt_icon": {
+        "state": "Ground",
+        "icon": "table_ground.webp"
+      }
+    },
+    {
+      "key": "thumbtacks_bag",
+      "label": [
+        "Thumbtacks Bag"
+      ],
+      "states": {
+        "Default": "thumbtacks_bag.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "thumbtacks_bag.webp"
+    },
+    {
+      "key": "tombstone",
+      "label": [
+        "Tombstone"
+      ],
+      "states": {
+        "Default": "tombstone.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "tombstone.webp"
+    },
+    {
+      "key": "trash_can",
+      "label": [
+        "Trash Can"
+      ],
+      "states": {
+        "Default": "trash_can.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "trashcan.webp"
+    },
+    {
+      "key": "two_by_four",
+      "label": [
+        "Two By Four"
+      ],
+      "states": {
+        "Default": "two_by_four.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "two_by_four.webp"
+    },
+    {
+      "key": "upper_stair",
+      "label": [
+        "Upper Stair"
+      ],
+      "states": {
+        "Default": "upper_stair.bin"
+      },
+      "prop_id": null,
+      "unverified_mapping": true,
+      "icon": "steelstepsupper.webp"
+    }
+  ]
+}

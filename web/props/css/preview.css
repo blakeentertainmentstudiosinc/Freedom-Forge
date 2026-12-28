@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{margin:0;background:#13141d;color:#dddce9;font:13px system-ui;display:flex;flex-direction:column;height:100vh}.toolbar{display:flex;align-items:center;gap:10px;padding:14px;flex-wrap:wrap;background:#1b1c29}button,select{background:#292a3c;color:#eee;border:1px solid #41425d;border-radius:6px;padding:8px;cursor:pointer}label{display:flex;align-items:center;gap:5px}#view{flex:1;min-height:150px;overflow:hidden}#view canvas{display:block}.timeline{display:flex;gap:12px;padding:12px 18px}.timeline input{flex:1;accent-color:#9867fb}output{width:75px}#status{margin:0;padding:0 18px 14px;color:#a6a6bb}
+
+.preview-label{color:#d6f2ed;letter-spacing:.035em}.native-clip-state{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;background:#171923;border-bottom:1px solid #303348;padding:9px 15px;min-height:42px}.native-clip-state #clip-name{font-weight:650}.native-clip-state #clip-meta{color:#aeb2c7;font-size:12px}.timeline button:disabled,.timeline select:disabled{opacity:.5;cursor:not-allowed}
+.timeline{align-items:center;flex-wrap:wrap}.timeline output{width:128px;white-space:nowrap;font-variant-numeric:tabular-nums}.timeline input[type=checkbox]{flex:0}.timeline input[type=range]{min-width:120px}.toolbar select{max-width:260px}input[hidden],select[hidden]{display:none}
+.embedded-player .preview-label,.embedded-player #wwe-rig,.embedded-player .preview-bones-control,.embedded-player .native-clip-state{display:none}
+.embedded-player .toolbar{padding:10px 14px;gap:12px;background:#171923;border-bottom:1px solid #303348}
+.embedded-player #open-native{margin-left:auto}.embedded-player .timeline{border-top:1px solid #303348;background:#171923;margin-top:0}
+.embedded-player #status{font-size:12px;padding:0 18px 10px;background:#171923}
+@media(max-width:600px){.toolbar{gap:8px;padding:9px}.toolbar select{max-width:150px}.embedded-player #open-native{margin-left:0}.timeline{gap:9px;padding:10px}.timeline input[type=range]{min-width:160px}.timeline output{width:108px}}
+
+#view{position:relative}#preview-loading{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;gap:12px;background:rgba(19,20,29,.82);color:#eee;pointer-events:none}#preview-loading[hidden]{display:none}.loading-spinner{width:24px;height:24px;border:3px solid #41425d;border-top-color:#b38aff;border-radius:50%;animation:preview-spin .9s linear infinite}@keyframes preview-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.loading-spinner{animation:none}}
+
+/* Hide scrollbar chrome in every Forge WebView window without disabling scrolling. */
+html, body, * { scrollbar-width: none !important; scrollbar-gutter: auto !important; }
+*::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; }

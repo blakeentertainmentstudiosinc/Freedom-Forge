@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freedom Forge — Forge · Native WWE Clip Preview</title><link rel="stylesheet" href="css/preview.css">
+<script type="importmap">{"imports":{"three":"./vendor/three@0.170.0/build/three.module.js","three/addons/":"./vendor/three@0.170.0/examples/jsm/"}}</script><script src="../activity.js"></script></head>
+<body>
+<div class="toolbar"><strong class="preview-label">Animation preview</strong>
+<label>Skeleton <select id="wwe-rig-select" aria-label="Game skeleton"><option value="skel_male_std.jsfb">Male standard</option><option value="skel_fem_std.jsfb">Female standard</option><option value="skel_male_wide.jsfb">Male wide</option><option value="skel_fem_lyra_valkyria.jsfb">Female Lyra</option><option value="skel_belt_10100.jsfb">Belt rig</option></select></label>
+<label>Display rig <select id="display-rig" aria-label="Display skeleton"><option value="blender" selected>Blender rig</option><option value="native">Native game skeleton</option></select></label><label>Body <select id="body-mesh" aria-label="Preview body"><option value="auto">Automatic</option><option value="male">Male</option><option value="female">Female</option><option value="none">Skeleton only</option></select></label><button id="skeleton-toggle" type="button" aria-pressed="true">Hide skeleton</button><input type="checkbox" id="bones" checked hidden aria-hidden="true"><button id="frame">Reset view</button>
+<label id="actor-control" hidden>Show <select id="actor-view" aria-label="Preview actors"><option value="both">Attacker + defender</option><option value="attacker">Attacker</option><option value="defender">Defender</option></select></label><button id="open-native">Open .clip / .clips</button><input id="native-file" type="file" accept=".clip,.clips" hidden><select id="native-member" aria-label="Clip collection member" hidden></select></div>
+<div class="native-clip-state"><span id="clip-name">No animation selected</span><span id="clip-meta">Choose an animation or open a clip.</span></div>
+<div id="view"><div id="preview-loading" role="status" hidden><span class="loading-spinner" aria-hidden="true"></span><strong id="preview-loading-text">Loading animation…</strong></div></div>
+<div class="timeline"><button id="play" disabled>Play</button><input type="range" id="seek" disabled min="0" max="0" step="0.001" value="0" aria-label="WWE clip position"><output id="time">—</output><label>Speed <select id="speed" disabled><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label><label><input id="loop" type="checkbox" checked disabled>Loop</label></div>
+<p id="status" role="status">Choose a native clip to preview its skeletal motion.</p>
+<script>
+const showError=error=>{
+  const reason=error?.message||String(error||'Unknown error');
+  document.getElementById('status').hidden=false;
+  document.getElementById('status').textContent='Preview could not start: '+reason;
+  document.getElementById('preview-loading').hidden=true;
+  parent.postMessage({forge:true,type:'preview-error',message:reason},location.origin);
+};
+window.addEventListener('error',event=>showError(event.error||new Error(event.message)));
+window.addEventListener('unhandledrejection',event=>showError(event.reason instanceof Error?event.reason:new Error(String(event.reason))));
+</script>
+<!-- Standard module loading prevents a dynamic import from being used as the
+     entry point; preview continues to work within the existing iframe. -->
+<script type="module" src="./js/preview.js"></script>
+<script>
+const previewModule=document.querySelector('script[src="./js/preview.js"]');
+previewModule.addEventListener('error',async()=>{
+  // A failed module dependency is otherwise reported by Chromium as an
+  // unhelpful "Failed to fetch dynamically imported module" message.
+  // Diagnose only on error; successful preview startup makes no extra requests.
+  const dependencies=['./js/preview.js','./js/body-mesh.js','./js/actor-placement.js',
+    './js/skeleton-colors.js','./js/native-motion.js',
+    './vendor/three@0.170.0/build/three.module.js',
+    './vendor/three@0.170.0/examples/jsm/controls/OrbitControls.js'];
+  let detail='The animation module failed to initialize.';
+  for(const path of dependencies){
+    try{
+      const r=await fetch(path,{cache:'no-store'});
+      if(!r.ok){detail=path+' returned HTTP '+r.status+'. Restore the complete Forge application folder.';break;}
+      const kind=r.headers.get('content-type')||'';
+      if(!kind.includes('javascript')){detail=path+' was served as '+kind+' instead of JavaScript.';break;}
+    }catch(e){detail='Could not request '+path+': '+e.message;break;}
+  }
+  showError(new Error(detail+' Use Reload Preview to retry.'));
+});
+</script><script src="../scroll-effects.js"></script></body></html>
+
