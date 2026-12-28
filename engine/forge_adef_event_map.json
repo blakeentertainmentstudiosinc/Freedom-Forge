@@ -1,0 +1,938 @@
+{
+  "source": "static analysis of supplied WWE2K26_x64.exe",
+  "format": "return_address_rva -> registered_callback_name",
+  "limitation": "calls to common guard are not proof event action executed; maps only those 186 sites",
+  "return_addresses": {
+    "16e04ba": {
+      "name": "MajorReversal_Start",
+      "callback_rva": "16e0450",
+      "callsite_rva": "16e04b5"
+    },
+    "16e0bb4": {
+      "name": "MajorReversal_End",
+      "callback_rva": "16e0ba0",
+      "callsite_rva": "16e0baf"
+    },
+    "16e0c94": {
+      "name": "MajorReversal_Branch",
+      "callback_rva": "16e0c80",
+      "callsite_rva": "16e0c8f"
+    },
+    "16e0e4f": {
+      "name": "MinorReversal_Start",
+      "callback_rva": "16e0e00",
+      "callsite_rva": "16e0e4a"
+    },
+    "16e140e": {
+      "name": "MinorReversal_End",
+      "callback_rva": "16e1400",
+      "callsite_rva": "16e1409"
+    },
+    "16e154e": {
+      "name": "ReversalInterrupt",
+      "callback_rva": "16e1540",
+      "callsite_rva": "16e1549"
+    },
+    "16e15ce": {
+      "name": "PerfectReversalStart",
+      "callback_rva": "16e15c0",
+      "callsite_rva": "16e15c9"
+    },
+    "16e161e": {
+      "name": "Disable_Reversal",
+      "callback_rva": "16e1610",
+      "callsite_rva": "16e1619"
+    },
+    "16e164e": {
+      "name": "Enable_Reversal",
+      "callback_rva": "16e1640",
+      "callsite_rva": "16e1649"
+    },
+    "16e167e": {
+      "name": "ForceEnableReversal_On",
+      "callback_rva": "16e1670",
+      "callsite_rva": "16e1679"
+    },
+    "16e16ae": {
+      "name": "ForceEnableReversal_Off",
+      "callback_rva": "16e16a0",
+      "callsite_rva": "16e16a9"
+    },
+    "16e16de": {
+      "name": "Distracted_Start",
+      "callback_rva": "16e16d0",
+      "callsite_rva": "16e16d9"
+    },
+    "16e172e": {
+      "name": "Distracted_End",
+      "callback_rva": "16e1720",
+      "callsite_rva": "16e1729"
+    },
+    "16e1945": {
+      "name": "Cheap_Shot_Start",
+      "callback_rva": "16e1930",
+      "callsite_rva": "16e1940"
+    },
+    "16e1e56": {
+      "name": "ApproachOfferReady",
+      "callback_rva": "16e1e00",
+      "callsite_rva": "16e1e51"
+    },
+    "16e1f8e": {
+      "name": "DirectionalThrow_End",
+      "callback_rva": "16e1f80",
+      "callsite_rva": "16e1f89"
+    },
+    "16e1ff8": {
+      "name": "StartComebackMinigame",
+      "callback_rva": "16e1fe0",
+      "callsite_rva": "16e1ff3"
+    },
+    "16e2054": {
+      "name": "StartTradingBlows",
+      "callback_rva": "16e2040",
+      "callsite_rva": "16e204f"
+    },
+    "16e216e": {
+      "name": "CollateralCollisionWindowStart",
+      "callback_rva": "16e2160",
+      "callsite_rva": "16e2169"
+    },
+    "16e21ae": {
+      "name": "CollateralCollisionWindowEnd",
+      "callback_rva": "16e21a0",
+      "callsite_rva": "16e21a9"
+    },
+    "16e21fd": {
+      "name": "CollateralCollisionWindowEnd",
+      "callback_rva": "16e21a0",
+      "callsite_rva": "16e21f8"
+    },
+    "16e23fe": {
+      "name": "ComboStart",
+      "callback_rva": "16e23f0",
+      "callsite_rva": "16e23f9"
+    },
+    "16e246e": {
+      "name": "ComboEnd",
+      "callback_rva": "16e2460",
+      "callsite_rva": "16e2469"
+    },
+    "16e24de": {
+      "name": "ComboBranch",
+      "callback_rva": "16e24d0",
+      "callsite_rva": "16e24d9"
+    },
+    "16e254d": {
+      "name": "ComboBranch",
+      "callback_rva": "16e24d0",
+      "callsite_rva": "16e2548"
+    },
+    "16e25e4": {
+      "name": "GrappleCombo_End",
+      "callback_rva": "16e25c0",
+      "callsite_rva": "16e25df"
+    },
+    "16e2714": {
+      "name": "GrappleComboBranch",
+      "callback_rva": "16e2700",
+      "callsite_rva": "16e270f"
+    },
+    "16e27ce": {
+      "name": "DodgeBreakoutStart",
+      "callback_rva": "16e27c0",
+      "callsite_rva": "16e27c9"
+    },
+    "16e280e": {
+      "name": "DodgeBreakoutEnd",
+      "callback_rva": "16e2800",
+      "callsite_rva": "16e2809"
+    },
+    "16e285e": {
+      "name": "DodgeBreakoutEnd",
+      "callback_rva": "16e2800",
+      "callsite_rva": "16e2859"
+    },
+    "16e28e4": {
+      "name": "SetPlace",
+      "callback_rva": "16e2890",
+      "callsite_rva": "16e28df"
+    },
+    "16e2aa4": {
+      "name": "SetCageState",
+      "callback_rva": "16e2a90",
+      "callsite_rva": "16e2a9f"
+    },
+    "16e2aee": {
+      "name": "SetPlaceTrenchRing",
+      "callback_rva": "16e2ae0",
+      "callsite_rva": "16e2ae9"
+    },
+    "16e2bce": {
+      "name": "SetRunning",
+      "callback_rva": "16e2bc0",
+      "callsite_rva": "16e2bc9"
+    },
+    "16e2de4": {
+      "name": "ReplayWindowStart",
+      "callback_rva": "16e2dc0",
+      "callsite_rva": "16e2ddf"
+    },
+    "16e2efe": {
+      "name": "ReplayWindowEnd",
+      "callback_rva": "16e2ef0",
+      "callsite_rva": "16e2ef9"
+    },
+    "16e2f6e": {
+      "name": "StrikeReactionBranch",
+      "callback_rva": "16e2f60",
+      "callsite_rva": "16e2f69"
+    },
+    "16e2ff9": {
+      "name": "SyncMotionBreakBegin",
+      "callback_rva": "16e2fc0",
+      "callsite_rva": "16e2ff4"
+    },
+    "16e3218": {
+      "name": "SyncMotionBreakEnd",
+      "callback_rva": "16e3200",
+      "callsite_rva": "16e3213"
+    },
+    "16e3324": {
+      "name": "SyncMotionBreakAssignCast",
+      "callback_rva": "16e3310",
+      "callsite_rva": "16e331f"
+    },
+    "16e335e": {
+      "name": "SyncMotionBreakClearCast",
+      "callback_rva": "16e3350",
+      "callsite_rva": "16e3359"
+    },
+    "16e341d": {
+      "name": "AudioSpecific",
+      "callback_rva": "16e33f0",
+      "callsite_rva": "16e3418"
+    },
+    "16e348e": {
+      "name": "AudioSpecificEnd",
+      "callback_rva": "16e3480",
+      "callsite_rva": "16e3489"
+    },
+    "16e3565": {
+      "name": "SSVO_MOVE_TAUNT",
+      "callback_rva": "16e3550",
+      "callsite_rva": "16e3560"
+    },
+    "16e367e": {
+      "name": "COM_BRAWL_START",
+      "callback_rva": "16e3670",
+      "callsite_rva": "16e3679"
+    },
+    "16e371c": {
+      "name": "PropSFX",
+      "callback_rva": "16e36c0",
+      "callsite_rva": "16e3717"
+    },
+    "16e3935": {
+      "name": "HitBuffBegin",
+      "callback_rva": "16e3920",
+      "callsite_rva": "16e3930"
+    },
+    "16e396e": {
+      "name": "HitBuffEnd",
+      "callback_rva": "16e3960",
+      "callsite_rva": "16e3969"
+    },
+    "16e399e": {
+      "name": "SetScriptedMoveFinalDamage",
+      "callback_rva": "16e3990",
+      "callsite_rva": "16e3999"
+    },
+    "16e39f5": {
+      "name": "ShowPain",
+      "callback_rva": "16e39e0",
+      "callsite_rva": "16e39f0"
+    },
+    "16e3b84": {
+      "name": "EnvironmentalEffect",
+      "callback_rva": "16e3b60",
+      "callsite_rva": "16e3b7f"
+    },
+    "16e3c5e": {
+      "name": "MotionPlaybackReadyStart",
+      "callback_rva": "16e3c50",
+      "callsite_rva": "16e3c59"
+    },
+    "16e3cae": {
+      "name": "MotionPlaybackReadyEnd",
+      "callback_rva": "16e3ca0",
+      "callsite_rva": "16e3ca9"
+    },
+    "16e3d07": {
+      "name": "SetWeaponBreakInfo",
+      "callback_rva": "16e3ce0",
+      "callsite_rva": "16e3d02"
+    },
+    "16e3d4e": {
+      "name": "ClearWeaponBreakInfo",
+      "callback_rva": "16e3d40",
+      "callsite_rva": "16e3d49"
+    },
+    "16e3d7e": {
+      "name": "WeaponBreakOkStart",
+      "callback_rva": "16e3d70",
+      "callsite_rva": "16e3d79"
+    },
+    "16e3dae": {
+      "name": "WeaponBreakOkEnd",
+      "callback_rva": "16e3da0",
+      "callsite_rva": "16e3da9"
+    },
+    "16e3efe": {
+      "name": "UndertakerChanceToHellsGateStart",
+      "callback_rva": "16e3ef0",
+      "callsite_rva": "16e3ef9"
+    },
+    "16e3f4e": {
+      "name": "UndertakerChanceToHellsGateEnd",
+      "callback_rva": "16e3f40",
+      "callsite_rva": "16e3f49"
+    },
+    "16e3f8e": {
+      "name": "GrappleCarryChanceStart",
+      "callback_rva": "16e3f80",
+      "callsite_rva": "16e3f89"
+    },
+    "16e3fbe": {
+      "name": "GrappleCarryChanceEnd",
+      "callback_rva": "16e3fb0",
+      "callsite_rva": "16e3fb9"
+    },
+    "16e3fee": {
+      "name": "GrappleCarryBranch",
+      "callback_rva": "16e3fe0",
+      "callsite_rva": "16e3fe9"
+    },
+    "16e405e": {
+      "name": "PrebakeAnim_Start",
+      "callback_rva": "16e4050",
+      "callsite_rva": "16e4059"
+    },
+    "16e409e": {
+      "name": "PrebakeAnim_End",
+      "callback_rva": "16e4090",
+      "callsite_rva": "16e4099"
+    },
+    "16e40ee": {
+      "name": "LadderTableCorrectionStart",
+      "callback_rva": "16e40d0",
+      "callsite_rva": "16e40e9"
+    },
+    "16e415e": {
+      "name": "LadderTableCorrectionEnd",
+      "callback_rva": "16e4150",
+      "callsite_rva": "16e4159"
+    },
+    "16e435d": {
+      "name": "RagdollScaleEnd",
+      "callback_rva": "16e4340",
+      "callsite_rva": "16e4358"
+    },
+    "16e4407": {
+      "name": "RagdollKeyframeStart",
+      "callback_rva": "16e43e0",
+      "callsite_rva": "16e4402"
+    },
+    "16e4520": {
+      "name": "RagdollKeyframeEnd",
+      "callback_rva": "16e4500",
+      "callsite_rva": "16e451b"
+    },
+    "16e479d": {
+      "name": "TableDebrisDynamic",
+      "callback_rva": "16e4780",
+      "callsite_rva": "16e4798"
+    },
+    "16e6286": {
+      "name": "SyncOff",
+      "callback_rva": "16e6260",
+      "callsite_rva": "16e6281"
+    },
+    "16e635a": {
+      "name": "VIB",
+      "callback_rva": "16e6320",
+      "callsite_rva": "16e6355"
+    },
+    "16e6394": {
+      "name": "CameraVibrate",
+      "callback_rva": "16e6380",
+      "callsite_rva": "16e638f"
+    },
+    "16e63d4": {
+      "name": "RingShake",
+      "callback_rva": "16e63c0",
+      "callsite_rva": "16e63cf"
+    },
+    "16e6c35": {
+      "name": "Breakout",
+      "callback_rva": "16e6c20",
+      "callsite_rva": "16e6c30"
+    },
+    "16e6cb1": {
+      "name": "NeckHomingStart",
+      "callback_rva": "16e6c90",
+      "callsite_rva": "16e6cac"
+    },
+    "16e6d0e": {
+      "name": "NeckHomingEnd",
+      "callback_rva": "16e6d00",
+      "callsite_rva": "16e6d09"
+    },
+    "16e6e4b": {
+      "name": "Attack",
+      "callback_rva": "16e6e20",
+      "callsite_rva": "16e6e46"
+    },
+    "16e73ad": {
+      "name": "RuninLocation",
+      "callback_rva": "16e7390",
+      "callsite_rva": "16e73a8"
+    },
+    "16e8ea6": {
+      "name": "CONST_W_ON",
+      "callback_rva": "16e8e80",
+      "callsite_rva": "16e8ea1"
+    },
+    "16e8f3c": {
+      "name": "StopParts",
+      "callback_rva": "16e8f20",
+      "callsite_rva": "16e8f37"
+    },
+    "16e9076": {
+      "name": "PresentationCut",
+      "callback_rva": "16e8f90",
+      "callsite_rva": "16e9071"
+    },
+    "16e97a0": {
+      "name": "PresentationCameraStart",
+      "callback_rva": "16e9730",
+      "callsite_rva": "16e979b"
+    },
+    "16e9a0e": {
+      "name": "PresentationCameraEnd",
+      "callback_rva": "16e9940",
+      "callsite_rva": "16e9a09"
+    },
+    "16e9abb": {
+      "name": "AnimatedCameraStart",
+      "callback_rva": "16e9a50",
+      "callsite_rva": "16e9ab6"
+    },
+    "16eaab5": {
+      "name": "RESETSUBMODELDISPEXCEPT",
+      "callback_rva": "16eaa80",
+      "callsite_rva": "16eaab0"
+    },
+    "16eac26": {
+      "name": "SetResetSubmodelFlag",
+      "callback_rva": "16eac00",
+      "callsite_rva": "16eac21"
+    },
+    "16eadde": {
+      "name": "SUBMODELDISPCOND",
+      "callback_rva": "16ead90",
+      "callsite_rva": "16eadd9"
+    },
+    "16eb104": {
+      "name": "ParticleOnSyncedWeapon",
+      "callback_rva": "16eb0e0",
+      "callsite_rva": "16eb0ff"
+    },
+    "16eb693": {
+      "name": "ParticleBoneAttach",
+      "callback_rva": "16eb670",
+      "callsite_rva": "16eb68e"
+    },
+    "16ee0ab": {
+      "name": "StartDock",
+      "callback_rva": "16ee030",
+      "callsite_rva": "16ee0a6"
+    },
+    "16ee69d": {
+      "name": "SnapDock",
+      "callback_rva": "16ee520",
+      "callsite_rva": "16ee698"
+    },
+    "16ee6f5": {
+      "name": "SnapDock",
+      "callback_rva": "16ee520",
+      "callsite_rva": "16ee6f0"
+    },
+    "16eff9b": {
+      "name": "StartHoming",
+      "callback_rva": "16eff60",
+      "callsite_rva": "16eff96"
+    },
+    "16f0165": {
+      "name": "EndHoming",
+      "callback_rva": "16f0150",
+      "callsite_rva": "16f0160"
+    },
+    "16f01e7": {
+      "name": "PreventHomingStart",
+      "callback_rva": "16f01c0",
+      "callsite_rva": "16f01e2"
+    },
+    "16f023e": {
+      "name": "PreventHomingEnd",
+      "callback_rva": "16f0230",
+      "callsite_rva": "16f0239"
+    },
+    "16f027e": {
+      "name": "AI_Nav_Breakout",
+      "callback_rva": "16f0270",
+      "callsite_rva": "16f0279"
+    },
+    "16f02ce": {
+      "name": "EarlyRecovery",
+      "callback_rva": "16f02c0",
+      "callsite_rva": "16f02c9"
+    },
+    "16f04ae": {
+      "name": "SlowRecovery",
+      "callback_rva": "16f0480",
+      "callsite_rva": "16f04a9"
+    },
+    "16f06a5": {
+      "name": "StartImpactBranch",
+      "callback_rva": "16f0690",
+      "callsite_rva": "16f06a0"
+    },
+    "16f06fe": {
+      "name": "EndImpactBranch",
+      "callback_rva": "16f06f0",
+      "callsite_rva": "16f06f9"
+    },
+    "16f0765": {
+      "name": "ReactionBranch",
+      "callback_rva": "16f0750",
+      "callsite_rva": "16f0760"
+    },
+    "16f07be": {
+      "name": "StartSteering",
+      "callback_rva": "16f07b0",
+      "callsite_rva": "16f07b9"
+    },
+    "16f083e": {
+      "name": "EndSteering",
+      "callback_rva": "16f0830",
+      "callsite_rva": "16f0839"
+    },
+    "16f08cd": {
+      "name": "EndSteering",
+      "callback_rva": "16f0830",
+      "callsite_rva": "16f08c8"
+    },
+    "16f0a14": {
+      "name": "LadderClimbStaminaCost",
+      "callback_rva": "16f0a00",
+      "callsite_rva": "16f0a0f"
+    },
+    "16f0aa5": {
+      "name": "PropGrip",
+      "callback_rva": "16f0a90",
+      "callsite_rva": "16f0aa0"
+    },
+    "16f0b0e": {
+      "name": "StartPropGrip",
+      "callback_rva": "16f0b00",
+      "callsite_rva": "16f0b09"
+    },
+    "16f0b6e": {
+      "name": "StopPropGrip",
+      "callback_rva": "16f0b60",
+      "callsite_rva": "16f0b69"
+    },
+    "16f1163": {
+      "name": "SpawnThumbtacksStartCS",
+      "callback_rva": "16f10e0",
+      "callsite_rva": "16f115e"
+    },
+    "16f1553": {
+      "name": "SpawnThumbtacksEndCS",
+      "callback_rva": "16f1470",
+      "callsite_rva": "16f154e"
+    },
+    "16f18f1": {
+      "name": "ChangePropState",
+      "callback_rva": "16f18a0",
+      "callsite_rva": "16f18ec"
+    },
+    "16f1c5e": {
+      "name": "PropThrowReversalStart",
+      "callback_rva": "16f1c50",
+      "callsite_rva": "16f1c59"
+    },
+    "16f1cce": {
+      "name": "PropThrowReversalEnd",
+      "callback_rva": "16f1cc0",
+      "callsite_rva": "16f1cc9"
+    },
+    "16f1e9c": {
+      "name": "StartBreakForce",
+      "callback_rva": "16f1e80",
+      "callsite_rva": "16f1e97"
+    },
+    "16f1ede": {
+      "name": "EndBreakForce",
+      "callback_rva": "16f1ed0",
+      "callsite_rva": "16f1ed9"
+    },
+    "16f1f1e": {
+      "name": "VehicleRemoveRider",
+      "callback_rva": "16f1f10",
+      "callsite_rva": "16f1f19"
+    },
+    "16f1f94": {
+      "name": "VehicleRemoveController",
+      "callback_rva": "16f1f80",
+      "callsite_rva": "16f1f8f"
+    },
+    "16f206a": {
+      "name": "ApplyPropDamage",
+      "callback_rva": "16f2040",
+      "callsite_rva": "16f2065"
+    },
+    "16f228d": {
+      "name": "ApplyChildPropDamage",
+      "callback_rva": "16f2260",
+      "callsite_rva": "16f2288"
+    },
+    "16f251e": {
+      "name": "StartPullbackAttack",
+      "callback_rva": "16f2510",
+      "callsite_rva": "16f2519"
+    },
+    "16f255e": {
+      "name": "EndPullbackAttack",
+      "callback_rva": "16f2550",
+      "callsite_rva": "16f2559"
+    },
+    "16f25a4": {
+      "name": "StartSetGravity",
+      "callback_rva": "16f2590",
+      "callsite_rva": "16f259f"
+    },
+    "16f260e": {
+      "name": "EndSetGravity",
+      "callback_rva": "16f2600",
+      "callsite_rva": "16f2609"
+    },
+    "16f2688": {
+      "name": "EndSetGravity",
+      "callback_rva": "16f2600",
+      "callsite_rva": "16f2683"
+    },
+    "16f279d": {
+      "name": "EndSetGravity",
+      "callback_rva": "16f2600",
+      "callsite_rva": "16f2798"
+    },
+    "16f28ce": {
+      "name": "StopOperating",
+      "callback_rva": "16f28c0",
+      "callsite_rva": "16f28c9"
+    },
+    "16f28fe": {
+      "name": "StartOperating",
+      "callback_rva": "16f28f0",
+      "callsite_rva": "16f28f9"
+    },
+    "16f293b": {
+      "name": "StartStaminaRateModifer",
+      "callback_rva": "16f2920",
+      "callsite_rva": "16f2936"
+    },
+    "16f2c4e": {
+      "name": "EndStaminaRateModifier",
+      "callback_rva": "16f2c40",
+      "callsite_rva": "16f2c49"
+    },
+    "16f2d59": {
+      "name": "StartCapsule",
+      "callback_rva": "16f2d30",
+      "callsite_rva": "16f2d54"
+    },
+    "16f2dfe": {
+      "name": "EndCapsule",
+      "callback_rva": "16f2df0",
+      "callsite_rva": "16f2df9"
+    },
+    "16f2e5e": {
+      "name": "DisableSyncDisplacement",
+      "callback_rva": "16f2e50",
+      "callsite_rva": "16f2e59"
+    },
+    "16f2e8e": {
+      "name": "EnableSyncDisplacement",
+      "callback_rva": "16f2e80",
+      "callsite_rva": "16f2e89"
+    },
+    "16f2ebe": {
+      "name": "DisableApronDismount",
+      "callback_rva": "16f2eb0",
+      "callsite_rva": "16f2eb9"
+    },
+    "16f2ef8": {
+      "name": "EnableApronDismount",
+      "callback_rva": "16f2ee0",
+      "callsite_rva": "16f2ef3"
+    },
+    "16f2f7c": {
+      "name": "PropTake",
+      "callback_rva": "16f2f40",
+      "callsite_rva": "16f2f77"
+    },
+    "16f3636": {
+      "name": "PropDrop",
+      "callback_rva": "16f3620",
+      "callsite_rva": "16f3631"
+    },
+    "16f3d67": {
+      "name": "DisableCapsuleCollision",
+      "callback_rva": "16f3d40",
+      "callsite_rva": "16f3d62"
+    },
+    "16f3e67": {
+      "name": "EnableCapsuleCollision",
+      "callback_rva": "16f3e50",
+      "callsite_rva": "16f3e62"
+    },
+    "16f411e": {
+      "name": "EnableForceTargetCollision",
+      "callback_rva": "16f4110",
+      "callsite_rva": "16f4119"
+    },
+    "16f417e": {
+      "name": "DisableForceTargetCollision",
+      "callback_rva": "16f4170",
+      "callsite_rva": "16f4179"
+    },
+    "16f41de": {
+      "name": "UsePropCollisionPriority",
+      "callback_rva": "16f41d0",
+      "callsite_rva": "16f41d9"
+    },
+    "16f423e": {
+      "name": "UseStandardCollisionPriority",
+      "callback_rva": "16f4230",
+      "callsite_rva": "16f4239"
+    },
+    "16f4be0": {
+      "name": "AttackOn",
+      "callback_rva": "16f4af0",
+      "callsite_rva": "16f4bdb"
+    },
+    "16f4d6f": {
+      "name": "AttackUpdate",
+      "callback_rva": "16f4d00",
+      "callsite_rva": "16f4d6a"
+    },
+    "16f4fab": {
+      "name": "AttackOff",
+      "callback_rva": "16f4f60",
+      "callsite_rva": "16f4fa6"
+    },
+    "16f5118": {
+      "name": "PinBranchStart",
+      "callback_rva": "16f50e0",
+      "callsite_rva": "16f5113"
+    },
+    "16f543e": {
+      "name": "SetPinType",
+      "callback_rva": "16f5420",
+      "callsite_rva": "16f5439"
+    },
+    "16f547e": {
+      "name": "RefNoticesPin",
+      "callback_rva": "16f5470",
+      "callsite_rva": "16f5479"
+    },
+    "16f54fe": {
+      "name": "MakePinMiniGame",
+      "callback_rva": "16f54f0",
+      "callsite_rva": "16f54f9"
+    },
+    "16f56ac": {
+      "name": "GoToGame",
+      "callback_rva": "16f5660",
+      "callsite_rva": "16f56a7"
+    },
+    "16f6168": {
+      "name": "CrowdReaction",
+      "callback_rva": "16f6130",
+      "callsite_rva": "16f6163"
+    },
+    "16f62ae": {
+      "name": "CrowdFocus",
+      "callback_rva": "16f62a0",
+      "callsite_rva": "16f62a9"
+    },
+    "16f634c": {
+      "name": "SimpleBloodDecal",
+      "callback_rva": "16f6330",
+      "callsite_rva": "16f6347"
+    },
+    "16f63be": {
+      "name": "EnableEnvLeanReaction",
+      "callback_rva": "16f63b0",
+      "callsite_rva": "16f63b9"
+    },
+    "16f63fe": {
+      "name": "DisableEnvLeanReaction",
+      "callback_rva": "16f63f0",
+      "callsite_rva": "16f63f9"
+    },
+    "16f6954": {
+      "name": "DisableRagdollEnvironmentStart",
+      "callback_rva": "16f6940",
+      "callsite_rva": "16f694f"
+    },
+    "16f69ae": {
+      "name": "DisableRagdollEnvironmentEnd",
+      "callback_rva": "16f69a0",
+      "callsite_rva": "16f69a9"
+    },
+    "16f6a12": {
+      "name": "RagdollDisableCollisionStart",
+      "callback_rva": "16f6a00",
+      "callsite_rva": "16f6a0d"
+    },
+    "16f6cd7": {
+      "name": "RagdollDisableCollisionEnd",
+      "callback_rva": "16f6cc0",
+      "callsite_rva": "16f6cd2"
+    },
+    "16f7145": {
+      "name": "RagdollDisableSelfCollisionStart",
+      "callback_rva": "16f7130",
+      "callsite_rva": "16f7140"
+    },
+    "16f71ad": {
+      "name": "RagdollDisableSelfCollisionEnd",
+      "callback_rva": "16f7190",
+      "callsite_rva": "16f71a8"
+    },
+    "16f72c6": {
+      "name": "RagdollChangeBehaviorStart",
+      "callback_rva": "16f72a0",
+      "callsite_rva": "16f72c1"
+    },
+    "16f7344": {
+      "name": "RopeStiffnessBegin",
+      "callback_rva": "16f7330",
+      "callsite_rva": "16f733f"
+    },
+    "16f737e": {
+      "name": "RopeStiffnessEnd",
+      "callback_rva": "16f7370",
+      "callsite_rva": "16f7379"
+    },
+    "16f73c6": {
+      "name": "RagdollDriveMode",
+      "callback_rva": "16f73a0",
+      "callsite_rva": "16f73c1"
+    },
+    "16f741e": {
+      "name": "DisableRagdollGravity",
+      "callback_rva": "16f7410",
+      "callsite_rva": "16f7419"
+    },
+    "16f748e": {
+      "name": "EnableRagdollGravity",
+      "callback_rva": "16f7480",
+      "callsite_rva": "16f7489"
+    },
+    "16f7518": {
+      "name": "ConstraintStart",
+      "callback_rva": "16f74f0",
+      "callsite_rva": "16f7513"
+    },
+    "16f7655": {
+      "name": "ConstraintEnd",
+      "callback_rva": "16f7630",
+      "callsite_rva": "16f7650"
+    },
+    "16f76f5": {
+      "name": "DisableConstraintStart",
+      "callback_rva": "16f76d0",
+      "callsite_rva": "16f76f0"
+    },
+    "16f777b": {
+      "name": "DisableConstraintEnd",
+      "callback_rva": "16f7760",
+      "callsite_rva": "16f7776"
+    },
+    "16f7894": {
+      "name": "SetTrenchRingRope",
+      "callback_rva": "16f7880",
+      "callsite_rva": "16f788f"
+    },
+    "16f79fe": {
+      "name": "CanStartNextCount",
+      "callback_rva": "16f79f0",
+      "callsite_rva": "16f79f9"
+    },
+    "16f7a2e": {
+      "name": "StartPromoEntranceEffects",
+      "callback_rva": "16f7a20",
+      "callsite_rva": "16f7a29"
+    },
+    "16f7abf": {
+      "name": "LookAtStart",
+      "callback_rva": "16f7a90",
+      "callsite_rva": "16f7aba"
+    },
+    "16f7c0e": {
+      "name": "LookAtEnd",
+      "callback_rva": "16f7c00",
+      "callsite_rva": "16f7c09"
+    },
+    "16f7ca3": {
+      "name": "DisableLookAt",
+      "callback_rva": "16f7c80",
+      "callsite_rva": "16f7c9e"
+    },
+    "16f7d53": {
+      "name": "EnableLookAt",
+      "callback_rva": "16f7d30",
+      "callsite_rva": "16f7d4e"
+    },
+    "16f7e03": {
+      "name": "DisableEyeLookAt",
+      "callback_rva": "16f7de0",
+      "callsite_rva": "16f7dfe"
+    },
+    "16f7eb3": {
+      "name": "EnableEyeLookAt",
+      "callback_rva": "16f7e90",
+      "callsite_rva": "16f7eae"
+    },
+    "16f8164": {
+      "name": "EnableEyeLookAt",
+      "callback_rva": "16f7e90",
+      "callsite_rva": "16f815f"
+    },
+    "16f829f": {
+      "name": "EnableEyeLookAt",
+      "callback_rva": "16f7e90",
+      "callsite_rva": "16f829a"
+    },
+    "16f8709": {
+      "name": "CrowdVoltage",
+      "callback_rva": "16f86e0",
+      "callsite_rva": "16f8704"
+    }
+  },
+  "reference_executable_sha256": "8d7a34bfb2df962062546d3addbe5e0a99f07a36f2d179bc79892568e8fd4146"
+}
