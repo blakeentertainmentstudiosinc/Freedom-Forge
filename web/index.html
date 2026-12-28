@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Freedom Forge — Desktop Workshop</title><link rel="stylesheet" href="style.css">
+</head>
+<body class="forge-is-loading">
+<div class="app">
+  <aside class="rail">
+    <div class="brand"><div>FREEDOM<strong>FORGE<span class="version">0.9.9.9.258</span></strong></div></div>
+    <div class="rail-label">WORKSHOPS</div>
+    <button class="nav" id="nav-workspace" hidden aria-hidden="true" tabindex="-1"><span class="nav-icon">▣</span><span>Workspace</span></button>
+    <button class="nav active" id="nav-library"><span class="nav-icon">▦</span>Move library<span class="nav-count" id="total-count">—</span></button>
+    <button class="nav" id="nav-review" hidden aria-hidden="true" tabindex="-1"><span class="nav-icon">≋</span>Change review<span class="nav-count warm" id="change-count">0</span></button>
+    <button class="nav" id="nav-data" hidden><span class="nav-icon">◇</span>Game data</button>
+    <button class="nav" id="nav-assets" hidden><span class="nav-icon">▱</span>Game files</button>
+    <button class="nav" id="nav-source-libraries"><span class="nav-icon">▤</span>Other game sources</button>
+    <button class="nav" id="nav-import-wizard"><span class="nav-icon">⇧</span>Import moves / mods</button>
+    <button class="nav" id="nav-custom-content"><span class="nav-icon">＋</span>Add / manage content</button>
+    <button class="nav" id="nav-mods"><span class="nav-icon">▣</span>Mod profiles</button>
+    <button class="nav" id="nav-live-systems"><span class="nav-icon">⌕</span>Live systems</button>
+
+    <button class="nav" id="nav-preview"><span class="nav-icon">▷</span>Animation preview</button><button class="nav" id="nav-create-move"><span class="nav-icon">✦</span>Create a move</button><div id="workshop-sidebar" aria-label="Workshop categories"></div>
+  </aside>
+  <main>
+    <header class="topbar"><div id="forge-activity" class="forge-activity" role="status" aria-live="polite" hidden><span class="activity-spinner" aria-hidden="true"></span><span id="forge-activity-label"></span><progress id="forge-activity-meter" hidden></progress></div><div id="clip-export-progress" class="clip-export-progress" role="status" aria-live="polite" hidden><progress id="clip-export-meter" max="1" value="0" aria-label="Clip export completion"></progress><span id="clip-export-message"></span></div><div class="breadcrumb">Workspace<span>/</span><b>Moves &amp; animations</b></div><div class="top-actions"><button class="icon-button" id="undo" title="Undo (Ctrl+Z)">↶</button><button class="icon-button" id="redo" title="Redo (Ctrl+Shift+Z)">↷</button><span class="divider"></span><button class="button" id="discard-all" title="Abandon staged edits and restore the opened source files">Discard edits</button><button class="button" id="import-definition-jsons">Import JSONs</button><button class="button" id="open-project" title="Open a native .adefs project">Open project (.adefs)</button><button class="button" id="save-project" title="Save an independently usable new ADEF copy">Save project (.adefs)</button><button class="button primary" id="profile-save" title="Write the move library into the active profile's BakeMe">Send to BakeMe</button><button class="button" id="profile-draft" title="Keep a draft in Forge's Drafts folder; it is not baked">Save draft</button><button class="button" id="export">Export CAM <span>↗</span></button></div></header>
+    <section class="pagehead"><div><div class="eyebrow">BUILD YOUR OWN MOVESET</div><h1>Moves &amp; animations<span class="title-dot">.</span></h1><p>Edit the details. Shape the categories. Keep the originals.</p></div><div class="stats"><div><strong id="stat-moves">—</strong><span>MOVES</span></div><div><strong id="category-count">—</strong><span>CATEGORIES</span></div><div class="changes-stat"><strong id="stat-changes">0</strong><span>STAGED EDITS</span></div></div></section>
+    <section class="workbench">
+      <div class="catalog">
+        <div class="searchline"><button class="button" id="create-move">New move</button><label class="search"><span>⌕</span><input id="search" placeholder="Search moves, IDs, or index…" autocomplete="off"><kbd>/</kbd></label><button class="filter-toggle" id="category-toggle" title="Filter category">☷<span>Filter</span></button></div>
+        <div class="filter-panel" id="filter-panel" hidden><label>Category<select id="category-filter"><option value="">All categories</option></select></label><button class="text-button" id="clear-filters">Clear filters</button></div>
+        <div class="list-meta"><span id="list-caption">All moves</span><span id="result-count">— results</span></div>
+        <div class="table-head"><label class="check-cell"><input type="checkbox" id="select-page" title="Select this page"></label><span>MOVE NAME</span><span>ID</span><span>TYPE</span></div>
+        <div id="move-list" class="move-list"></div>
+        <div class="list-footer"><span id="page-label"></span><div><button class="icon-button" id="page-prev" title="Previous page">‹</button><button class="icon-button" id="page-next" title="Next page">›</button></div></div>
+        <div class="bulk-bar" id="bulk-bar" hidden><strong id="selected-count"></strong><button class="button small" id="batch-categories">Edit categories</button><button class="text-button" id="clear-selection">Clear</button></div>
+      </div>
+      <section class="inspector" id="inspector"><div class="empty"><div class="empty-mark">FF</div><h2>Make a move.</h2><p>Select a move from the library to inspect its details.</p></div></section>
+    </section>
+    <footer class="statusbar"><span><i></i><span id="status-text">Local workspace ready</span></span><span>Exact 64-bit hashes · Reversible edits · Verified exports</span></footer>
+  </main>
+</div>
+<div id="forge-window-loading" class="forge-window-loading" role="status" aria-live="polite">
+  <div class="forge-window-loading-card"><span class="forge-loading-spinner" aria-hidden="true"></span>
+  <strong>Preparing your workshop</strong><span id="forge-window-loading-message">Loading the tools and files this window needs…</span></div>
+</div>
+<input type="file" id="cam-file" accept=".jsfb" hidden><input type="file" id="project-file" accept=".adefs" hidden>
+<input type="file" id="codec-file" accept=".dll,.zip" hidden><input type="file" id="adef-file" accept=".adefs" hidden>
+<div class="modal-backdrop" id="modal" hidden><section class="modal"><div class="modal-header"><h2 id="modal-title"></h2><div class="forge-window-tools"><button class="icon-button" id="modal-close" title="Close">×</button></div></div><div id="modal-body"></div></section></div>
+<div id="toast" role="status" hidden></div>
+<script src="window-loading.js"></script><script src="window-session.js"></script><script src="user-messages.js"></script><script src="activity.js"></script><script src="ui-ready.js"></script><script src="app.js"></script><script src="animation-addon.js"></script><script src="hub.js"></script><script src="records-ui.js"></script><script src="props-ui.js"></script><script src="creator-ui.js"></script><script src="workshop-nav.js"></script><script src="universe-ui.js"></script><script src="pane-layout.js"></script>
+<script src="custom-content.js"></script><script src="import-wizard.js"></script><script src="foreign-ui.js"></script><script src="source-library-ui.js"></script><script src="display-names.js"></script><script src="live-systems.js"></script><script src="guided-content.js"></script><script src="mcd-converter.js"></script><script src="workshop-windows.js"></script><script src="scroll-effects.js"></script>
+</body></html>
