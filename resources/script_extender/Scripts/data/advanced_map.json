@@ -1,0 +1,265 @@
+{
+ "function": "0x14177e780",
+ "end": "0x14177ef1e",
+ "values": [
+  {
+   "name": "ADV_RapidPinHUMAdditionalFinisherPinValue",
+   "offset": "0x0",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e78d"
+  },
+  {
+   "name": "ADV_RapidPinHUMFinisherHistoryPinValue",
+   "offset": "0x1",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e7ca"
+  },
+  {
+   "name": "ADV_RapidPinHUMFinisherHistoryPinValue3OrMore",
+   "offset": "0x2",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e7fe"
+  },
+  {
+   "name": "ADV_RapidPinHUMAdditionalSignaturePinValue",
+   "offset": "0x3",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e832"
+  },
+  {
+   "name": "ADV_RapidPinHUMSignatureHistoryPinValue",
+   "offset": "0x4",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e866"
+  },
+  {
+   "name": "ADV_RapidPinHUMSignatureHistoryPinValue3OrMore",
+   "offset": "0x5",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e89a"
+  },
+  {
+   "name": "ADV_RapidPinHUMPostKickoutModifierDuration",
+   "offset": "0x6",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e8ce"
+  },
+  {
+   "name": "ADV_RapidPinAIAdditionalFinisherPinValue",
+   "offset": "0x7",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e902"
+  },
+  {
+   "name": "ADV_RapidPinAIFinisherHistoryPinValue",
+   "offset": "0x8",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e936"
+  },
+  {
+   "name": "ADV_RapidPinAIFinisherHistoryPinValue3OrMore",
+   "offset": "0x9",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e96a"
+  },
+  {
+   "name": "ADV_RapidPinAIAdditionalSignaturePinValue",
+   "offset": "0xa",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e99e"
+  },
+  {
+   "name": "ADV_RapidPinAISignatureHistoryPinValue",
+   "offset": "0xb",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177e9d2"
+  },
+  {
+   "name": "ADV_RapidPinAISignatureHistoryPinValue3OrMore",
+   "offset": "0xc",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ea06"
+  },
+  {
+   "name": "ADV_RapidPinAIPostKickoutModifierDuration",
+   "offset": "0xd",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ea3a"
+  },
+  {
+   "name": "ADV_TimedPinNormalIndicatorSpeed",
+   "offset": "0xe",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ea6e"
+  },
+  {
+   "name": "ADV_TimedPinPressure1IndicatorSpeed",
+   "offset": "0xf",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177eaa2"
+  },
+  {
+   "name": "ADV_TimedPinPressure2IndicatorSpeed",
+   "offset": "0x10",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ead6"
+  },
+  {
+   "name": "ADV_TimedPinNormalKickoutZoneSize",
+   "offset": "0x11",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177eb0a"
+  },
+  {
+   "name": "ADV_TimedPinPressure1KickoutZoneSize",
+   "offset": "0x12",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177eb3e"
+  },
+  {
+   "name": "ADV_TimedPinPressure2KickoutZoneSize",
+   "offset": "0x13",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177eb72"
+  },
+  {
+   "name": "ADV_TimedPinNormalKickoutZoneSpeed",
+   "offset": "0x14",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177eba6"
+  },
+  {
+   "name": "ADV_TimedPinPressure1KickoutZoneSpeed",
+   "offset": "0x15",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ebda"
+  },
+  {
+   "name": "ADV_TimedPinPressure2KickoutZoneSpeed",
+   "offset": "0x16",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ec0e"
+  },
+  {
+   "name": "ADV_SubmissionHUMAttackerButtonPressStrength",
+   "offset": "0x17",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ec42"
+  },
+  {
+   "name": "ADV_SubmissionHUMAttackerWrongButtonPenalty",
+   "offset": "0x18",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ec76"
+  },
+  {
+   "name": "ADV_SubmissionHUMDefenderButtonPressStrength",
+   "offset": "0x19",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ecaa"
+  },
+  {
+   "name": "ADV_SubmissionHUMDefenderWrongButtonPenalty",
+   "offset": "0x1a",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ecde"
+  },
+  {
+   "name": "ADV_SubmissionAIAttackerButtonPressStrength",
+   "offset": "0x1b",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ed12"
+  },
+  {
+   "name": "ADV_SubmissionAIAttackerWrongButtonPenalty",
+   "offset": "0x1c",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ed46"
+  },
+  {
+   "name": "ADV_SubmissionAIDefenderButtonPressStrength",
+   "offset": "0x1d",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ed7a"
+  },
+  {
+   "name": "ADV_SubmissionAIDefenderWrongButtonPenalty",
+   "offset": "0x1e",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177edae"
+  },
+  {
+   "name": "ADV_SubmissionHUMAttackerCancelThreshold",
+   "offset": "0x24",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ede2"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterActionIncrease",
+   "offset": "0x1f",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ee16"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterActionDecrease",
+   "offset": "0x20",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ee4a"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterPassiveIncrease",
+   "offset": "0x21",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ee7e"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterPassiveDecrease",
+   "offset": "0x22",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177eeb2"
+  },
+  {
+   "name": "ADV_SpecialGuestRefReplacementCountdownDuration",
+   "offset": "0x23",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177eee6"
+  }
+ ]
+}

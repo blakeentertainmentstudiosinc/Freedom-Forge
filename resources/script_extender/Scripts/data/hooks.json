@@ -1,0 +1,3281 @@
+{
+ "ADEF_AI_Nav_Breakout": {
+  "bytes": "40534883ec20488bd9e8327d0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f7bd0"
+ },
+ "ADEF_AOff": {
+  "bytes": "40534883ec20488bd9e8421a0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff970"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416edf20"
+ },
+ "ADEF_A_Off": {
+  "bytes": "48894c24085341544883ec48488b01",
+  "kind": "adef",
+  "va": "0x1416edd80"
+ },
+ "ADEF_ActionCameraDamage": {
+  "bytes": "4883ec28488b1515e036034885d2",
+  "fix": [
+   [
+    7,
+    11,
+    "0x144a5ee00"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0de0"
+ },
+ "ADEF_ActionCameraNoise": {
+  "bytes": "4883ec284c8b15e5e036034d85d2",
+  "fix": [
+   [
+    7,
+    11,
+    "0x144a5ee00"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0d10"
+ },
+ "ADEF_ActionCameraZoom": {
+  "bytes": "4883ec384c8b1555df3603448bda",
+  "fix": [
+   [
+    7,
+    11,
+    "0x144a5ee00"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0ea0"
+ },
+ "ADEF_AlignToSlope_End": {
+  "bytes": "4883ec48488b01c5f829742430c5f8297c2420",
+  "kind": "adef",
+  "va": "0x1416fde30"
+ },
+ "ADEF_AlignToSlope_Start": {
+  "bytes": "4883ec48488b01c5f829742430c5f8297c2420",
+  "kind": "adef",
+  "va": "0x1416fdd90"
+ },
+ "ADEF_AnimatedCameraEnd": {
+  "bytes": "48895c2408574883ec20488b15bfd83603",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144a5ee00"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f1530"
+ },
+ "ADEF_AnimatedCameraHeightAdjust": {
+  "bytes": "4883ec58448bd2488b1552d73603",
+  "fix": [
+   [
+    10,
+    14,
+    "0x144a5ee00"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f16a0"
+ },
+ "ADEF_AnimatedCameraHeightAdjustOff": {
+  "bytes": "48896c2420564883ec204c8b155fd63603",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144a5ee00"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f1790"
+ },
+ "ADEF_AnimatedCameraStart": {
+  "bytes": "48896c24184889742420574883ec30",
+  "kind": "adef",
+  "va": "0x1416f13b0"
+ },
+ "ADEF_ApplyChildPropDamage": {
+  "bytes": "40535741574881ec80000000488b056da4f902",
+  "fix": [
+   [
+    15,
+    19,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f9bc0"
+ },
+ "ADEF_ApplyPropDamage": {
+  "bytes": "40535741564883ec70488b0590a6f902",
+  "fix": [
+   [
+    12,
+    16,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f99a0"
+ },
+ "ADEF_ApproachOfferReady": {
+  "bytes": "4883ec28488b4908488b8900010000",
+  "kind": "adef",
+  "va": "0x1416e9760"
+ },
+ "ADEF_AttachPropTo": {
+  "bytes": "405355565741564883ec30488b057e44fa02",
+  "fix": [
+   [
+    14,
+    18,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416efbb0"
+ },
+ "ADEF_AttachWaistBelt": {
+  "bytes": "40534883ec20488b01488bd9488b10",
+  "kind": "adef",
+  "va": "0x1416efe70"
+ },
+ "ADEF_Attack": {
+  "bytes": "405556415641574883ec48488b05ae58fa02",
+  "fix": [
+   [
+    14,
+    18,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ee780"
+ },
+ "ADEF_AttackOff": {
+  "bytes": "48896c24184889742420574883ec30",
+  "kind": "adef",
+  "va": "0x1416fc8c0"
+ },
+ "ADEF_AttackOn": {
+  "bytes": "405741544155415641574883ec20",
+  "kind": "adef",
+  "va": "0x1416fc450"
+ },
+ "ADEF_AttackUpdate": {
+  "bytes": "44884c2420448844241888542410",
+  "kind": "adef",
+  "va": "0x1416fc660"
+ },
+ "ADEF_AudioEvent": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416eae30"
+ },
+ "ADEF_AudioSFX": {
+  "bytes": "48896c24104889742418574883ec20",
+  "kind": "adef",
+  "va": "0x1416eace0"
+ },
+ "ADEF_AudioSpecific": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ead50"
+ },
+ "ADEF_AudioSpecificEnd": {
+  "bytes": "40534883ec20488bd9e8224b0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eade0"
+ },
+ "ADEF_BITOFF": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_XBITOFF"
+  ],
+  "va": "0x1416eccb0"
+ },
+ "ADEF_BITON": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_XBITON"
+  ],
+  "va": "0x1416ecc80"
+ },
+ "ADEF_Base": {
+  "bytes": "48895c2408574883ec30c5f829742420",
+  "kind": "adef",
+  "va": "0x1416ec900"
+ },
+ "ADEF_BeltSimulationMode_End": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416ef460"
+ },
+ "ADEF_BeltSimulationMode_Start": {
+  "bytes": "40534883ec20488b018bda488b08",
+  "kind": "adef",
+  "va": "0x1416ef410"
+ },
+ "ADEF_BipType": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ec8c0"
+ },
+ "ADEF_BreakRingForCutscene": {
+  "bytes": "40554883ec40488b2d53dd36034885ed",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144a5e410"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f06b0"
+ },
+ "ADEF_Breakout": {
+  "bytes": "48895c2408574883ec200fb6fa488bd9",
+  "kind": "adef",
+  "va": "0x1416ee580"
+ },
+ "ADEF_COM_BRAWL_START": {
+  "bytes": "40534883ec20488bd9e832490100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eafd0"
+ },
+ "ADEF_CONST_W2_ON": {
+  "bytes": "40534883ec40488b05f379fa024833c4",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ec640"
+ },
+ "ADEF_CONST_W_OFF": {
+  "bytes": "405356574883ec30488b05610cfa02",
+  "fix": [
+   [
+    11,
+    15,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f33d0"
+ },
+ "ADEF_CONST_W_ON": {
+  "bytes": "48895c24084889742410574883ec50",
+  "kind": "adef",
+  "va": "0x1416f07e0"
+ },
+ "ADEF_CONS_OFF": {
+  "bytes": "48895c2408488974241048897c2418",
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_CONS_OFF_OFFSET"
+  ],
+  "va": "0x1416ec430"
+ },
+ "ADEF_CONS_OFF_OFFSET": {
+  "bytes": "48895c2408488974241048897c2418",
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_CONS_OFF"
+  ],
+  "va": "0x1416ec430"
+ },
+ "ADEF_CONS_ON": {
+  "bytes": "48895c2410488974241841564883ec70",
+  "kind": "adef",
+  "va": "0x1416ec210"
+ },
+ "ADEF_CONS_ON_OFFSET": {
+  "bytes": "48895c2410488974241841564881ecb0000000",
+  "kind": "adef",
+  "va": "0x1416ec2f0"
+ },
+ "ADEF_CameraVibrate": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416edce0"
+ },
+ "ADEF_CanStartNextCount": {
+  "bytes": "40534883ec20488bd9e8b2050000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff350"
+ },
+ "ADEF_CeilingLightPreset_Start": {
+  "bytes": "40534883ec208b05d4093603418bd9",
+  "fix": [
+   [
+    8,
+    12,
+    "0x144a606d0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ffcf0"
+ },
+ "ADEF_ChangeCamObj": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416edb00"
+ },
+ "ADEF_ChangeCloth": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f1b10"
+ },
+ "ADEF_ChangePropState": {
+  "bytes": "48895c24084889742410574883ec30",
+  "kind": "adef",
+  "va": "0x1416f9200"
+ },
+ "ADEF_CharSlope": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ee440"
+ },
+ "ADEF_CharacterHideDisplay_End": {
+  "bytes": "40534883ec20498bd8e812090100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ffb90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ef270"
+ },
+ "ADEF_CharacterHideDisplay_Start": {
+  "bytes": "48895c2408574883ec20418bd9498bf8",
+  "kind": "adef",
+  "va": "0x1416ef220"
+ },
+ "ADEF_Cheap_Shot_Branch": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416e9550"
+ },
+ "ADEF_Cheap_Shot_End": {
+  "bytes": "4883ec28488b4108ba4e0200004c8b9800010000",
+  "kind": "adef",
+  "va": "0x1416e9450"
+ },
+ "ADEF_Cheap_Shot_Start": {
+  "bytes": "48895c2408574883ec20488bda488bf9",
+  "kind": "adef",
+  "va": "0x1416e9290"
+ },
+ "ADEF_CheckDirtyPin": {
+  "bytes": "4883ec18488b15fd3235034885d2",
+  "fix": [
+   [
+    7,
+    11,
+    "0x144a525b8"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff2b0"
+ },
+ "ADEF_ClearBeltPosition": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ef1d0"
+ },
+ "ADEF_ClearWeaponBreakInfo": {
+  "bytes": "40534883ec20488bd9e862420100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb6a0"
+ },
+ "ADEF_ClearWeaponTakeover": {
+  "bytes": "40534883ec20488bd9e8520a0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ffb90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ef130"
+ },
+ "ADEF_ClothAnim": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f1b90"
+ },
+ "ADEF_ClothBelt": {
+  "bytes": "48895c2410564883ec208bf2488bd9",
+  "kind": "adef",
+  "va": "0x1416f2150"
+ },
+ "ADEF_ClothForce": {
+  "bytes": "48895c2410564883ec60c5f8297c2440",
+  "kind": "adef",
+  "va": "0x1416f1be0"
+ },
+ "ADEF_ClothFreeze": {
+  "bytes": "40534883ec20488bd9e882df0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff970"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f19e0"
+ },
+ "ADEF_ClothGravity": {
+  "bytes": "4056574883ec58c5f829742440c5f8297c2430",
+  "kind": "adef",
+  "va": "0x1416f1d10"
+ },
+ "ADEF_ClothPattern": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416f1b50"
+ },
+ "ADEF_ClothPause": {
+  "bytes": "48895c2420555657415641574883ec30",
+  "kind": "adef",
+  "va": "0x1416f1fb0"
+ },
+ "ADEF_ClothReset": {
+  "bytes": "40534883ec20488bd9e8b2df0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff970"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f19b0"
+ },
+ "ADEF_ClothResetCond": {
+  "bytes": "40534883ec20488b05f3f23603488bd9",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144a60dd0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f1ad0"
+ },
+ "ADEF_ClothRuntimeCol_Off": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f2290"
+ },
+ "ADEF_ClothRuntimeCol_On": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f2230"
+ },
+ "ADEF_ClothWind": {
+  "bytes": "4053564883ec78c5f829742460c5f828f3",
+  "kind": "adef",
+  "va": "0x1416f1e50"
+ },
+ "ADEF_CollateralCollisionWindowEnd": {
+  "bytes": "40534883ec20488bd9e8025e0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9b00"
+ },
+ "ADEF_CollateralCollisionWindowStart": {
+  "bytes": "40534883ec20488bd9e8425e0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9ac0"
+ },
+ "ADEF_ComboBranch": {
+  "bytes": "40534883ec20488bd9e8d25a0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9e30"
+ },
+ "ADEF_ComboEnd": {
+  "bytes": "40534883ec20488bd9e8425b0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9dc0"
+ },
+ "ADEF_ComboStart": {
+  "bytes": "40534883ec20488bd9e8b25b0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9d50"
+ },
+ "ADEF_ConstraintEnd": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416fef90"
+ },
+ "ADEF_ConstraintStart": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416fee50"
+ },
+ "ADEF_CrowdFocus": {
+  "bytes": "40534883ec20488bd9e8021d0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fdc00"
+ },
+ "ADEF_CrowdReaction": {
+  "bytes": "48895c24184889742420574883ec40",
+  "kind": "adef",
+  "va": "0x1416fda90"
+ },
+ "ADEF_CrowdVoltage": {
+  "bytes": "40535641564881ec90000000488b05ed3ff902",
+  "fix": [
+   [
+    15,
+    19,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x141700040"
+ },
+ "ADEF_CutsceneGILightPreset_Start": {
+  "bytes": "40534883ec208b0524073603410fb6d9",
+  "fix": [
+   [
+    8,
+    12,
+    "0x144a606d0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fffa0"
+ },
+ "ADEF_DCSCameraState": {
+  "bytes": "48895c2408555657415641574883ec40",
+  "kind": "adef",
+  "va": "0x1416fc1c0"
+ },
+ "ADEF_DCSListenerApplyDescriptor": {
+  "bytes": "4883ec38488b05a581f9024833c4",
+  "fix": [
+   [
+    7,
+    11,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fbe90"
+ },
+ "ADEF_DCSListenerRemoveDescriptor": {
+  "bytes": "4883ec38488b051581f9024833c4",
+  "fix": [
+   [
+    7,
+    11,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fbf20"
+ },
+ "ADEF_DCSListenerState": {
+  "bytes": "48895c240848896c24184889742420",
+  "kind": "adef",
+  "va": "0x1416fbbf0"
+ },
+ "ADEF_DCSSetTarget": {
+  "bytes": "48895c241848896c242056574156",
+  "kind": "adef",
+  "va": "0x1416fbfb0"
+ },
+ "ADEF_Da2": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ec980"
+ },
+ "ADEF_DirectionalThrow_End": {
+  "bytes": "40534883ec20488bd9e822600100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e98e0"
+ },
+ "ADEF_DisableApronDismount": {
+  "bytes": "40534883ec20488bd9e8f2500000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fa810"
+ },
+ "ADEF_DisableCapsuleCollision": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416fb6a0"
+ },
+ "ADEF_DisableConstraintEnd": {
+  "bytes": "4c89442418535741564883ec50458bf1",
+  "kind": "adef",
+  "va": "0x1416ff0c0"
+ },
+ "ADEF_DisableConstraintStart": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ff030"
+ },
+ "ADEF_DisableEnvLeanReaction": {
+  "bytes": "40534883ec20488bd9e8b21b0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fdd50"
+ },
+ "ADEF_DisableEyeLookAt": {
+  "bytes": "48895c2410574883ec30488b05ef48f902",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff740"
+ },
+ "ADEF_DisableForceTargetCollision": {
+  "bytes": "40534883ec20488bd9e8323e0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fbad0"
+ },
+ "ADEF_DisableLinkToAutoConstraint_Begin": {
+  "bytes": "40534883ec20488b018bda488b08",
+  "kind": "adef",
+  "va": "0x1416efa50"
+ },
+ "ADEF_DisableLookAt": {
+  "bytes": "48895c2410574883ec30488b054f4af902",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff5e0"
+ },
+ "ADEF_DisableRagdollEnvironmentEnd": {
+  "bytes": "40534883ec20488bd9e802160000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fe300"
+ },
+ "ADEF_DisableRagdollEnvironmentStart": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416fe2a0"
+ },
+ "ADEF_DisableRagdollGravity": {
+  "bytes": "40534883ec20488bd9e8920b0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fed70"
+ },
+ "ADEF_DisableRunin": {
+  "bytes": "40534883ec40488b055352fa024833c4",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eede0"
+ },
+ "ADEF_DisableSyncDisplacement": {
+  "bytes": "40534883ec20488bd9e852510000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fa7b0"
+ },
+ "ADEF_Disable_Reversal": {
+  "bytes": "40534883ec20488bd9e892690100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e8f70"
+ },
+ "ADEF_DispCommentator": {
+  "bytes": "48895c2408574883ec20418bd88bfa",
+  "kind": "adef",
+  "va": "0x1416ee2d0"
+ },
+ "ADEF_DispCommentatorTable": {
+  "bytes": "48895c2408574883ec20418bd88bfa",
+  "kind": "adef",
+  "va": "0x1416ee300"
+ },
+ "ADEF_DispRingApron": {
+  "bytes": "48895c24084889742410574883ec30",
+  "kind": "adef",
+  "va": "0x1416ee280"
+ },
+ "ADEF_DispTCover": {
+  "bytes": "4053488b0587ed3603458bd14963d8",
+  "fix": [
+   [
+    5,
+    9,
+    "0x144a5ed40"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416effb0"
+ },
+ "ADEF_DispTimekeeper": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ee330"
+ },
+ "ADEF_Distracted_End": {
+  "bytes": "40534883ec30488bd9e882680100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9080"
+ },
+ "ADEF_Distracted_Start": {
+  "bytes": "40534883ec30488bd9e8d2680100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9030"
+ },
+ "ADEF_DodgeBreakoutEnd": {
+  "bytes": "40534883ec20488bd9e8a2570100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ea160"
+ },
+ "ADEF_DodgeBreakoutStart": {
+  "bytes": "40534883ec20488bd9e8e2570100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ea120"
+ },
+ "ADEF_EYEEVENT": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f2a10"
+ },
+ "ADEF_EarlyRecovery": {
+  "bytes": "40534883ec20488bd9e8e27c0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f7c20"
+ },
+ "ADEF_EffectGroupBone": {
+  "bytes": "405356415641574881ec28010000",
+  "kind": "adef",
+  "va": "0x1416f2b30"
+ },
+ "ADEF_EffectGroupStrikeReaction": {
+  "bytes": "48895c24084889742410574883ec40",
+  "kind": "adef",
+  "va": "0x1416f2f10"
+ },
+ "ADEF_EnableApronDismount": {
+  "bytes": "40534883ec30c5f829742420c5f828f1",
+  "kind": "adef",
+  "va": "0x1416fa840"
+ },
+ "ADEF_EnableCapsuleCollision": {
+  "bytes": "40535641564883ec40498bf0488bda",
+  "kind": "adef",
+  "va": "0x1416fb7b0"
+ },
+ "ADEF_EnableEnvLeanReaction": {
+  "bytes": "40534883ec20488bd9e8f21b0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fdd10"
+ },
+ "ADEF_EnableEyeLookAt": {
+  "bytes": "48895c2410574883ec30488b053f48f902",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff7f0"
+ },
+ "ADEF_EnableForceTargetCollision": {
+  "bytes": "40534883ec20488bd9e8923e0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fba70"
+ },
+ "ADEF_EnableLookAt": {
+  "bytes": "48895c2410574883ec30488b059f49f902",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff690"
+ },
+ "ADEF_EnablePropPartnerCollision_End": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416ef4f0"
+ },
+ "ADEF_EnablePropPartnerCollision_Start": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416ef4b0"
+ },
+ "ADEF_EnableRagdollGravity": {
+  "bytes": "40534883ec20488bd9e8220b0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fede0"
+ },
+ "ADEF_EnableRunin": {
+  "bytes": "40534883ec20488bd9e8120e0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ffb90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eed70"
+ },
+ "ADEF_EnableSyncDisplacement": {
+  "bytes": "40534883ec20488bd9e822510000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fa7e0"
+ },
+ "ADEF_Enable_Reversal": {
+  "bytes": "40534883ec20488bd9e862690100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e8fa0"
+ },
+ "ADEF_EndBreakForce": {
+  "bytes": "40534883ec20488bd9e8d2600000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f9830"
+ },
+ "ADEF_EndCapsule": {
+  "bytes": "40534883ec20488bd9e8b2510000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fa750"
+ },
+ "ADEF_EndHoming": {
+  "bytes": "48895c2408574883ec20498bf8488bd9",
+  "kind": "adef",
+  "va": "0x1416f7ab0"
+ },
+ "ADEF_EndImpactBranch": {
+  "bytes": "40534883ec20488bd9e8b2780000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f8050"
+ },
+ "ADEF_EndInvincibility": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416f82c0"
+ },
+ "ADEF_EndPullbackAttack": {
+  "bytes": "40534883ec20488bd9e8525a0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f9eb0"
+ },
+ "ADEF_EndSetGravity": {
+  "bytes": "40534883ec20488bd9e8a2590000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f9f60"
+ },
+ "ADEF_EndStaminaRateModifier": {
+  "bytes": "40534883ec20488bd9e862530000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fa5a0"
+ },
+ "ADEF_EndSteering": {
+  "bytes": "40534883ec20488bd9e872770000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f8190"
+ },
+ "ADEF_EntranceLightPreset_Start": {
+  "bytes": "40534883ec208b05840a3603418bd9",
+  "fix": [
+   [
+    8,
+    12,
+    "0x144a606d0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ffc40"
+ },
+ "ADEF_EnvObj_Attach_OFF": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ee080"
+ },
+ "ADEF_EnvObj_Attach_ON": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ee030"
+ },
+ "ADEF_EnvObj_Offset_OFF": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ee180"
+ },
+ "ADEF_EnvObj_Offset_ON": {
+  "bytes": "48895c24084889742410574883ec40",
+  "kind": "adef",
+  "va": "0x1416ee110"
+ },
+ "ADEF_EnvironmentalEffect": {
+  "bytes": "405355574883ec30488b05718bfa02",
+  "fix": [
+   [
+    11,
+    15,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb4c0"
+ },
+ "ADEF_FBCONS_OFF": {
+  "bytes": "48895c24084889742410574883ec30",
+  "kind": "adef",
+  "va": "0x1416ed950"
+ },
+ "ADEF_FBCONS_ON": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ed870"
+ },
+ "ADEF_FBOFFSET_OFF": {
+  "bytes": "48895c2408574883ec30488b01418bf9",
+  "kind": "adef",
+  "va": "0x1416eda90"
+ },
+ "ADEF_FBOFFSET_ON": {
+  "bytes": "48895c24084889742410574883ec60",
+  "kind": "adef",
+  "va": "0x1416ed9f0"
+ },
+ "ADEF_FLASH": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ebb60"
+ },
+ "ADEF_ForceEnableReversal_Off": {
+  "bytes": "40534883ec20488bd9e802690100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9000"
+ },
+ "ADEF_ForceEnableReversal_On": {
+  "bytes": "40534883ec20488bd9e832690100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e8fd0"
+ },
+ "ADEF_GOTO": {
+  "bytes": "40534883ec20488bd9e8d2220100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ffa80"
+   ]
+  ],
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_GOTO_LOOP"
+  ],
+  "va": "0x1416ed7a0"
+ },
+ "ADEF_GOTO2": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ed7f0"
+ },
+ "ADEF_GOTO_LOOP": {
+  "bytes": "40534883ec20488bd9e8d2220100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ffa80"
+   ]
+  ],
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_GOTO"
+  ],
+  "va": "0x1416ed7a0"
+ },
+ "ADEF_GoToGame": {
+  "bytes": "488bc44889581048897018574154",
+  "kind": "adef",
+  "va": "0x1416fcfc0"
+ },
+ "ADEF_GotoEnd": {
+  "bytes": "40534883ec208bda488d0d113d6203",
+  "fix": [
+   [
+    11,
+    15,
+    "0x144d20c80"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fcf60"
+ },
+ "ADEF_GrappleCarryChanceEnd": {
+  "bytes": "40534883ec20488bd9e8f23f0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb910"
+ },
+ "ADEF_GrappleCarryChanceStart": {
+  "bytes": "40534883ec20488bd9e822400100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb8e0"
+ },
+ "ADEF_GrappleComboBranch": {
+  "bytes": "48895c2408574883ec208bda488bf9",
+  "kind": "adef",
+  "va": "0x1416ea060"
+ },
+ "ADEF_GrappleCombo_End": {
+  "bytes": "48895c2410574883ec30488b050fa1fa02",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e9f20"
+ },
+ "ADEF_HIACBreakTopCell": {
+  "bytes": "48895c2408574883ec20488b05272c3603",
+  "fix": [
+   [
+    13,
+    17,
+    "0x144a53288"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0650"
+ },
+ "ADEF_HIACMatchCageOff": {
+  "bytes": "40534883ec20488b057b2c360333db",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144a53288"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0600"
+ },
+ "ADEF_HIACMatchCageOn": {
+  "bytes": "40534883ec20488b05cb2c360333db",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144a53288"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f05b0"
+ },
+ "ADEF_HIACMatchCellOff": {
+  "bytes": "40534883ec20488b051b2d360333db",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144a53288"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0560"
+ },
+ "ADEF_HIACMatchCellOn": {
+  "bytes": "40534883ec20488b056b2d360333db",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144a53288"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0510"
+ },
+ "ADEF_HKWP_CONST_Off": {
+  "bytes": "40534883ec30488bd9e852410100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff970"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb810"
+ },
+ "ADEF_HideWeaponByID": {
+  "bytes": "405355574883ec5048833da8f0ff0200",
+  "fix": [
+   [
+    11,
+    16,
+    "0x1446ef4c8"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0410"
+ },
+ "ADEF_HistoryEvent": {
+  "bytes": "48895c240848896c24104889742420",
+  "kind": "adef",
+  "va": "0x1416fded0"
+ },
+ "ADEF_HitBuffBegin": {
+  "bytes": "48895c2408574883ec20488bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416eb280"
+ },
+ "ADEF_HitBuffEnd": {
+  "bytes": "40534883ec20488bd9e842460100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb2c0"
+ },
+ "ADEF_HoldingWeapon": {
+  "bytes": "48895c241848896c2420564883ec20",
+  "kind": "adef",
+  "va": "0x1416eef40"
+ },
+ "ADEF_JAS": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ec9e0"
+ },
+ "ADEF_JAST": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f2330"
+ },
+ "ADEF_LOOKOFF": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ee000"
+ },
+ "ADEF_LOOKON": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416edfd0"
+ },
+ "ADEF_LOOKONCAST": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416edf80"
+ },
+ "ADEF_LadderClimbStaminaCost": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f8360"
+ },
+ "ADEF_LadderHolderFollowBelt": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416f8680"
+ },
+ "ADEF_LadderTableCorrectionEnd": {
+  "bytes": "40534883ec30488bd9e8523e0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ebab0"
+ },
+ "ADEF_LadderTableCorrectionStart": {
+  "bytes": "48895c2410574883ec40c5f829742430",
+  "kind": "adef",
+  "va": "0x1416eba30"
+ },
+ "ADEF_Landing": {
+  "bytes": "40534883ec20488bd9e872d60000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff970"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f22f0"
+ },
+ "ADEF_LinkTo": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f28b0"
+ },
+ "ADEF_LookAtEnd": {
+  "bytes": "40534883ec20488bd9e8a2030000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff560"
+ },
+ "ADEF_LookAtStart": {
+  "bytes": "48895c24185556574881ec80000000",
+  "kind": "adef",
+  "va": "0x1416ff3f0"
+ },
+ "ADEF_MajorReversal_Branch": {
+  "bytes": "48895c2410564883ec208bf2488bd9",
+  "kind": "adef",
+  "va": "0x1416e85e0"
+ },
+ "ADEF_MajorReversal_End": {
+  "bytes": "48895c2410564883ec208bf2488bd9",
+  "kind": "adef",
+  "va": "0x1416e8500"
+ },
+ "ADEF_MajorReversal_Start": {
+  "bytes": "488bc44889582055565741544155",
+  "kind": "adef",
+  "va": "0x1416e7db0"
+ },
+ "ADEF_MakePinMiniGame": {
+  "bytes": "40534883ec20488bd9e8b22a0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fce50"
+ },
+ "ADEF_MinorReversal_End": {
+  "bytes": "40534883ec20488bd9e8a26b0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e8d60"
+ },
+ "ADEF_MinorReversal_Start": {
+  "bytes": "488bc4488958104889681848897020",
+  "kind": "adef",
+  "va": "0x1416e8760"
+ },
+ "ADEF_MoveOpponentToRingside": {
+  "bytes": "48895c2408574883ec20418bd88bfa",
+  "kind": "adef",
+  "va": "0x1416eeee0"
+ },
+ "ADEF_MusicManagerStop": {
+  "bytes": "4883ec288bcae80512c300803dce2b360300",
+  "fix": [
+   [
+    7,
+    11,
+    "0x142331680"
+   ],
+   [
+    13,
+    18,
+    "0x144a63050"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x141700470"
+ },
+ "ADEF_NeckHomingEnd": {
+  "bytes": "40534883ec20488bd9e8a2120100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ee660"
+ },
+ "ADEF_NeckHomingStart": {
+  "bytes": "48895c2408574883ec200fb6fa488bd9",
+  "kind": "adef",
+  "va": "0x1416ee5f0"
+ },
+ "ADEF_OBJBITOFF": {
+  "bytes": "48895c24205556574883ec30488b050d71fa02",
+  "fix": [
+   [
+    15,
+    19,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ecf20"
+ },
+ "ADEF_OBJBITOFF_Submodel": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ed4e0"
+ },
+ "ADEF_OBJBITOFF_SubmodelExt": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ed6e0"
+ },
+ "ADEF_OBJBITON": {
+  "bytes": "405657415641574883ec58488b05ee72fa02",
+  "fix": [
+   [
+    14,
+    18,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ecd40"
+ },
+ "ADEF_OBJBITONEXT": {
+  "bytes": "405657415641574883ec58488b051e70fa02",
+  "fix": [
+   [
+    14,
+    18,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ed010"
+ },
+ "ADEF_OBJBITON_Submodel": {
+  "bytes": "40535641544883ec20458be08bda",
+  "kind": "adef",
+  "va": "0x1416ed3a0"
+ },
+ "ADEF_OBJBITON_SubmodelExt": {
+  "bytes": "40534154415541564883ec28458be1",
+  "kind": "adef",
+  "va": "0x1416ed550"
+ },
+ "ADEF_PARTICLE2": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f2ad0"
+ },
+ "ADEF_Particle3": {
+  "bytes": "40535556574883ec68488b053012fa02",
+  "fix": [
+   [
+    12,
+    16,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f2e00"
+ },
+ "ADEF_ParticleBoneAttach": {
+  "bytes": "40555356574156488d6c24e14881ece0000000",
+  "kind": "adef",
+  "va": "0x1416f2fd0"
+ },
+ "ADEF_ParticleCP": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f2eb0"
+ },
+ "ADEF_ParticleOnSyncedWeapon": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f2a40"
+ },
+ "ADEF_PerfectReversalStart": {
+  "bytes": "40534883ec20488bd9e8e2690100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e8f20"
+ },
+ "ADEF_PinBranchStart": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416fca40"
+ },
+ "ADEF_PlayFace": {
+  "bytes": "48895c241048896c241856574156",
+  "kind": "adef",
+  "va": "0x1416e77a0"
+ },
+ "ADEF_PrebakeAnim_End": {
+  "bytes": "40534883ec20488bd9e8123f0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb9f0"
+ },
+ "ADEF_PrebakeAnim_Start": {
+  "bytes": "40534883ec20488bd9e8523f0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb9b0"
+ },
+ "ADEF_PresentationCameraEnd": {
+  "bytes": "48895c2418574881ec40020000488b058c2dfa02",
+  "fix": [
+   [
+    16,
+    20,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f12a0"
+ },
+ "ADEF_PresentationCameraStart": {
+  "bytes": "40534154415541564881ec68020000",
+  "kind": "adef",
+  "va": "0x1416f1090"
+ },
+ "ADEF_PresentationCut": {
+  "bytes": "40555356574154415541564157488dac2468fdffff",
+  "kind": "adef",
+  "va": "0x1416f08f0"
+ },
+ "ADEF_PreventHomingEnd": {
+  "bytes": "40534883ec20488bd9e8727d0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f7b90"
+ },
+ "ADEF_PreventHomingStart": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f7b20"
+ },
+ "ADEF_PropContactBreakEnd": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416f9550"
+ },
+ "ADEF_PropContactBreakStart": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416f94f0"
+ },
+ "ADEF_PropDisappear": {
+  "bytes": "4889742410574883ec20488b018bf2",
+  "kind": "adef",
+  "va": "0x1416eb770"
+ },
+ "ADEF_PropDrop": {
+  "bytes": "405355574883ec50498bd8488bfa",
+  "kind": "adef",
+  "va": "0x1416faf80"
+ },
+ "ADEF_PropIKBegin": {
+  "bytes": "4c894c2420448944241853555657",
+  "kind": "adef",
+  "va": "0x1416ef530"
+ },
+ "ADEF_PropIKEnd": {
+  "bytes": "48895c2420555657415641574883ec30",
+  "kind": "adef",
+  "va": "0x1416ef840"
+ },
+ "ADEF_PropSFX": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416eb020"
+ },
+ "ADEF_PropSelfBreak": {
+  "bytes": "4883ec38488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416f9750"
+ },
+ "ADEF_PropSlope": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ee470"
+ },
+ "ADEF_PropTake": {
+  "bytes": "48895c2410555657415441554156",
+  "kind": "adef",
+  "va": "0x1416fa8a0"
+ },
+ "ADEF_PropThrowReversalEnd": {
+  "bytes": "40534883ec20488bd9e8e2620000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f9620"
+ },
+ "ADEF_PropThrowReversalStart": {
+  "bytes": "40534883ec20488bd9e852630000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f95b0"
+ },
+ "ADEF_RESETSUBMODELDISP": {
+  "bytes": "40534883ec20488bd9e8d2d50000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff970"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f2390"
+ },
+ "ADEF_RESETSUBMODELDISPEXCEPT": {
+  "bytes": "48895c2410488974241848897c2420",
+  "kind": "adef",
+  "va": "0x1416f23e0"
+ },
+ "ADEF_Ragdoll": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f18e0"
+ },
+ "ADEF_RagdollChangeBehaviorStart": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416fec00"
+ },
+ "ADEF_RagdollDisableCollisionEnd": {
+  "bytes": "40535741554883ec50498bf8488bda",
+  "kind": "adef",
+  "va": "0x1416fe620"
+ },
+ "ADEF_RagdollDisableCollisionStart": {
+  "bytes": "4055574883ec384963f9488be9e89e150000",
+  "fix": [
+   [
+    14,
+    18,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fe360"
+ },
+ "ADEF_RagdollDisableSelfCollisionEnd": {
+  "bytes": "48895c24104889742418574883ec30",
+  "kind": "adef",
+  "va": "0x1416feaf0"
+ },
+ "ADEF_RagdollDisableSelfCollisionStart": {
+  "bytes": "48895c2408574883ec30418bf9488bd9",
+  "kind": "adef",
+  "va": "0x1416fea90"
+ },
+ "ADEF_RagdollDriveMode": {
+  "bytes": "48895c24084889742410574883ec40",
+  "kind": "adef",
+  "va": "0x1416fed00"
+ },
+ "ADEF_RagdollKeyframeEnd": {
+  "bytes": "405356574883ec4049833800498bf0",
+  "kind": "adef",
+  "va": "0x1416ebe60"
+ },
+ "ADEF_RagdollKeyframeStart": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ebd40"
+ },
+ "ADEF_RagdollScaleEnd": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ebca0"
+ },
+ "ADEF_ReactionBranch": {
+  "bytes": "48895c2408574883ec20488bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f80b0"
+ },
+ "ADEF_RefNoticesPin": {
+  "bytes": "40534883ec20488bd9e8322b0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fcdd0"
+ },
+ "ADEF_ReleaseToPhysics": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416eb730"
+ },
+ "ADEF_ReplayWindowEnd": {
+  "bytes": "40534883ec20488bd9e8b2500100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ea850"
+ },
+ "ADEF_ReplayWindowStart": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ea720"
+ },
+ "ADEF_ResetPhysics": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416f1910"
+ },
+ "ADEF_RestrictRunin": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416eeeb0"
+ },
+ "ADEF_ReversalInterrupt": {
+  "bytes": "40534883ec20488bd9e8626a0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e8ea0"
+ },
+ "ADEF_RingShake": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416edd20"
+ },
+ "ADEF_RopeStiffnessBegin": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416fec90"
+ },
+ "ADEF_RopeStiffnessEnd": {
+  "bytes": "40534883ec20488bd9e8320c0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fecd0"
+ },
+ "ADEF_Rope_Attach_Off_Windowed": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ec780"
+ },
+ "ADEF_Rope_Attach_On_Windowed": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416ec6e0"
+ },
+ "ADEF_RtcsWeaponDispOFF": {
+  "bytes": "40564883ec408bf2e833fa000084c0",
+  "fix": [
+   [
+    9,
+    13,
+    "0x1416ffb90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0150"
+ },
+ "ADEF_RtcsWeaponDispON": {
+  "bytes": "40534883ec208bdae863fa000084c0",
+  "fix": [
+   [
+    9,
+    13,
+    "0x1416ffb90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f0120"
+ },
+ "ADEF_RuninLocation": {
+  "bytes": "40534883ec30488b054353fa024833c4",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eecf0"
+ },
+ "ADEF_SSVO_MOVE_TAUNT": {
+  "bytes": "48895c2410564883ec20418bf1488bd9",
+  "kind": "adef",
+  "va": "0x1416eaeb0"
+ },
+ "ADEF_STP": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416edb30"
+ },
+ "ADEF_SUBMODELDISP": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416f2600"
+ },
+ "ADEF_SUBMODELDISPCOND": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f26f0"
+ },
+ "ADEF_SUBMODELDISPIMM": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416f2670"
+ },
+ "ADEF_SearchlightLightPreset_Start": {
+  "bytes": "40534883ec208b0564083603418bd9",
+  "fix": [
+   [
+    8,
+    12,
+    "0x144a606d0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ffe60"
+ },
+ "ADEF_SetBeltDynamics": {
+  "bytes": "48895c2408574883ec208bda488bf9",
+  "kind": "adef",
+  "va": "0x1416ef3a0"
+ },
+ "ADEF_SetBeltPosition": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ef170"
+ },
+ "ADEF_SetCageState": {
+  "bytes": "48895c2408574883ec208bda488bf9",
+  "kind": "adef",
+  "va": "0x1416ea3f0"
+ },
+ "ADEF_SetCast": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f27b0"
+ },
+ "ADEF_SetCast_InGame": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416f27e0"
+ },
+ "ADEF_SetFire": {
+  "bytes": "40574883ec20488b4108488bb800010000",
+  "kind": "adef",
+  "va": "0x1416f8520"
+ },
+ "ADEF_SetH3": {
+  "bytes": "48895c24084889742410574883ec30",
+  "kind": "adef",
+  "va": "0x1416f3440"
+ },
+ "ADEF_SetPinType": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416fcd80"
+ },
+ "ADEF_SetPlaceTrenchRing": {
+  "bytes": "40534883ec20488bd9e8c2540100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ea440"
+ },
+ "ADEF_SetPropFreezePose": {
+  "bytes": "40534883ec20488bd9e8a20a0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ffb90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ef0e0"
+ },
+ "ADEF_SetResetSubmodelFlag": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416f2560"
+ },
+ "ADEF_SetResetThreshold": {
+  "bytes": "40534883ec30c5f829742420c5f828f1",
+  "kind": "adef",
+  "va": "0x1416f1960"
+ },
+ "ADEF_SetRunning": {
+  "bytes": "40534883ec20488bd9e8e2530100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ea520"
+ },
+ "ADEF_SetScriptedMoveFinalDamage": {
+  "bytes": "40534883ec20488bd9e812460100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb2f0"
+ },
+ "ADEF_SetTrenchRingRope": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416ff1e0"
+ },
+ "ADEF_SetWeaponBreakInfo": {
+  "bytes": "48895c240848896c24104889742418",
+  "kind": "adef",
+  "va": "0x1416eb640"
+ },
+ "ADEF_SetWeaponBroken": {
+  "bytes": "48895c24084889742410574883ec30",
+  "kind": "adef",
+  "va": "0x1416f2820"
+ },
+ "ADEF_SetWeaponTakeover": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ef080"
+ },
+ "ADEF_ShowPain": {
+  "bytes": "4889742410574883ec200fb6f2488bf9",
+  "kind": "adef",
+  "va": "0x1416eb340"
+ },
+ "ADEF_SimpleBloodDecal": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416fdc90"
+ },
+ "ADEF_SlowRecovery": {
+  "bytes": "48895c24104889742418574881ec90010000",
+  "kind": "adef",
+  "va": "0x1416f7de0"
+ },
+ "ADEF_SnapDock": {
+  "bytes": "4883ec688b8424b8000000c5fa108424c0000000",
+  "kind": "adef",
+  "va": "0x1416f5e80"
+ },
+ "ADEF_SpawnThumbtacksEnd": {
+  "bytes": "48895c2410574883ec2033ff488d5930",
+  "kind": "adef",
+  "va": "0x1416f8980"
+ },
+ "ADEF_SpawnThumbtacksEndCS": {
+  "bytes": "48895c2410574883ec2033ff488d5930",
+  "kind": "adef",
+  "va": "0x1416f8dd0"
+ },
+ "ADEF_SpawnThumbtacksStart": {
+  "bytes": "48895c241048896c242056574156",
+  "kind": "adef",
+  "va": "0x1416f86d0"
+ },
+ "ADEF_SpawnThumbtacksStartCS": {
+  "bytes": "488bc44889581055565741544155",
+  "kind": "adef",
+  "va": "0x1416f8a40"
+ },
+ "ADEF_Spectator_Reaction_Start": {
+  "bytes": "4883ec384c8b05a55b37034d85c0",
+  "fix": [
+   [
+    7,
+    11,
+    "0x144a5ec90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416e90e0"
+ },
+ "ADEF_StadiumLightPreset_Start": {
+  "bytes": "40534883ec208b0504093603418bd9",
+  "fix": [
+   [
+    8,
+    12,
+    "0x144a606d0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ffdc0"
+ },
+ "ADEF_StartBreakForce": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416f97e0"
+ },
+ "ADEF_StartCapsule": {
+  "bytes": "48895c2408574883ec40c5f829742430",
+  "kind": "adef",
+  "va": "0x1416fa690"
+ },
+ "ADEF_StartComebackMinigame": {
+  "bytes": "40534883ec30c5f829742420c5f828f1",
+  "kind": "adef",
+  "va": "0x1416e9940"
+ },
+ "ADEF_StartDock": {
+  "bytes": "488bc4555356574154415541564157",
+  "kind": "adef",
+  "va": "0x1416f5990"
+ },
+ "ADEF_StartHoming": {
+  "bytes": "40555356574154488d6c24f94881ec90000000",
+  "kind": "adef",
+  "va": "0x1416f78c0"
+ },
+ "ADEF_StartImpactBranch": {
+  "bytes": "48895c2408574883ec20488bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f7ff0"
+ },
+ "ADEF_StartOperating": {
+  "bytes": "40534883ec20488bd9e8b2560000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fa250"
+ },
+ "ADEF_StartPromoEntranceEffects": {
+  "bytes": "40534883ec20488bd9e882050000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ff380"
+ },
+ "ADEF_StartPropGrip": {
+  "bytes": "40534883ec20488bd9e8a2740000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f8460"
+ },
+ "ADEF_StartPullbackAttack": {
+  "bytes": "40534883ec20488bd9e8925a0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f9e70"
+ },
+ "ADEF_StartSetGravity": {
+  "bytes": "48895c2408574883ec208bda488bf9",
+  "kind": "adef",
+  "va": "0x1416f9ef0"
+ },
+ "ADEF_StartStaminaRateModifer": {
+  "bytes": "41554881ec9000000044894c2420",
+  "kind": "adef",
+  "va": "0x1416fa280"
+ },
+ "ADEF_StartSteering": {
+  "bytes": "40534883ec20488bd9e8f2770000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f8110"
+ },
+ "ADEF_StartTradingBlows": {
+  "bytes": "48895c2410564883ec208bf2488bd9",
+  "kind": "adef",
+  "va": "0x1416e99a0"
+ },
+ "ADEF_StopFace": {
+  "bytes": "4056574883ec3848b844134ba019dbfff9",
+  "kind": "adef",
+  "va": "0x1416e79b0"
+ },
+ "ADEF_StopHoldingWeapon": {
+  "bytes": "40534883ec20488bd9e8520b0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ffb90"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ef030"
+ },
+ "ADEF_StopOperating": {
+  "bytes": "40534883ec20488bd9e8e2560000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fa220"
+ },
+ "ADEF_StopParts": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416f0880"
+ },
+ "ADEF_StopPropGrip": {
+  "bytes": "40534883ec20488bd9e842740000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f84c0"
+ },
+ "ADEF_StrikeReactionBranch": {
+  "bytes": "40534883ec20488bd9e842500100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ea8c0"
+ },
+ "ADEF_SyncMotionBreakAssignCast": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416eac70"
+ },
+ "ADEF_SyncMotionBreakBegin": {
+  "bytes": "48895c2410488974241855574156",
+  "kind": "adef",
+  "va": "0x1416ea920"
+ },
+ "ADEF_SyncMotionBreakClearCast": {
+  "bytes": "40534883ec20488bd9e8524c0100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eacb0"
+ },
+ "ADEF_SyncMotionBreakEnd": {
+  "bytes": "48895c240855488bec4881ec80000000",
+  "kind": "adef",
+  "va": "0x1416eab60"
+ },
+ "ADEF_SyncOff": {
+  "bytes": "48895c2408574883ec200fb6fa488bd9",
+  "kind": "adef",
+  "va": "0x1416edbc0"
+ },
+ "ADEF_SyncSlopeCorrection_End": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416ee4f0"
+ },
+ "ADEF_SyncSlopeCorrection_Start": {
+  "bytes": "40534883ec20488b018bda488b08",
+  "kind": "adef",
+  "va": "0x1416ee4a0"
+ },
+ "ADEF_TableDebrisDynamic": {
+  "bytes": "40534883ec30488b05537ffa024833c4",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ec0e0"
+ },
+ "ADEF_TableRTPCData": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416fffe0"
+ },
+ "ADEF_UsePropCollisionPriority": {
+  "bytes": "40534883ec20488bd9e8d23d0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fbb30"
+ },
+ "ADEF_UseStandardCollisionPriority": {
+  "bytes": "40534883ec20488bd9e8723d0000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fbb90"
+ },
+ "ADEF_VIB": {
+  "bytes": "48895c2408574883ec208d42fe8bfa",
+  "kind": "adef",
+  "va": "0x1416edc80"
+ },
+ "ADEF_VehicleRemoveController": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "va": "0x1416f98e0"
+ },
+ "ADEF_VehicleRemoveRider": {
+  "bytes": "40534883ec20488bd9e892600000",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f9870"
+ },
+ "ADEF_VideoModelLightPreset_Start": {
+  "bytes": "40534883ec208b05c4073603410fb6d9",
+  "fix": [
+   [
+    8,
+    12,
+    "0x144a606d0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416fff00"
+ },
+ "ADEF_Vol_Rope_Off": {
+  "bytes": "40534883ec20488bd9e812170100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff970"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416ee250"
+ },
+ "ADEF_Vol_Rope_On": {
+  "bytes": "48895c24084889742410574883ec20",
+  "kind": "adef",
+  "va": "0x1416ee210"
+ },
+ "ADEF_VoltageCrowdOverride": {
+  "bytes": "48895c2408574883ec308bdae85ff5ffff",
+  "fix": [
+   [
+    13,
+    17,
+    "0x1416ff8a0"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x141700330"
+ },
+ "ADEF_WeaponBreakOkEnd": {
+  "bytes": "40534883ec20488bd9e802420100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb700"
+ },
+ "ADEF_WeaponBreakOkStart": {
+  "bytes": "40534883ec20488bd9e832420100",
+  "fix": [
+   [
+    10,
+    14,
+    "0x1416ff910"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416eb6d0"
+ },
+ "ADEF_WeaponSubStateEnd": {
+  "bytes": "4883ec28488b01488b08488b89f8020000",
+  "kind": "adef",
+  "va": "0x1416f94c0"
+ },
+ "ADEF_WeaponSubStateStart": {
+  "bytes": "40534883ec30488b0583adf9024833c4",
+  "fix": [
+   [
+    9,
+    13,
+    "0x144694040"
+   ]
+  ],
+  "kind": "adef",
+  "va": "0x1416f92b0"
+ },
+ "ADEF_WsethRot2": {
+  "bytes": "48895c24084889742410574883ec30",
+  "kind": "adef",
+  "va": "0x1416f2980"
+ },
+ "ADEF_XBITOFF": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_BITOFF"
+  ],
+  "va": "0x1416eccb0"
+ },
+ "ADEF_XBITON": {
+  "bytes": "48895c2408574883ec208bfa488bd9",
+  "kind": "adef",
+  "shared_with": [
+   "ADEF_BITON"
+  ],
+  "va": "0x1416ecc80"
+ },
+ "ADEF_seth2": {
+  "bytes": "48895c2408574883ec20418bd88bfa",
+  "kind": "adef",
+  "va": "0x1416f2920"
+ },
+ "ADEF_sethRot2": {
+  "bytes": "48895c2408574883ec20418bd88bfa",
+  "kind": "adef",
+  "va": "0x1416f2950"
+ },
+ "ActivateBuff": {
+  "kind": "director",
+  "slot": "0x14477d158",
+  "va": "0x14257c500"
+ },
+ "BT_CROWD_DA": {
+  "kind": "director",
+  "slot": "0x14477d3c8",
+  "va": "0x14257cdb0"
+ },
+ "BT_DA_Start": {
+  "kind": "director",
+  "slot": "0x14477db18",
+  "va": "0x14257dea0"
+ },
+ "BT_RINGSIDESPECTATOR_DA": {
+  "kind": "director",
+  "slot": "0x14477dd28",
+  "va": "0x14257e510"
+ },
+ "Camera_ScreenEffect_End": {
+  "kind": "director",
+  "slot": "0x14477ceb8",
+  "va": "0x14257bf80"
+ },
+ "Camera_ScreenEffect_Trigger": {
+  "kind": "director",
+  "slot": "0x14477d1e8",
+  "va": "0x14257c6e0"
+ },
+ "Camera_Shake_Start": {
+  "kind": "director",
+  "slot": "0x14477cf48",
+  "va": "0x14257c190"
+ },
+ "CommTalkover_AddPause": {
+  "kind": "director",
+  "slot": "0x14477df98",
+  "va": "0x14257ec50"
+ },
+ "CommTalkover_BeginSequence": {
+  "kind": "director",
+  "slot": "0x14477dc98",
+  "va": "0x14257e260"
+ },
+ "CommTalkover_EndSequence": {
+  "kind": "director",
+  "slot": "0x14477d188",
+  "va": "0x14257c600"
+ },
+ "CommTalkover_SayLine": {
+  "kind": "director",
+  "slot": "0x14477cdf8",
+  "va": "0x14257be30"
+ },
+ "Comm_AddEventCallback": {
+  "kind": "director",
+  "slot": "0x14477cf18",
+  "va": "0x14257c020"
+ },
+ "Comm_AddPause": {
+  "kind": "director",
+  "slot": "0x14477d728",
+  "va": "0x14257d4c0"
+ },
+ "Comm_AddPauseRange": {
+  "kind": "director",
+  "slot": "0x14477dae8",
+  "va": "0x14257de50"
+ },
+ "Comm_AddVariableResetCallback": {
+  "kind": "director",
+  "slot": "0x14477d7b8",
+  "va": "0x14257d560"
+ },
+ "Comm_AddVariableSetCallbackBool": {
+  "kind": "director",
+  "slot": "0x14477df38",
+  "va": "0x14257eaa0"
+ },
+ "Comm_BeginSequence": {
+  "kind": "director",
+  "slot": "0x14477cb88",
+  "va": "0x14257b630"
+ },
+ "Comm_ContinueOFM": {
+  "kind": "director",
+  "slot": "0x14477db78",
+  "va": "0x14257e090"
+ },
+ "Comm_EndSequence": {
+  "kind": "director",
+  "slot": "0x14477d1b8",
+  "va": "0x14257c670"
+ },
+ "Comm_NOP": {
+  "kind": "director",
+  "slot": "0x14477d758",
+  "va": "0x1404bd200"
+ },
+ "Comm_Purge": {
+  "kind": "director",
+  "slot": "0x14477d278",
+  "va": "0x14257c830"
+ },
+ "Comm_ResetOFM": {
+  "kind": "director",
+  "slot": "0x14477d128",
+  "va": "0x14257c4e0"
+ },
+ "Comm_SayBeltSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477de18",
+  "va": "0x14257e780"
+ },
+ "Comm_SayBeltSpecificSBSLine": {
+  "kind": "director",
+  "slot": "0x14477d458",
+  "va": "0x14257cea0"
+ },
+ "Comm_SayLine": {
+  "kind": "director",
+  "slot": "0x14477d548",
+  "va": "0x14257d020"
+ },
+ "Comm_SayMoveSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477dcf8",
+  "va": "0x14257e4e0"
+ },
+ "Comm_SayPSLine": {
+  "kind": "director",
+  "slot": "0x14477d8a8",
+  "va": "0x14257d930"
+ },
+ "Comm_SayPSLineVsPlayer": {
+  "kind": "director",
+  "slot": "0x14477cb28",
+  "va": "0x14257b520"
+ },
+ "Comm_SayPSMoveSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477ce88",
+  "va": "0x14257bef0"
+ },
+ "Comm_SayPSSBSLine": {
+  "kind": "director",
+  "slot": "0x14477dc68",
+  "va": "0x14257e230"
+ },
+ "Comm_SayPSSceneSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477dbd8",
+  "va": "0x14257e0f0"
+ },
+ "Comm_SayPSSceneSpecificLineVsPlayer": {
+  "kind": "director",
+  "slot": "0x14477de78",
+  "va": "0x14257e7f0"
+ },
+ "Comm_SaySBSLine": {
+  "kind": "director",
+  "slot": "0x14477cac8",
+  "va": "0x14257b4f0"
+ },
+ "Comm_SaySceneSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477cd98",
+  "va": "0x14257bdd0"
+ },
+ "Comm_SayTSLine": {
+  "kind": "director",
+  "slot": "0x14477cd08",
+  "va": "0x14257bb40"
+ },
+ "Comm_SayTSMoveSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477cfa8",
+  "va": "0x14257c250"
+ },
+ "Comm_SayTSSBSLine": {
+  "kind": "director",
+  "slot": "0x14477d488",
+  "va": "0x14257cec0"
+ },
+ "Comm_SayTSSceneSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477cc78",
+  "va": "0x14257b8c0"
+ },
+ "Comm_SetMoveTimeFromHash": {
+  "kind": "director",
+  "slot": "0x14477dcc8",
+  "va": "0x14257e280"
+ },
+ "Comm_StartOFM": {
+  "kind": "director",
+  "slot": "0x14477df08",
+  "va": "0x14257ea70"
+ },
+ "CommentaryFunnel_Branch": {
+  "kind": "director",
+  "slot": "0x14477cbe8",
+  "va": "0x14257b6c0"
+ },
+ "CommentaryFunnel_Kill": {
+  "kind": "director",
+  "slot": "0x14477cfd8",
+  "va": "0x14257c2a0"
+ },
+ "CommentaryFunnel_Request": {
+  "kind": "director",
+  "slot": "0x14477d4e8",
+  "va": "0x14257cf50"
+ },
+ "CrowdChants_AddPause": {
+  "kind": "director",
+  "slot": "0x14477d338",
+  "va": "0x14257ca80"
+ },
+ "CrowdChants_AddPauseRange": {
+  "kind": "director",
+  "slot": "0x14477d5a8",
+  "va": "0x14257d0c0"
+ },
+ "CrowdChants_BeginSequence": {
+  "kind": "director",
+  "slot": "0x14477d0c8",
+  "va": "0x14257c4c0"
+ },
+ "CrowdChants_EndSequence": {
+  "kind": "director",
+  "slot": "0x14477d7e8",
+  "va": "0x14257d690"
+ },
+ "CrowdChants_Purge": {
+  "kind": "director",
+  "slot": "0x14477dd88",
+  "va": "0x14257e700"
+ },
+ "CrowdChants_SayLine": {
+  "kind": "director",
+  "slot": "0x14477d8d8",
+  "va": "0x14257d9b0"
+ },
+ "CrowdChants_SayPSLine": {
+  "kind": "director",
+  "slot": "0x14477d788",
+  "va": "0x14257d4e0"
+ },
+ "CrowdChants_SayPSLineVsPlayer": {
+  "kind": "director",
+  "slot": "0x14477cca8",
+  "va": "0x14257b910"
+ },
+ "CrowdVoltageOverride_OverrideVoltage": {
+  "kind": "director",
+  "slot": "0x14477cd38",
+  "va": "0x14257bb80"
+ },
+ "CrowdVoltageOverride_OverrideVoltageRelative": {
+  "kind": "director",
+  "slot": "0x14477cc48",
+  "va": "0x14257b7c0"
+ },
+ "CrowdVoltageOverride_ResetAllOverrides": {
+  "kind": "director",
+  "slot": "0x14477dde8",
+  "va": "0x14257e770"
+ },
+ "CrowdVoltage_Trigger": {
+  "kind": "director",
+  "slot": "0x14477d578",
+  "va": "0x14257d040"
+ },
+ "HighlightSystem_RequestSaveHighlight": {
+  "kind": "director",
+  "slot": "0x14477d938",
+  "va": "0x14257da10"
+ },
+ "IQuit_PostEvent": {
+  "kind": "director",
+  "slot": "0x14477da88",
+  "va": "0x14257dd80"
+ },
+ "MatchRating_PostEvent": {
+  "kind": "director",
+  "slot": "0x14477d218",
+  "va": "0x14257c780"
+ },
+ "MusicSystem_NOP": {
+  "kind": "director",
+  "slot": "0x14477ca08",
+  "va": "0x1404bd200"
+ },
+ "MusicSystem_PlayMusicById": {
+  "kind": "director",
+  "slot": "0x14477db48",
+  "va": "0x14257e020"
+ },
+ "MusicSystem_PlayStableEntranceMusic": {
+  "kind": "director",
+  "slot": "0x14477dc38",
+  "va": "0x14257e1c0"
+ },
+ "MusicSystem_PlayStableVictoryMusic": {
+  "kind": "director",
+  "slot": "0x14477cbb8",
+  "va": "0x14257b650"
+ },
+ "MusicSystem_PlayWrestlerEntranceMusic": {
+  "kind": "director",
+  "slot": "0x14477dd58",
+  "va": "0x14257e650"
+ },
+ "MusicSystem_PlayWrestlerVictoryMusic": {
+  "kind": "director",
+  "slot": "0x14477da58",
+  "va": "0x14257dc60"
+ },
+ "MusicSystem_Stop": {
+  "kind": "director",
+  "slot": "0x14477d098",
+  "va": "0x14257c4a0"
+ },
+ "Pause": {
+  "kind": "director",
+  "slot": "0x14477ca98",
+  "va": "0x14257b4a0"
+ },
+ "RA_AddEventCallback": {
+  "kind": "director",
+  "slot": "0x14477cd68",
+  "va": "0x14257bc60"
+ },
+ "RA_AddPause": {
+  "kind": "director",
+  "slot": "0x14477cf78",
+  "va": "0x14257c230"
+ },
+ "RA_AddPauseRange": {
+  "kind": "director",
+  "slot": "0x14477ca38",
+  "va": "0x14257b410"
+ },
+ "RA_AddVariableResetCallback": {
+  "kind": "director",
+  "slot": "0x14477ccd8",
+  "va": "0x14257ba10"
+ },
+ "RA_AddVariableSetCallbackBool": {
+  "kind": "director",
+  "slot": "0x14477d9c8",
+  "va": "0x14257dae0"
+ },
+ "RA_BeginSequence": {
+  "kind": "director",
+  "slot": "0x14477d9f8",
+  "va": "0x14257dc10"
+ },
+ "RA_EndSequence": {
+  "kind": "director",
+  "slot": "0x14477d6c8",
+  "va": "0x14257d390"
+ },
+ "RA_NOP": {
+  "kind": "director",
+  "slot": "0x14477d0f8",
+  "va": "0x1404bd200"
+ },
+ "RA_Purge": {
+  "kind": "director",
+  "slot": "0x14477cee8",
+  "va": "0x14257c000"
+ },
+ "RA_SayBeltSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477d908",
+  "va": "0x14257d9d0"
+ },
+ "RA_SayCABNameLine": {
+  "kind": "director",
+  "slot": "0x14477d038",
+  "va": "0x14257c350"
+ },
+ "RA_SayHometownSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477dab8",
+  "va": "0x14257de10"
+ },
+ "RA_SayLine": {
+  "kind": "director",
+  "slot": "0x14477d2a8",
+  "va": "0x14257c850"
+ },
+ "RA_SayPSCASName": {
+  "kind": "director",
+  "slot": "0x14477d248",
+  "va": "0x14257c800"
+ },
+ "RA_SayPSCASNameLine": {
+  "kind": "director",
+  "slot": "0x14477ddb8",
+  "va": "0x14257e720"
+ },
+ "RA_SayPSLine": {
+  "kind": "director",
+  "slot": "0x14477df68",
+  "va": "0x14257ebd0"
+ },
+ "RA_SaySceneSpecificLine": {
+  "kind": "director",
+  "slot": "0x14477ca68",
+  "va": "0x14257b460"
+ },
+ "RA_SayTSNameLine": {
+  "kind": "director",
+  "slot": "0x14477d428",
+  "va": "0x14257ce60"
+ },
+ "RingAnnouncerFunnel_Branch": {
+  "kind": "director",
+  "slot": "0x14477d998",
+  "va": "0x14257da60"
+ },
+ "RingAnnouncerFunnel_Kill": {
+  "kind": "director",
+  "slot": "0x14477cb58",
+  "va": "0x14257b620"
+ },
+ "RingAnnouncerFunnel_Request": {
+  "kind": "director",
+  "slot": "0x14477d008",
+  "va": "0x14257c2b0"
+ },
+ "SSVO_AddPause": {
+  "kind": "director",
+  "slot": "0x14477d3f8",
+  "va": "0x14257ce40"
+ },
+ "SSVO_AddPauseRange": {
+  "kind": "director",
+  "slot": "0x14477dba8",
+  "va": "0x14257e0a0"
+ },
+ "SSVO_BeginSequence": {
+  "kind": "director",
+  "slot": "0x14477caf8",
+  "va": "0x14257b500"
+ },
+ "SSVO_EndSequence": {
+  "kind": "director",
+  "slot": "0x14477ce28",
+  "va": "0x14257be50"
+ },
+ "SSVO_Purge": {
+  "kind": "director",
+  "slot": "0x14477c9d8",
+  "va": "0x14257b3c0"
+ },
+ "SSVO_SayLine": {
+  "kind": "director",
+  "slot": "0x14477d698",
+  "va": "0x14257d260"
+ },
+ "SSVO_SayPSLine": {
+  "kind": "director",
+  "slot": "0x14477ded8",
+  "va": "0x14257e930"
+ },
+ "SetCompletionEvent": {
+  "kind": "director",
+  "slot": "0x14477d4b8",
+  "va": "0x14257cef0"
+ },
+ "SetDirectorPlayer": {
+  "kind": "director",
+  "slot": "0x14477de48",
+  "va": "0x14257e7c0"
+ },
+ "SetDirectorPlayerFive": {
+  "kind": "director",
+  "slot": "0x14477dea8",
+  "va": "0x14257e900"
+ },
+ "SetDirectorPlayerFour": {
+  "kind": "director",
+  "slot": "0x14477ce58",
+  "va": "0x14257bec0"
+ },
+ "SetDirectorPlayerThree": {
+  "kind": "director",
+  "slot": "0x14477c9a8",
+  "va": "0x14257b390"
+ },
+ "SetDirectorPlayerTwo": {
+  "kind": "director",
+  "slot": "0x14477d638",
+  "va": "0x14257d180"
+ },
+ "ShowBadgeUINotification": {
+  "kind": "director",
+  "slot": "0x14477cdc8",
+  "va": "0x14257be10"
+ },
+ "SpectatorActionCamera_Start": {
+  "kind": "director",
+  "slot": "0x14477d368",
+  "va": "0x14257caa0"
+ },
+ "TestPrimitive": {
+  "kind": "director",
+  "slot": "0x14477d878",
+  "va": "0x1404bd200"
+ },
+ "TestPrimitive1Parameter": {
+  "kind": "director",
+  "slot": "0x14477d308",
+  "va": "0x1404bd200"
+ },
+ "TestPrimitive3Parameters": {
+  "kind": "director",
+  "slot": "0x14477d968",
+  "va": "0x1404bd200"
+ },
+ "UI_ShowDebugString": {
+  "kind": "director",
+  "slot": "0x14477d5d8",
+  "va": "0x1404bd200"
+ },
+ "Variable_AddValue": {
+  "kind": "director",
+  "slot": "0x14477dfc8",
+  "va": "0x14257ec70"
+ },
+ "Variable_Decrement": {
+  "kind": "director",
+  "slot": "0x14477da28",
+  "va": "0x14257dc30"
+ },
+ "Variable_Increment": {
+  "kind": "director",
+  "slot": "0x14477d2d8",
+  "va": "0x14257c870"
+ },
+ "Variable_PS_Increment": {
+  "kind": "director",
+  "slot": "0x14477d6f8",
+  "va": "0x14257d400"
+ },
+ "Variable_PS_Set": {
+  "kind": "director",
+  "slot": "0x14477d398",
+  "va": "0x14257ccf0"
+ },
+ "Variable_Set": {
+  "kind": "director",
+  "slot": "0x14477d818",
+  "va": "0x14257d700"
+ },
+ "Wwise_Crowd_SetCharacterSwitches": {
+  "kind": "director",
+  "slot": "0x14477d518",
+  "va": "0x14257cff0"
+ },
+ "Wwise_Crowd_TriggerEvent": {
+  "kind": "director",
+  "slot": "0x14477d668",
+  "va": "0x14257d1b0"
+ },
+ "Wwise_Music_SetCutsceneMusicVolumeMultiplier": {
+  "kind": "director",
+  "slot": "0x14477dc08",
+  "va": "0x14257e180"
+ },
+ "Wwise_Music_TriggerEvent": {
+  "kind": "director",
+  "slot": "0x14477cc18",
+  "va": "0x14257b740"
+ },
+ "Wwise_Referee_TriggerEvent": {
+  "kind": "director",
+  "slot": "0x14477d068",
+  "va": "0x14257c390"
+ },
+ "Wwise_SFX_TriggerEvent": {
+  "kind": "director",
+  "slot": "0x14477d848",
+  "va": "0x14257d900"
+ },
+ "Wwise_SetCameraDistance": {
+  "kind": "director",
+  "slot": "0x14477d608",
+  "va": "0x14257d110"
+ }
+}

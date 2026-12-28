@@ -1,0 +1,15 @@
+-- Scripts that are switched off, one file name per line.
+-- Freedom Forge's Live systems page keeps this file; the extender re-reads it
+-- about once a second, so a switch applies while the game runs.
+block_actions.lua
+call_watch.lua
+game_data.lua
+health_tuning.lua
+match_watch.lua
+options.lua
+reversal_window.lua
+self_check.lua
+stamina_always_full.lua
+stamina_tuning.lua
+state_watch.lua
+tired_reversals.lua

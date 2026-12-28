@@ -1,0 +1,398 @@
+{
+ "function": "0x14177c630",
+ "end": "0x14177d1a9",
+ "values": [
+  {
+   "name": "AI_Std_Strike_RevRt",
+   "offset": "0x0",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c63d"
+  },
+  {
+   "name": "AI_Std_Grapple_RevRt",
+   "offset": "0x1",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c67a"
+  },
+  {
+   "name": "AI_Grd_Strike_RevRt",
+   "offset": "0x2",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c6ae"
+  },
+  {
+   "name": "AI_Grd_Grapple_RevRt",
+   "offset": "0x3",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c6e2"
+  },
+  {
+   "name": "AI_Finisher_RevRt",
+   "offset": "0x4",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c716"
+  },
+  {
+   "name": "AI_Weapon_RevRt",
+   "offset": "0x5",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c74a"
+  },
+  {
+   "name": "AI_ChaninWrestlingTime",
+   "offset": "0x6",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c77e"
+  },
+  {
+   "name": "AI_Rev_RecoveryRt",
+   "offset": "0x7",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c7b2"
+  },
+  {
+   "name": "AI_Finisher_Attack",
+   "offset": "0x8",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c7e6"
+  },
+  {
+   "name": "AI_Weapon_Attack",
+   "offset": "0x9",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c81a"
+  },
+  {
+   "name": "AI_BackStage_Damage",
+   "offset": "0xa",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c84e"
+  },
+  {
+   "name": "AI_Reversal_Window_Modifier_General",
+   "offset": "0xb",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c882"
+  },
+  {
+   "name": "AI_Reversal_Window_Modifier_Finisher",
+   "offset": "0xc",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c8b6"
+  },
+  {
+   "name": "AI_MomRt_Actions",
+   "offset": "0xd",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c8ea"
+  },
+  {
+   "name": "AI_MomRt_Attack",
+   "offset": "0xe",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c91e"
+  },
+  {
+   "name": "AI_MomRt_Taunts",
+   "offset": "0xf",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c952"
+  },
+  {
+   "name": "AI_Stamina_Rt",
+   "offset": "0x10",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c986"
+  },
+  {
+   "name": "AI_Stamina_Recovery_Rt",
+   "offset": "0x11",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c9ba"
+  },
+  {
+   "name": "AI_AI_PrematchRuninLevel",
+   "offset": "0x12",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177c9ee"
+  },
+  {
+   "name": "AI_AI_MidmatchRuninLevel",
+   "offset": "0x13",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ca22"
+  },
+  {
+   "name": "AI_AI_VictoryRuninLevel",
+   "offset": "0x14",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ca56"
+  },
+  {
+   "name": "AI_Referee_DownTime",
+   "offset": "0x15",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ca8a"
+  },
+  {
+   "name": "AI_Wrestler_DownTime",
+   "offset": "0x16",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cabe"
+  },
+  {
+   "name": "AI_SquashMatchChanceValue",
+   "offset": "0x17",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177caf2"
+  },
+  {
+   "name": "AI_CareerMatchFlag",
+   "offset": "0x18",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cb26"
+  },
+  {
+   "name": "AI_CareerTryoutMatchFlag",
+   "offset": "0x19",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cb5a"
+  },
+  {
+   "name": "AI_CareerMilestoneMatchFlag",
+   "offset": "0x1a",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cb8e"
+  },
+  {
+   "name": "AI_CareerBrand",
+   "offset": "0x1b",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cbc2"
+  },
+  {
+   "name": "AI_CareerStoryID",
+   "offset": "0x1c",
+   "size": "dword",
+   "load": "mov",
+   "at": "0x14177cbf6"
+  },
+  {
+   "name": "AI_CareerWeek",
+   "offset": "0x20",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cc29"
+  },
+  {
+   "name": "AI_CareerStoryBranchID",
+   "offset": "0x21",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cc5d"
+  },
+  {
+   "name": "AI_PayBackLV1",
+   "offset": "0x22",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cc91"
+  },
+  {
+   "name": "AI_PayBackLV2",
+   "offset": "0x23",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ccc5"
+  },
+  {
+   "name": "AI_Rollout_Frequency",
+   "offset": "0x24",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ccf9"
+  },
+  {
+   "name": "AI_Feeding_Frequency",
+   "offset": "0x26",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cd2d"
+  },
+  {
+   "name": "AI_Rollout_Duration",
+   "offset": "0x25",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cd61"
+  },
+  {
+   "name": "AI_Stun_Gain",
+   "offset": "0x27",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cd95"
+  },
+  {
+   "name": "AI_Stun_Duration",
+   "offset": "0x28",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cdc9"
+  },
+  {
+   "name": "AI_Vitality_RegenCooldown",
+   "offset": "0x29",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cdfd"
+  },
+  {
+   "name": "AI_Vitality_RegenRate",
+   "offset": "0x2a",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ce31"
+  },
+  {
+   "name": "AI_AI_DifficultyDamageScalar",
+   "offset": "0x2b",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ce65"
+  },
+  {
+   "name": "AI_DragEscapeDifficulty",
+   "offset": "0x2c",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177ce99"
+  },
+  {
+   "name": "AI_CarryEscapeDifficulty",
+   "offset": "0x2d",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cecd"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_GrabBreaker_Rate",
+   "offset": "0x2e",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cf01"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_ComboBreaker_Rate",
+   "offset": "0x2f",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cf35"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Combo_Rate",
+   "offset": "0x30",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cf69"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Submission_Rate",
+   "offset": "0x31",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cf9d"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Dive_Rate",
+   "offset": "0x32",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177cfd1"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Springboard_Rate",
+   "offset": "0x33",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d005"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Grapple_Rate",
+   "offset": "0x34",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d039"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Strike_Rate",
+   "offset": "0x35",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d06d"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_LimbTargeting_Rate",
+   "offset": "0x36",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d0a1"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_RunningAttack_Rate",
+   "offset": "0x37",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d0d5"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Block_Rate",
+   "offset": "0x38",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d109"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Dodge_Rate",
+   "offset": "0x39",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d13d"
+  },
+  {
+   "name": "AI_SettingItem_AI_Trading_Blows_Rate",
+   "offset": "0x3a",
+   "size": "byte",
+   "load": "movzx",
+   "at": "0x14177d171"
+  }
+ ]
+}

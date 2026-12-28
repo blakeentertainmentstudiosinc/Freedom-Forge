@@ -1,0 +1,527 @@
+[
+ {
+  "name": "guid",
+  "offset": null,
+  "size": null,
+  "load": null,
+  "at": null
+ },
+ {
+  "name": "GP_Difficulty",
+  "offset": "0x6e8",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417aca4f"
+ },
+ {
+  "name": "GP_WeightDetection",
+  "offset": "0x737",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417aca86"
+ },
+ {
+  "name": "GP_StaminaMode",
+  "offset": "0x72b",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acabd"
+ },
+ {
+  "name": "GP_PinMiniGame",
+  "offset": "0x7b9",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acaf4"
+ },
+ {
+  "name": "GP_SubmissionMiniGameType",
+  "offset": "0x743",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acb2b"
+ },
+ {
+  "name": "GP_ChainWrestlingStatus",
+  "offset": "0x7bc",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acb62"
+ },
+ {
+  "name": "GP_FirstCountLock",
+  "offset": "0x7ba",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acb99"
+ },
+ {
+  "name": "GP_TradingBlows",
+  "offset": "0x7bb",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acbd0"
+ },
+ {
+  "name": "GP_HeldInputGame",
+  "offset": "0x6bb",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acc07"
+ },
+ {
+  "name": "GP_RopeBreak",
+  "offset": "0x6bc",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acc3e"
+ },
+ {
+  "name": "GP_AutoRevGrdAtk",
+  "offset": "0x6bd",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acc75"
+ },
+ {
+  "name": "GP_EntranceRunIn",
+  "offset": "0x73a",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417accac"
+ },
+ {
+  "name": "GP_MidMatchRunIn",
+  "offset": "0x73b",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acce3"
+ },
+ {
+  "name": "GP_PostMatchRunIn",
+  "offset": "0x73c",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acd1a"
+ },
+ {
+  "name": "GP_Blood",
+  "offset": "0x72f",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acd51"
+ },
+ {
+  "name": "GP_StunEffects",
+  "offset": "0x7d3",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acd88"
+ },
+ {
+  "name": "GP_DangerEffects",
+  "offset": "0x7d4",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acdbf"
+ },
+ {
+  "name": "GP_Subtitles",
+  "offset": "0x6fc",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acdf6"
+ },
+ {
+  "name": "GP_TutorialTips",
+  "offset": "0x6fd",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ace2d"
+ },
+ {
+  "name": "GP_CustomSuperstars",
+  "offset": "0x746",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ace64"
+ },
+ {
+  "name": "GP_InstantRecovery",
+  "offset": "0x74f",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ace9b"
+ },
+ {
+  "name": "GP_PossumAttack",
+  "offset": "0x750",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417aced2"
+ },
+ {
+  "name": "GP_PossumPin",
+  "offset": "0x751",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acf09"
+ },
+ {
+  "name": "GP_RingEscape",
+  "offset": "0x752",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acf40"
+ },
+ {
+  "name": "GP_EnableTagTeamInterruptionDebuff",
+  "offset": "0x7c0",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acf77"
+ },
+ {
+  "name": "GP_EnableUndergroundSpectators",
+  "offset": "0x7bd",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acfae"
+ },
+ {
+  "name": "GP_EnableMatchStartActions",
+  "offset": "0x7c1",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417acfe5"
+ },
+ {
+  "name": "TG_Indicators",
+  "offset": "0x6fe",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad01c"
+ },
+ {
+  "name": "TG_Target1P",
+  "offset": "0x6ff",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad053"
+ },
+ {
+  "name": "TG_Target2P",
+  "offset": "0x700",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad08a"
+ },
+ {
+  "name": "TG_Target3P",
+  "offset": "0x701",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad0c1"
+ },
+ {
+  "name": "TG_Target4P",
+  "offset": "0x702",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad0f8"
+ },
+ {
+  "name": "TG_Target5P",
+  "offset": "0x703",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad12f"
+ },
+ {
+  "name": "TG_Target6P",
+  "offset": "0x704",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad166"
+ },
+ {
+  "name": "TG_Target7P",
+  "offset": "0x705",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad19d"
+ },
+ {
+  "name": "TG_Target8P",
+  "offset": "0x706",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad1d4"
+ },
+ {
+  "name": "TG_TargetTeamManual",
+  "offset": "0x740",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad20b"
+ },
+ {
+  "name": "TG_TargetOppManager",
+  "offset": "0x741",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad242"
+ },
+ {
+  "name": "TG_TargetRefManual",
+  "offset": "0x742",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad279"
+ },
+ {
+  "name": "Balancing_Changed",
+  "offset": null,
+  "size": null,
+  "load": null,
+  "at": null
+ },
+ {
+  "name": "Advanced_Changed",
+  "offset": null,
+  "size": null,
+  "load": null,
+  "at": null
+ },
+ {
+  "name": "PR_OverheadStaminaDisplayThreshold",
+  "offset": "0x7d5",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad321"
+ },
+ {
+  "name": "PR_CameraPerspective",
+  "offset": "0x7c8",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad35f"
+ },
+ {
+  "name": "PR_GameplayCameraTargeting",
+  "offset": "0x7c9",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad396"
+ },
+ {
+  "name": "PR_ThirdPersonInvertYAxis",
+  "offset": "0x7ca",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad3cd"
+ },
+ {
+  "name": "PR_ThirdPersonFovPreset",
+  "offset": "0x7cb",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad404"
+ },
+ {
+  "name": "PR_DispControlHUD",
+  "offset": "0x711",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad43b"
+ },
+ {
+  "name": "PR_RoyalRumblePip",
+  "offset": "0x712",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad472"
+ },
+ {
+  "name": "PR_ReversalPrompt",
+  "offset": "0x72c",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad4a9"
+ },
+ {
+  "name": "PR_DisplayRefCounts",
+  "offset": "0x733",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad4e0"
+ },
+ {
+  "name": "PR_RunInBreakoutHUD",
+  "offset": "0x739",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad517"
+ },
+ {
+  "name": "PR_EntrancesCameraHUD",
+  "offset": "0x7d8",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad54e"
+ },
+ {
+  "name": "PR_EntrancesInteractionHUD",
+  "offset": "0x7d9",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad585"
+ },
+ {
+  "name": "PR_PostMatchReplay",
+  "offset": "0x6aa",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad5bc"
+ },
+ {
+  "name": "PR_CameraShakes",
+  "offset": "0x735",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad5f3"
+ },
+ {
+  "name": "PR_ActionCamCuts",
+  "offset": "0x7cc",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad62a"
+ },
+ {
+  "name": "PR_ActionCamFrequency",
+  "offset": "0x7cd",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad661"
+ },
+ {
+  "name": "PR_PinSubmissionActionCamFrequency",
+  "offset": "0x7ce",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad698"
+ },
+ {
+  "name": "PR_DiveActionCamFrequency",
+  "offset": "0x7cf",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad6cf"
+ },
+ {
+  "name": "PR_TauntActionCamFrequency",
+  "offset": "0x7d0",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad706"
+ },
+ {
+  "name": "PR_MatchStartActionsActionCamFrequency",
+  "offset": "0x7d1",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad73d"
+ },
+ {
+  "name": "PR_CameraPanning",
+  "offset": "0x745",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad774"
+ },
+ {
+  "name": "PR_RingSideCameraCuts",
+  "offset": "0x73e",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad7ab"
+ },
+ {
+  "name": "PR_SuperFinisherEffects",
+  "offset": "0x7d2",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad7e2"
+ },
+ {
+  "name": "PR_SpectateControls",
+  "offset": "0x74e",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad819"
+ },
+ {
+  "name": "PR_WatermarkImage",
+  "offset": "0x710",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad850"
+ },
+ {
+  "name": "PR_ReversalFeedback",
+  "offset": "0x7c6",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad887"
+ },
+ {
+  "name": "PR_PossumPinPrompt",
+  "offset": "0x7c5",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad8be"
+ },
+ {
+  "name": "PR_PossumAtkPrompt",
+  "offset": "0x7c4",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad8f5"
+ },
+ {
+  "name": "PR_InsRecoverPrompt",
+  "offset": "0x7c2",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad92c"
+ },
+ {
+  "name": "PR_RingEscapePrompt",
+  "offset": "0x7c3",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad963"
+ },
+ {
+  "name": "PR_WeaponPickupOutlines",
+  "offset": "0x7be",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad99a"
+ },
+ {
+  "name": "PR_EnableMyStatsDisplay",
+  "offset": "0x7d7",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ad9d1"
+ },
+ {
+  "name": "PR_BreakerFeedback",
+  "offset": "0x7c7",
+  "size": "byte",
+  "load": "movsx",
+  "at": "0x1417ada08"
+ }
+]

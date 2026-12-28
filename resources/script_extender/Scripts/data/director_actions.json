@@ -1,0 +1,2528 @@
+{
+ "01a7ff3f": {
+  "name": "SetDirectorPlayerThree",
+  "group": "#135e11fb",
+  "handler": "0x14257b390",
+  "slot": "0x14477c9a8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "02472691": {
+  "name": "SSVO_Purge",
+  "group": "SUPERSTARVO",
+  "handler": "0x14257b3c0",
+  "slot": "0x14477c9d8",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "0cb9dbcf": {
+  "name": "MusicSystem_NOP",
+  "group": "MUSIC",
+  "handler": "0x1404bd200",
+  "slot": "0x14477ca08",
+  "optional": 0,
+  "args": []
+ },
+ "0dfed91b": {
+  "name": "RA_AddPauseRange",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257b410",
+  "slot": "0x14477ca38",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "0f6304e7": {
+  "name": "RA_SaySceneSpecificLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257b460",
+  "slot": "0x14477ca68",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "165bbde9": {
+  "name": "Pause",
+  "group": "#135e11fb",
+  "handler": "0x14257b4a0",
+  "slot": "0x14477ca98",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ],
+  "handler2": "0x14252a080"
+ },
+ "1720dc8d": {
+  "name": "Comm_SaySBSLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257b4f0",
+  "slot": "0x14477cac8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   }
+  ]
+ },
+ "17545c8a": {
+  "name": "SSVO_BeginSequence",
+  "group": "SUPERSTARVO",
+  "handler": "0x14257b500",
+  "slot": "0x14477caf8",
+  "optional": 0,
+  "args": []
+ },
+ "19d506da": {
+  "name": "Comm_SayPSLineVsPlayer",
+  "group": "COMMENTARY",
+  "handler": "0x14257b520",
+  "slot": "0x14477cb28",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "1c70fd40": {
+  "name": "RingAnnouncerFunnel_Kill",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257b620",
+  "slot": "0x14477cb58",
+  "optional": 0,
+  "args": []
+ },
+ "1e9d2215": {
+  "name": "Comm_BeginSequence",
+  "group": "COMMENTARY",
+  "handler": "0x14257b630",
+  "slot": "0x14477cb88",
+  "optional": 0,
+  "args": []
+ },
+ "2124a072": {
+  "name": "MusicSystem_PlayStableVictoryMusic",
+  "group": "MUSIC",
+  "handler": "0x14257b650",
+  "slot": "0x14477cbb8",
+  "optional": 6,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "2937c4ae": {
+  "name": "CommentaryFunnel_Branch",
+  "group": "COMMENTARY",
+  "handler": "0x14257b6c0",
+  "slot": "0x14477cbe8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "2de4643e": {
+  "name": "Wwise_Music_TriggerEvent",
+  "group": "#135e11fb",
+  "handler": "0x14257b740",
+  "slot": "0x14477cc18",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "2eed1563": {
+  "name": "CrowdVoltageOverride_OverrideVoltageRelative",
+  "group": "CROWDVOLTAGEOVERRIDE",
+  "handler": "0x14257b7c0",
+  "slot": "0x14477cc48",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "31c5d7aa": {
+  "name": "Comm_SayTSSceneSpecificLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257b8c0",
+  "slot": "0x14477cc78",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "32dc5b8f": {
+  "name": "CrowdChants_SayPSLineVsPlayer",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257b910",
+  "slot": "0x14477cca8",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "33dc99d4": {
+  "name": "RA_AddVariableResetCallback",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257ba10",
+  "slot": "0x14477ccd8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "36e2bcda": {
+  "name": "Comm_SayTSLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257bb40",
+  "slot": "0x14477cd08",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "38ea2786": {
+  "name": "CrowdVoltageOverride_OverrideVoltage",
+  "group": "CROWDVOLTAGEOVERRIDE",
+  "handler": "0x14257bb80",
+  "slot": "0x14477cd38",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "3903056d": {
+  "name": "RA_AddEventCallback",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257bc60",
+  "slot": "0x14477cd68",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   }
+  ]
+ },
+ "39397a1f": {
+  "name": "Comm_SaySceneSpecificLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257bdd0",
+  "slot": "0x14477cd98",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "3b1c3070": {
+  "name": "ShowBadgeUINotification",
+  "group": "#135e11fb",
+  "handler": "0x14257be10",
+  "slot": "0x14477cdc8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "3cea2f6e": {
+  "name": "CommTalkover_SayLine",
+  "group": "COMMENTARYTALKOVER",
+  "handler": "0x14257be30",
+  "slot": "0x14477cdf8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "3e798392": {
+  "name": "SSVO_EndSequence",
+  "group": "SUPERSTARVO",
+  "handler": "0x14257be50",
+  "slot": "0x14477ce28",
+  "optional": 0,
+  "args": []
+ },
+ "4029d393": {
+  "name": "SetDirectorPlayerFour",
+  "group": "#135e11fb",
+  "handler": "0x14257bec0",
+  "slot": "0x14477ce58",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "450cde43": {
+  "name": "Comm_SayPSMoveSpecificLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257bef0",
+  "slot": "0x14477ce88",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "45669ca8": {
+  "name": "Camera_ScreenEffect_End",
+  "group": "CAMERA_SCREEN_EFFECT",
+  "handler": "0x14257bf80",
+  "slot": "0x14477ceb8",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "4966a4d1": {
+  "name": "RA_Purge",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257c000",
+  "slot": "0x14477cee8",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "498d5c4d": {
+  "name": "Comm_AddEventCallback",
+  "group": "COMMENTARY",
+  "handler": "0x14257c020",
+  "slot": "0x14477cf18",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   }
+  ]
+ },
+ "4d53f9a7": {
+  "name": "Camera_Shake_Start",
+  "group": "CAMERA_SHAKE",
+  "handler": "0x14257c190",
+  "slot": "0x14477cf48",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "4e149a0d": {
+  "name": "RA_AddPause",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257c230",
+  "slot": "0x14477cf78",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "4ea40945": {
+  "name": "Comm_SayTSMoveSpecificLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257c250",
+  "slot": "0x14477cfa8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "506f4374": {
+  "name": "CommentaryFunnel_Kill",
+  "group": "COMMENTARY",
+  "handler": "0x14257c2a0",
+  "slot": "0x14477cfd8",
+  "optional": 0,
+  "args": []
+ },
+ "534f7e99": {
+  "name": "RingAnnouncerFunnel_Request",
+  "group": "#135e11fb",
+  "handler": "0x14257c2b0",
+  "slot": "0x14477d008",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 7.5
+   }
+  ]
+ },
+ "569504dd": {
+  "name": "RA_SayCABNameLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257c350",
+  "slot": "0x14477d038",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "5b04a0aa": {
+  "name": "Wwise_Referee_TriggerEvent",
+  "group": "#135e11fb",
+  "handler": "0x14257c390",
+  "slot": "0x14477d068",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "5b435744": {
+  "name": "MusicSystem_Stop",
+  "group": "MUSIC",
+  "handler": "0x14257c4a0",
+  "slot": "0x14477d098",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "5bd6dbd8": {
+  "name": "CrowdChants_BeginSequence",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257c4c0",
+  "slot": "0x14477d0c8",
+  "optional": 0,
+  "args": []
+ },
+ "60f7c4a6": {
+  "name": "RA_NOP",
+  "group": "RINGANNOUNCER",
+  "handler": "0x1404bd200",
+  "slot": "0x14477d0f8",
+  "optional": 0,
+  "args": []
+ },
+ "647baaf5": {
+  "name": "Comm_ResetOFM",
+  "group": "#135e11fb",
+  "handler": "0x14257c4e0",
+  "slot": "0x14477d128",
+  "optional": 0,
+  "args": []
+ },
+ "64898539": {
+  "name": "ActivateBuff",
+  "group": "#135e11fb",
+  "handler": "0x14257c500",
+  "slot": "0x14477d158",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "number",
+    "size": 8
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "6577eba4": {
+  "name": "CommTalkover_EndSequence",
+  "group": "COMMENTARYTALKOVER",
+  "handler": "0x14257c600",
+  "slot": "0x14477d188",
+  "optional": 0,
+  "args": []
+ },
+ "66c034de": {
+  "name": "Comm_EndSequence",
+  "group": "COMMENTARY",
+  "handler": "0x14257c670",
+  "slot": "0x14477d1b8",
+  "optional": 0,
+  "args": []
+ },
+ "6846da9a": {
+  "name": "Camera_ScreenEffect_Trigger",
+  "group": "CAMERA_SCREEN_EFFECT",
+  "handler": "0x14257c6e0",
+  "slot": "0x14477d1e8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "6aa4b636": {
+  "name": "MatchRating_PostEvent",
+  "group": "#135e11fb",
+  "handler": "0x14257c780",
+  "slot": "0x14477d218",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "6b997590": {
+  "name": "RA_SayPSCASName",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257c800",
+  "slot": "0x14477d248",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "6d69f321": {
+  "name": "Comm_Purge",
+  "group": "COMMENTARY",
+  "handler": "0x14257c830",
+  "slot": "0x14477d278",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "6eb1a192": {
+  "name": "RA_SayLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257c850",
+  "slot": "0x14477d2a8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "6f491034": {
+  "name": "Variable_Increment",
+  "group": "#135e11fb",
+  "handler": "0x14257c870",
+  "slot": "0x14477d2d8",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "700d6edd": {
+  "name": "TestPrimitive1Parameter",
+  "group": "#eeea93b8",
+  "handler": "0x1404bd200",
+  "slot": "0x14477d308",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   }
+  ]
+ },
+ "70a4ce30": {
+  "name": "CrowdChants_AddPause",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257ca80",
+  "slot": "0x14477d338",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "7133e428": {
+  "name": "SpectatorActionCamera_Start",
+  "group": "SPECTATORACTIONCAMERA",
+  "handler": "0x14257caa0",
+  "slot": "0x14477d368",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4
+   }
+  ]
+ },
+ "77f3029c": {
+  "name": "Variable_PS_Set",
+  "group": "#135e11fb",
+  "handler": "0x14257ccf0",
+  "slot": "0x14477d398",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "798a7245": {
+  "name": "BT_CROWD_DA",
+  "group": "#135e11fb",
+  "handler": "0x14257cdb0",
+  "slot": "0x14477d3c8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "7b52fd11": {
+  "name": "SSVO_AddPause",
+  "group": "SUPERSTARVO",
+  "handler": "0x14257ce40",
+  "slot": "0x14477d3f8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "7c298260": {
+  "name": "RA_SayTSNameLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257ce60",
+  "slot": "0x14477d428",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "7d42dbf1": {
+  "name": "Comm_SayBeltSpecificSBSLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257cea0",
+  "slot": "0x14477d458",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "80fdad22": {
+  "name": "Comm_SayTSSBSLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257cec0",
+  "slot": "0x14477d488",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "8553095e": {
+  "name": "SetCompletionEvent",
+  "group": "#135e11fb",
+  "handler": "0x14257cef0",
+  "slot": "0x14477d4b8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   }
+  ]
+ },
+ "8763bd5a": {
+  "name": "CommentaryFunnel_Request",
+  "group": "#135e11fb",
+  "handler": "0x14257cf50",
+  "slot": "0x14477d4e8",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 7.5
+   }
+  ]
+ },
+ "87ead360": {
+  "name": "Wwise_Crowd_SetCharacterSwitches",
+  "group": "#135e11fb",
+  "handler": "0x14257cff0",
+  "slot": "0x14477d518",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "8f02a077": {
+  "name": "Comm_SayLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257d020",
+  "slot": "0x14477d548",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "941a8668": {
+  "name": "CrowdVoltage_Trigger",
+  "group": "CROWDVOLTAGE",
+  "handler": "0x14257d040",
+  "slot": "0x14477d578",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "94bbd8b4": {
+  "name": "CrowdChants_AddPauseRange",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257d0c0",
+  "slot": "0x14477d5a8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "95064339": {
+  "name": "UI_ShowDebugString",
+  "group": "#891542da",
+  "handler": "0x1404bd200",
+  "slot": "0x14477d5d8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "9677a4f4": {
+  "name": "Wwise_SetCameraDistance",
+  "group": "#135e11fb",
+  "handler": "0x14257d110",
+  "slot": "0x14477d608",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   }
+  ]
+ },
+ "99699383": {
+  "name": "SetDirectorPlayerTwo",
+  "group": "#135e11fb",
+  "handler": "0x14257d180",
+  "slot": "0x14477d638",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "9982ca50": {
+  "name": "Wwise_Crowd_TriggerEvent",
+  "group": "#135e11fb",
+  "handler": "0x14257d1b0",
+  "slot": "0x14477d668",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "9d7e47ba": {
+  "name": "SSVO_SayLine",
+  "group": "SUPERSTARVO",
+  "handler": "0x14257d260",
+  "slot": "0x14477d698",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": -10.0
+   }
+  ]
+ },
+ "9e46c076": {
+  "name": "RA_EndSequence",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257d390",
+  "slot": "0x14477d6c8",
+  "optional": 0,
+  "args": []
+ },
+ "9e481470": {
+  "name": "Variable_PS_Increment",
+  "group": "#135e11fb",
+  "handler": "0x14257d400",
+  "slot": "0x14477d6f8",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "9e953ffb": {
+  "name": "Comm_AddPause",
+  "group": "COMMENTARY",
+  "handler": "0x14257d4c0",
+  "slot": "0x14477d728",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "9fe63413": {
+  "name": "Comm_NOP",
+  "group": "COMMENTARY",
+  "handler": "0x1404bd200",
+  "slot": "0x14477d758",
+  "optional": 0,
+  "args": []
+ },
+ "a12bd405": {
+  "name": "CrowdChants_SayPSLine",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257d4e0",
+  "slot": "0x14477d788",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "a18fc281": {
+  "name": "Comm_AddVariableResetCallback",
+  "group": "COMMENTARY",
+  "handler": "0x14257d560",
+  "slot": "0x14477d7b8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "a7439d57": {
+  "name": "CrowdChants_EndSequence",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257d690",
+  "slot": "0x14477d7e8",
+  "optional": 0,
+  "args": []
+ },
+ "a74f7d0e": {
+  "name": "Variable_Set",
+  "group": "#135e11fb",
+  "handler": "0x14257d700",
+  "slot": "0x14477d818",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "number",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "aa1b5fd2": {
+  "name": "Wwise_SFX_TriggerEvent",
+  "group": "#135e11fb",
+  "handler": "0x14257d900",
+  "slot": "0x14477d848",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "ab734abb": {
+  "name": "TestPrimitive",
+  "group": "#eeea93b8",
+  "handler": "0x1404bd200",
+  "slot": "0x14477d878",
+  "optional": 0,
+  "args": []
+ },
+ "ad73fecc": {
+  "name": "Comm_SayPSLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257d930",
+  "slot": "0x14477d8a8",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "b0924775": {
+  "name": "CrowdChants_SayLine",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257d9b0",
+  "slot": "0x14477d8d8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "b2f11c26": {
+  "name": "RA_SayBeltSpecificLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257d9d0",
+  "slot": "0x14477d908",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "b357bdc3": {
+  "name": "HighlightSystem_RequestSaveHighlight",
+  "group": "HIGHLIGHTS",
+  "handler": "0x14257da10",
+  "slot": "0x14477d938",
+  "optional": 6,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 5.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "bb70d5cd": {
+  "name": "TestPrimitive3Parameters",
+  "group": "#eeea93b8",
+  "handler": "0x1404bd200",
+  "slot": "0x14477d968",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "bec4e5cd": {
+  "name": "RingAnnouncerFunnel_Branch",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257da60",
+  "slot": "0x14477d998",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "c235fc99": {
+  "name": "RA_AddVariableSetCallbackBool",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257dae0",
+  "slot": "0x14477d9c8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "c293da77": {
+  "name": "RA_BeginSequence",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257dc10",
+  "slot": "0x14477d9f8",
+  "optional": 0,
+  "args": []
+ },
+ "c36ceb35": {
+  "name": "Variable_Decrement",
+  "group": "#135e11fb",
+  "handler": "0x14257dc30",
+  "slot": "0x14477da28",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "ced8f191": {
+  "name": "MusicSystem_PlayWrestlerVictoryMusic",
+  "group": "MUSIC",
+  "handler": "0x14257dc60",
+  "slot": "0x14477da58",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "cf7d841a": {
+  "name": "IQuit_PostEvent",
+  "group": "IQUIT",
+  "handler": "0x14257dd80",
+  "slot": "0x14477da88",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "d1084232": {
+  "name": "RA_SayHometownSpecificLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257de10",
+  "slot": "0x14477dab8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "d1f02179": {
+  "name": "Comm_AddPauseRange",
+  "group": "COMMENTARY",
+  "handler": "0x14257de50",
+  "slot": "0x14477dae8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "d25e3c39": {
+  "name": "BT_DA_Start",
+  "group": "#135e11fb",
+  "handler": "0x14257dea0",
+  "slot": "0x14477db18",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "d65eacd3": {
+  "name": "MusicSystem_PlayMusicById",
+  "group": "MUSIC",
+  "handler": "0x14257e020",
+  "slot": "0x14477db48",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "d6c3fa82": {
+  "name": "Comm_ContinueOFM",
+  "group": "COMMENTARY",
+  "handler": "0x14257e090",
+  "slot": "0x14477db78",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "d8395fe6": {
+  "name": "SSVO_AddPauseRange",
+  "group": "SUPERSTARVO",
+  "handler": "0x14257e0a0",
+  "slot": "0x14477dba8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   },
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "d8adda48": {
+  "name": "Comm_SayPSSceneSpecificLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257e0f0",
+  "slot": "0x14477dbd8",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "daa67424": {
+  "name": "Wwise_Music_SetCutsceneMusicVolumeMultiplier",
+  "group": "#135e11fb",
+  "handler": "0x14257e180",
+  "slot": "0x14477dc08",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "dbf6b0d1": {
+  "name": "MusicSystem_PlayStableEntranceMusic",
+  "group": "MUSIC",
+  "handler": "0x14257e1c0",
+  "slot": "0x14477dc38",
+  "optional": 7,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "dd11fc2e": {
+  "name": "Comm_SayPSSBSLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257e230",
+  "slot": "0x14477dc68",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "dd217f9b": {
+  "name": "CommTalkover_BeginSequence",
+  "group": "COMMENTARYTALKOVER",
+  "handler": "0x14257e260",
+  "slot": "0x14477dc98",
+  "optional": 0,
+  "args": []
+ },
+ "ddce8cb6": {
+  "name": "Comm_SetMoveTimeFromHash",
+  "group": "COMMENTARY",
+  "handler": "0x14257e280",
+  "slot": "0x14477dcc8",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "df349108": {
+  "name": "Comm_SayMoveSpecificLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257e4e0",
+  "slot": "0x14477dcf8",
+  "optional": 2,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "e0c50c37": {
+  "name": "BT_RINGSIDESPECTATOR_DA",
+  "group": "#135e11fb",
+  "handler": "0x14257e510",
+  "slot": "0x14477dd28",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "number",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "e21aff42": {
+  "name": "MusicSystem_PlayWrestlerEntranceMusic",
+  "group": "MUSIC",
+  "handler": "0x14257e650",
+  "slot": "0x14477dd58",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "e364f593": {
+  "name": "CrowdChants_Purge",
+  "group": "CROWDCHANTS",
+  "handler": "0x14257e700",
+  "slot": "0x14477dd88",
+  "optional": 1,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4,
+    "optional": true,
+    "default": 0.0
+   }
+  ]
+ },
+ "e4bfd954": {
+  "name": "RA_SayPSCASNameLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257e720",
+  "slot": "0x14477ddb8",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "e96e4223": {
+  "name": "CrowdVoltageOverride_ResetAllOverrides",
+  "group": "CROWDVOLTAGEOVERRIDE",
+  "handler": "0x14257e770",
+  "slot": "0x14477dde8",
+  "optional": 0,
+  "args": []
+ },
+ "ebc5128c": {
+  "name": "Comm_SayBeltSpecificLine",
+  "group": "COMMENTARY",
+  "handler": "0x14257e780",
+  "slot": "0x14477de18",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "ec0fb4ec": {
+  "name": "SetDirectorPlayer",
+  "group": "#135e11fb",
+  "handler": "0x14257e7c0",
+  "slot": "0x14477de48",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "ec508295": {
+  "name": "Comm_SayPSSceneSpecificLineVsPlayer",
+  "group": "COMMENTARY",
+  "handler": "0x14257e7f0",
+  "slot": "0x14477de78",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "ec5a7925": {
+  "name": "SetDirectorPlayerFive",
+  "group": "#135e11fb",
+  "handler": "0x14257e900",
+  "slot": "0x14477dea8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 2
+   }
+  ]
+ },
+ "ed493268": {
+  "name": "SSVO_SayPSLine",
+  "group": "SUPERSTARVO",
+  "handler": "0x14257e930",
+  "slot": "0x14477ded8",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "f5a6d513": {
+  "name": "Comm_StartOFM",
+  "group": "COMMENTARY",
+  "handler": "0x14257ea70",
+  "slot": "0x14477df08",
+  "optional": 3,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": 0.0
+   },
+   {
+    "kind": "int",
+    "size": 2,
+    "optional": true,
+    "default": -1.0
+   }
+  ]
+ },
+ "f9404fa7": {
+  "name": "Comm_AddVariableSetCallbackBool",
+  "group": "COMMENTARY",
+  "handler": "0x14257eaa0",
+  "slot": "0x14477df38",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   }
+  ]
+ },
+ "f97d2840": {
+  "name": "RA_SayPSLine",
+  "group": "RINGANNOUNCER",
+  "handler": "0x14257ebd0",
+  "slot": "0x14477df68",
+  "optional": 4,
+  "args": [
+   {
+    "kind": "int",
+    "size": 4
+   },
+   {
+    "kind": "int",
+    "size": 2
+   },
+   {
+    "kind": "int",
+    "size": 1,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "int",
+    "size": 4,
+    "optional": true,
+    "default": -1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   },
+   {
+    "kind": "uint",
+    "size": 1,
+    "optional": true,
+    "default": 1.0
+   }
+  ]
+ },
+ "fa4d7fb4": {
+  "name": "CommTalkover_AddPause",
+  "group": "COMMENTARYTALKOVER",
+  "handler": "0x14257ec50",
+  "slot": "0x14477df98",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "float",
+    "size": 4
+   }
+  ]
+ },
+ "fb6c6eba": {
+  "name": "Variable_AddValue",
+  "group": "#135e11fb",
+  "handler": "0x14257ec70",
+  "slot": "0x14477dfc8",
+  "optional": 0,
+  "args": [
+   {
+    "kind": "int",
+    "size": 1
+   },
+   {
+    "kind": "uint",
+    "size": 2
+   }
+  ]
+ }
+}

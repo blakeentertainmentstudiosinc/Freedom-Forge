@@ -1,0 +1,1011 @@
+{
+ "build_timestamp": 1796715503,
+ "image_base": 5368709120,
+ "offsets": {
+  "SETTINGS_ptr": 5449618512,
+  "WRESTLER_array": 5446638992,
+  "W_vitality": 9752,
+  "VIT_health_obj": 744,
+  "VIT_stamina_obj": 784,
+  "STAM_owner": 8,
+  "STAM_current": 16,
+  "STAM_recovery_mult": 24,
+  "STAM_drain_mult": 28,
+  "HEALTH_layer1": 24
+ },
+ "options": [
+  {
+   "name": "GP_Difficulty",
+   "group": "settings",
+   "offset": 1768,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_WeightDetection",
+   "group": "settings",
+   "offset": 1847,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_StaminaMode",
+   "group": "settings",
+   "offset": 1835,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_PinMiniGame",
+   "group": "settings",
+   "offset": 1977,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_SubmissionMiniGameType",
+   "group": "settings",
+   "offset": 1859,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_ChainWrestlingStatus",
+   "group": "settings",
+   "offset": 1980,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_FirstCountLock",
+   "group": "settings",
+   "offset": 1978,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_TradingBlows",
+   "group": "settings",
+   "offset": 1979,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_HeldInputGame",
+   "group": "settings",
+   "offset": 1723,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_RopeBreak",
+   "group": "settings",
+   "offset": 1724,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_AutoRevGrdAtk",
+   "group": "settings",
+   "offset": 1725,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_EntranceRunIn",
+   "group": "settings",
+   "offset": 1850,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_MidMatchRunIn",
+   "group": "settings",
+   "offset": 1851,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_PostMatchRunIn",
+   "group": "settings",
+   "offset": 1852,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_Blood",
+   "group": "settings",
+   "offset": 1839,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_StunEffects",
+   "group": "settings",
+   "offset": 2003,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_DangerEffects",
+   "group": "settings",
+   "offset": 2004,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_Subtitles",
+   "group": "settings",
+   "offset": 1788,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_TutorialTips",
+   "group": "settings",
+   "offset": 1789,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_CustomSuperstars",
+   "group": "settings",
+   "offset": 1862,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_InstantRecovery",
+   "group": "settings",
+   "offset": 1871,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_PossumAttack",
+   "group": "settings",
+   "offset": 1872,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_PossumPin",
+   "group": "settings",
+   "offset": 1873,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_RingEscape",
+   "group": "settings",
+   "offset": 1874,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_EnableTagTeamInterruptionDebuff",
+   "group": "settings",
+   "offset": 1984,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_EnableUndergroundSpectators",
+   "group": "settings",
+   "offset": 1981,
+   "kind": "i8"
+  },
+  {
+   "name": "GP_EnableMatchStartActions",
+   "group": "settings",
+   "offset": 1985,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Indicators",
+   "group": "settings",
+   "offset": 1790,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target1P",
+   "group": "settings",
+   "offset": 1791,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target2P",
+   "group": "settings",
+   "offset": 1792,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target3P",
+   "group": "settings",
+   "offset": 1793,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target4P",
+   "group": "settings",
+   "offset": 1794,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target5P",
+   "group": "settings",
+   "offset": 1795,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target6P",
+   "group": "settings",
+   "offset": 1796,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target7P",
+   "group": "settings",
+   "offset": 1797,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_Target8P",
+   "group": "settings",
+   "offset": 1798,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_TargetTeamManual",
+   "group": "settings",
+   "offset": 1856,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_TargetOppManager",
+   "group": "settings",
+   "offset": 1857,
+   "kind": "i8"
+  },
+  {
+   "name": "TG_TargetRefManual",
+   "group": "settings",
+   "offset": 1858,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_OverheadStaminaDisplayThreshold",
+   "group": "settings",
+   "offset": 2005,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_CameraPerspective",
+   "group": "settings",
+   "offset": 1992,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_GameplayCameraTargeting",
+   "group": "settings",
+   "offset": 1993,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_ThirdPersonInvertYAxis",
+   "group": "settings",
+   "offset": 1994,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_ThirdPersonFovPreset",
+   "group": "settings",
+   "offset": 1995,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_DispControlHUD",
+   "group": "settings",
+   "offset": 1809,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_RoyalRumblePip",
+   "group": "settings",
+   "offset": 1810,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_ReversalPrompt",
+   "group": "settings",
+   "offset": 1836,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_DisplayRefCounts",
+   "group": "settings",
+   "offset": 1843,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_RunInBreakoutHUD",
+   "group": "settings",
+   "offset": 1849,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_EntrancesCameraHUD",
+   "group": "settings",
+   "offset": 2008,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_EntrancesInteractionHUD",
+   "group": "settings",
+   "offset": 2009,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_PostMatchReplay",
+   "group": "settings",
+   "offset": 1706,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_CameraShakes",
+   "group": "settings",
+   "offset": 1845,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_ActionCamCuts",
+   "group": "settings",
+   "offset": 1996,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_ActionCamFrequency",
+   "group": "settings",
+   "offset": 1997,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_PinSubmissionActionCamFrequency",
+   "group": "settings",
+   "offset": 1998,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_DiveActionCamFrequency",
+   "group": "settings",
+   "offset": 1999,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_TauntActionCamFrequency",
+   "group": "settings",
+   "offset": 2000,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_MatchStartActionsActionCamFrequency",
+   "group": "settings",
+   "offset": 2001,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_CameraPanning",
+   "group": "settings",
+   "offset": 1861,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_RingSideCameraCuts",
+   "group": "settings",
+   "offset": 1854,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_SuperFinisherEffects",
+   "group": "settings",
+   "offset": 2002,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_SpectateControls",
+   "group": "settings",
+   "offset": 1870,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_WatermarkImage",
+   "group": "settings",
+   "offset": 1808,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_ReversalFeedback",
+   "group": "settings",
+   "offset": 1990,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_PossumPinPrompt",
+   "group": "settings",
+   "offset": 1989,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_PossumAtkPrompt",
+   "group": "settings",
+   "offset": 1988,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_InsRecoverPrompt",
+   "group": "settings",
+   "offset": 1986,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_RingEscapePrompt",
+   "group": "settings",
+   "offset": 1987,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_WeaponPickupOutlines",
+   "group": "settings",
+   "offset": 1982,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_EnableMyStatsDisplay",
+   "group": "settings",
+   "offset": 2007,
+   "kind": "i8"
+  },
+  {
+   "name": "PR_BreakerFeedback",
+   "group": "settings",
+   "offset": 1991,
+   "kind": "i8"
+  },
+  {
+   "name": "AI_Std_Strike_RevRt",
+   "group": "balance",
+   "offset": 2056,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Std_Grapple_RevRt",
+   "group": "balance",
+   "offset": 2057,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Grd_Strike_RevRt",
+   "group": "balance",
+   "offset": 2058,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Grd_Grapple_RevRt",
+   "group": "balance",
+   "offset": 2059,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Finisher_RevRt",
+   "group": "balance",
+   "offset": 2060,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Weapon_RevRt",
+   "group": "balance",
+   "offset": 2061,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_ChaninWrestlingTime",
+   "group": "balance",
+   "offset": 2062,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Rev_RecoveryRt",
+   "group": "balance",
+   "offset": 2063,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Finisher_Attack",
+   "group": "balance",
+   "offset": 2064,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Weapon_Attack",
+   "group": "balance",
+   "offset": 2065,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_BackStage_Damage",
+   "group": "balance",
+   "offset": 2066,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Reversal_Window_Modifier_General",
+   "group": "balance",
+   "offset": 2067,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Reversal_Window_Modifier_Finisher",
+   "group": "balance",
+   "offset": 2068,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_MomRt_Actions",
+   "group": "balance",
+   "offset": 2069,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_MomRt_Attack",
+   "group": "balance",
+   "offset": 2070,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_MomRt_Taunts",
+   "group": "balance",
+   "offset": 2071,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Stamina_Rt",
+   "group": "balance",
+   "offset": 2072,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Stamina_Recovery_Rt",
+   "group": "balance",
+   "offset": 2073,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_AI_PrematchRuninLevel",
+   "group": "balance",
+   "offset": 2074,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_AI_MidmatchRuninLevel",
+   "group": "balance",
+   "offset": 2075,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_AI_VictoryRuninLevel",
+   "group": "balance",
+   "offset": 2076,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Referee_DownTime",
+   "group": "balance",
+   "offset": 2077,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Wrestler_DownTime",
+   "group": "balance",
+   "offset": 2078,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SquashMatchChanceValue",
+   "group": "balance",
+   "offset": 2079,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_CareerMatchFlag",
+   "group": "balance",
+   "offset": 2080,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_CareerTryoutMatchFlag",
+   "group": "balance",
+   "offset": 2081,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_CareerMilestoneMatchFlag",
+   "group": "balance",
+   "offset": 2082,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_CareerBrand",
+   "group": "balance",
+   "offset": 2083,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_CareerStoryID",
+   "group": "balance",
+   "offset": 2084,
+   "kind": "u32"
+  },
+  {
+   "name": "AI_CareerWeek",
+   "group": "balance",
+   "offset": 2088,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_CareerStoryBranchID",
+   "group": "balance",
+   "offset": 2089,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_PayBackLV1",
+   "group": "balance",
+   "offset": 2090,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_PayBackLV2",
+   "group": "balance",
+   "offset": 2091,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Rollout_Frequency",
+   "group": "balance",
+   "offset": 2092,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Feeding_Frequency",
+   "group": "balance",
+   "offset": 2094,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Rollout_Duration",
+   "group": "balance",
+   "offset": 2093,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Stun_Gain",
+   "group": "balance",
+   "offset": 2095,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Stun_Duration",
+   "group": "balance",
+   "offset": 2096,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Vitality_RegenCooldown",
+   "group": "balance",
+   "offset": 2097,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_Vitality_RegenRate",
+   "group": "balance",
+   "offset": 2098,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_AI_DifficultyDamageScalar",
+   "group": "balance",
+   "offset": 2099,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_DragEscapeDifficulty",
+   "group": "balance",
+   "offset": 2100,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_CarryEscapeDifficulty",
+   "group": "balance",
+   "offset": 2101,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_GrabBreaker_Rate",
+   "group": "balance",
+   "offset": 2102,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_ComboBreaker_Rate",
+   "group": "balance",
+   "offset": 2103,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Combo_Rate",
+   "group": "balance",
+   "offset": 2104,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Submission_Rate",
+   "group": "balance",
+   "offset": 2105,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Dive_Rate",
+   "group": "balance",
+   "offset": 2106,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Springboard_Rate",
+   "group": "balance",
+   "offset": 2107,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Grapple_Rate",
+   "group": "balance",
+   "offset": 2108,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Strike_Rate",
+   "group": "balance",
+   "offset": 2109,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_LimbTargeting_Rate",
+   "group": "balance",
+   "offset": 2110,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_RunningAttack_Rate",
+   "group": "balance",
+   "offset": 2111,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Block_Rate",
+   "group": "balance",
+   "offset": 2112,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Global_Dodge_Rate",
+   "group": "balance",
+   "offset": 2113,
+   "kind": "u8"
+  },
+  {
+   "name": "AI_SettingItem_AI_Trading_Blows_Rate",
+   "group": "balance",
+   "offset": 2114,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinHUMAdditionalFinisherPinValue",
+   "group": "advanced",
+   "offset": 2016,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinHUMFinisherHistoryPinValue",
+   "group": "advanced",
+   "offset": 2017,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinHUMFinisherHistoryPinValue3OrMore",
+   "group": "advanced",
+   "offset": 2018,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinHUMAdditionalSignaturePinValue",
+   "group": "advanced",
+   "offset": 2019,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinHUMSignatureHistoryPinValue",
+   "group": "advanced",
+   "offset": 2020,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinHUMSignatureHistoryPinValue3OrMore",
+   "group": "advanced",
+   "offset": 2021,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinHUMPostKickoutModifierDuration",
+   "group": "advanced",
+   "offset": 2022,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinAIAdditionalFinisherPinValue",
+   "group": "advanced",
+   "offset": 2023,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinAIFinisherHistoryPinValue",
+   "group": "advanced",
+   "offset": 2024,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinAIFinisherHistoryPinValue3OrMore",
+   "group": "advanced",
+   "offset": 2025,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinAIAdditionalSignaturePinValue",
+   "group": "advanced",
+   "offset": 2026,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinAISignatureHistoryPinValue",
+   "group": "advanced",
+   "offset": 2027,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinAISignatureHistoryPinValue3OrMore",
+   "group": "advanced",
+   "offset": 2028,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_RapidPinAIPostKickoutModifierDuration",
+   "group": "advanced",
+   "offset": 2029,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinNormalIndicatorSpeed",
+   "group": "advanced",
+   "offset": 2030,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinPressure1IndicatorSpeed",
+   "group": "advanced",
+   "offset": 2031,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinPressure2IndicatorSpeed",
+   "group": "advanced",
+   "offset": 2032,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinNormalKickoutZoneSize",
+   "group": "advanced",
+   "offset": 2033,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinPressure1KickoutZoneSize",
+   "group": "advanced",
+   "offset": 2034,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinPressure2KickoutZoneSize",
+   "group": "advanced",
+   "offset": 2035,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinNormalKickoutZoneSpeed",
+   "group": "advanced",
+   "offset": 2036,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinPressure1KickoutZoneSpeed",
+   "group": "advanced",
+   "offset": 2037,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_TimedPinPressure2KickoutZoneSpeed",
+   "group": "advanced",
+   "offset": 2038,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionHUMAttackerButtonPressStrength",
+   "group": "advanced",
+   "offset": 2039,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionHUMAttackerWrongButtonPenalty",
+   "group": "advanced",
+   "offset": 2040,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionHUMDefenderButtonPressStrength",
+   "group": "advanced",
+   "offset": 2041,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionHUMDefenderWrongButtonPenalty",
+   "group": "advanced",
+   "offset": 2042,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionAIAttackerButtonPressStrength",
+   "group": "advanced",
+   "offset": 2043,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionAIAttackerWrongButtonPenalty",
+   "group": "advanced",
+   "offset": 2044,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionAIDefenderButtonPressStrength",
+   "group": "advanced",
+   "offset": 2045,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionAIDefenderWrongButtonPenalty",
+   "group": "advanced",
+   "offset": 2046,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SubmissionHUMAttackerCancelThreshold",
+   "group": "advanced",
+   "offset": 2052,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterActionIncrease",
+   "group": "advanced",
+   "offset": 2047,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterActionDecrease",
+   "group": "advanced",
+   "offset": 2048,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterPassiveIncrease",
+   "group": "advanced",
+   "offset": 2049,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SpecialGuestRefMeterPassiveDecrease",
+   "group": "advanced",
+   "offset": 2050,
+   "kind": "u8"
+  },
+  {
+   "name": "ADV_SpecialGuestRefReplacementCountdownDuration",
+   "group": "advanced",
+   "offset": 2051,
+   "kind": "u8"
+  }
+ ],
+ "sha256": {
+  "wwe26_extender.dll": "ff38c43db761043735982fb3ac3ccdf488ed1e3baeecf335f947b76ad8a25465"
+ }
+}

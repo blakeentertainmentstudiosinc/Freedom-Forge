@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "dinput8.dll": "ac24c53981d4450e12ca67820805f630d1b29e90908492811a78bff92c13654e",
+    "cakehook.dlp": "4eb1a11794ae0d9397416466fdd967b9b8e45e8e649be8040bae2f5696217be1",
+    "mod_menu.dlp": "22ed8e06bd09a6cfd6ef39abc988218c06e890e9ff81843c10e49cd07fa3f1ae"
+  },
+  "game_load_tested": false,
+  "proxy": "Freedom Forge x64 DirectInput proxy; source included in Support/Loader_Source"
+}
